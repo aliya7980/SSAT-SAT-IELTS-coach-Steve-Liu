@@ -72,7 +72,7 @@ window.SAT_TESTS["october2026-practice1"] = {
       {
         "n": 4,
         "skill": "Words in Context",
-        "passage": "In 1970, Maggie Kuhn had to retire from her job as a secretary because the organization she worked for had a mandatory retirement age of sixty-five. (This SAT real test paper has been compiled by the HaoDeFen institution.) Kuhn noted that since her capabilities did not change when she turned sixty-five, such a policy was entirely _____. This observation prompted her to become an advocate for the rights of older people in the United States.",
+        "passage": "In 1970, Maggie Kuhn had to retire from her job as a secretary because the organization she worked for had a mandatory retirement age of sixty-five.  Kuhn noted that since her capabilities did not change when she turned sixty-five, such a policy was entirely _____. This observation prompted her to become an advocate for the rights of older people in the United States.",
         "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
         "choices": [
           "convoluted",
@@ -177,7 +177,7 @@ window.SAT_TESTS["october2026-practice1"] = {
       {
         "n": 9,
         "skill": "Central Ideas and Details",
-        "passage": "Biologist Nathalie Stroeymeyt and her team found that black garden ants demonstrated a sophisticated form of “architectural immunity.” When confronted with fungal pathogens, these ants modified their excavation patterns in several strategic ways to speed up nest growth, increase spacing between entrances, (Follow the official account SAT Shishengshuo for more SAT preparation tips.) and reduce the centrality of key chambers (containing the queen, food, or nursery). The team noted that these architectural modifications weren’t random but specifically arranged to minimize fungal spread.",
+        "passage": "Biologist Nathalie Stroeymeyt and her team found that black garden ants demonstrated a sophisticated form of “architectural immunity.” When confronted with fungal pathogens, these ants modified their excavation patterns in several strategic ways to speed up nest growth, increase spacing between entrances,  and reduce the centrality of key chambers (containing the queen, food, or nursery). The team noted that these architectural modifications weren’t random but specifically arranged to minimize fungal spread.",
         "prompt": "Which choice best states the main idea of the text?",
         "choices": [
           "A team of scientists noticed that fungal pathogen exposure causes black garden ants to abandon their existing nest structures.",
@@ -325,7 +325,7 @@ window.SAT_TESTS["october2026-practice1"] = {
       {
         "n": 15,
         "skill": "Inferences",
-        "passage": "Last-mile delivery, the final stage in the delivery of products to customers, is subject to increasing pressure as consumers place greater emphasis on convenience and immediacy, often expecting next-day delivery. In response to this challenge and others, such as the increasing congestion of roadways, delivery companies are continually looking for ways to make last-mile delivery more efficient. (For additional SAT study materials, contact wechat: 13311268274.) One advance in last-mile delivery is the use of aerial drones (autonomous flying vehicles that can deliver small packages). This approach, while promising, also introduces new obstacles (e.g., the limited flight range of drones means that parcel depots must be in close proximity to delivery sites). It is therefore likely that _____",
+        "passage": "Last-mile delivery, the final stage in the delivery of products to customers, is subject to increasing pressure as consumers place greater emphasis on convenience and immediacy, often expecting next-day delivery. In response to this challenge and others, such as the increasing congestion of roadways, delivery companies are continually looking for ways to make last-mile delivery more efficient. One advance in last-mile delivery is the use of aerial drones (autonomous flying vehicles that can deliver small packages). This approach, while promising, also introduces new obstacles (e.g., the limited flight range of drones means that parcel depots must be in close proximity to delivery sites). It is therefore likely that _____",
         "prompt": "Which choice most logically completes the text?",
         "choices": [
           "delivery companies will continue promising next-day delivery out of a desire to meet consumers’ expectations.",
@@ -514,7 +514,7 @@ window.SAT_TESTS["october2026-practice1"] = {
       {
         "n": 24,
         "skill": "Transitions",
-        "passage": "India’s prominence as a supplier of information technology services to companies in North America and Europe is a result of several factors, including the country’s investments in technical education, (For additional SAT study materials, contact vx: sat_1600.) but the most serendipitous is India’s large number of English speakers. English is spoken by more people in India—129 million—than in any nation except the US. _____ only about 10% of Indians speak English.",
+        "passage": "India’s prominence as a supplier of information technology services to companies in North America and Europe is a result of several factors, including the country’s investments in technical education, but the most serendipitous is India’s large number of English speakers. English is spoken by more people in India—129 million—than in any nation except the US. _____ only about 10% of Indians speak English.",
         "prompt": "Which choice completes the text with the most logical transition?",
         "choices": [
           "However, English is not the first language for most English speakers in India:",
@@ -642,7 +642,7 @@ window.SAT_TESTS["october2026-practice1"] = {
       {
         "n": 3,
         "skill": "Words in Context",
-        "passage": "The Invisible Girl’s ability to turn invisible is illustrative of the lamentably lackluster powers bestowed on many female superheroes, (Reach out to our assistant sat_800800 at wechat to receive more sat learning resources.) but even those with more formidable powers have been subject to unflattering portrayals that often serve as _____: as Talisman, Elizabeth Twoyoungmen loses control of a vast mystic force and turns on her teammates in Alpha Flight, showing the pitfalls of possessing great power.",
+        "passage": "The Invisible Girl’s ability to turn invisible is illustrative of the lamentably lackluster powers bestowed on many female superheroes, but even those with more formidable powers have been subject to unflattering portrayals that often serve as _____: as Talisman, Elizabeth Twoyoungmen loses control of a vast mystic force and turns on her teammates in Alpha Flight, showing the pitfalls of possessing great power.",
         "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
         "choices": [
           "obfuscations",
@@ -705,7 +705,7 @@ window.SAT_TESTS["october2026-practice1"] = {
       {
         "n": 6,
         "skill": "Cross-Text Connections",
-        "passage": "<strong>Text 1</strong><br><br>For thousands of years, O’odham farmers in the Sonoran desert of the southwestern US and northern Mexico have cultivated elderberries and chia seeds, sometimes planting these species together so that the elderberry bushes provide shade for chia flowers. Doing so helps protect chia flowers from the harshest heat and light and thereby helps prevent soil moisture from evaporating.<br><br><strong>Text 2</strong><br><br>Chia flowers are well adapted to growing in the desert but grow best when shaded. Inspired by O’odham farmers, who often strategically plant chia flowers in the shade of sun-hardy species like elderberry bushes for protection from the sun and heat, (Reach sat_6688 in wechat to receive more resources.) Gary Nabhan and colleagues planted chia flowers in the shade of solar panels in the Sonoran desert and found that the plants grew well, suggesting to Nabhan and colleagues that the panels provide a benefit similar to that provided by elderberry bushes.",
+        "passage": "<strong>Text 1</strong><br><br>For thousands of years, O’odham farmers in the Sonoran desert of the southwestern US and northern Mexico have cultivated elderberries and chia seeds, sometimes planting these species together so that the elderberry bushes provide shade for chia flowers. Doing so helps protect chia flowers from the harshest heat and light and thereby helps prevent soil moisture from evaporating.<br><br><strong>Text 2</strong><br><br>Chia flowers are well adapted to growing in the desert but grow best when shaded. Inspired by O’odham farmers, who often strategically plant chia flowers in the shade of sun-hardy species like elderberry bushes for protection from the sun and heat, Gary Nabhan and colleagues planted chia flowers in the shade of solar panels in the Sonoran desert and found that the plants grew well, suggesting to Nabhan and colleagues that the panels provide a benefit similar to that provided by elderberry bushes.",
         "prompt": "Based on the texts, the author of Text 1 and the author of Text 2 would most likely agree on which point?",
         "choices": [
           "Elderberry bushes can provide shade that protects chia flowers from high-intensity heat and light.",
@@ -789,7 +789,7 @@ window.SAT_TESTS["october2026-practice1"] = {
       {
         "n": 10,
         "skill": "Command of Evidence",
-        "passage": "Tribal nations employ a large percentage of their populations in tribally owned businesses as well as in government and public administration. This is especially true in Oklahoma and other states with robust tribal economies and large Native populations. (For additional SAT study materials, contact vx: 13161855117.) Between end-of-year 2017 and end-of-year 2023, the percentage of tribal employees working in the public sector increased, from 34.0% to 34.6%, while the percentage working in the business sector declined from 66.0% to 65.4%.",
+        "passage": "Tribal nations employ a large percentage of their populations in tribally owned businesses as well as in government and public administration. This is especially true in Oklahoma and other states with robust tribal economies and large Native population. Between end-of-year 2017 and end-of-year 2023, the percentage of tribal employees working in the public sector increased, from 34.0% to 34.6%, while the percentage working in the business sector declined from 66.0% to 65.4%.",
         "prompt": "Which statement about the decline in the percentage of tribal employees working in the business sector is best supported by information in the table?",
         "choices": [
           "It didn’t result from an overall contraction of that sector, since the total number of employees in that sector increased by several thousand during this period.",
@@ -887,7 +887,7 @@ window.SAT_TESTS["october2026-practice1"] = {
       {
         "n": 14,
         "skill": "Inferences",
-        "passage": "In a 2018 study, Wee-Lee Tan and Yen-Nee Goh found that Malaysian consumers who reported more positive attitudes toward environmentally sustainable residences also reported greater intentions to purchase such properties. Subsequently, another team of researchers surveyed the attitudes of members of various demographic groups in Turkey about a new food product that is environmentally sustainable. (Visit the HDF website at https://www.hdfedu.com/ to access all SAT past papers and free mock exams.) Finding that suburban residents had the most positive attitude toward the food product, the researchers, citing the results of Tan and Goh’s study, concluded that suburban residents are more likely than other groups to purchase the food product, suggesting that the researchers may have assumed that _____",
+        "passage": "In a 2018 study, Wee-Lee Tan and Yen-Nee Goh found that Malaysian consumers who reported more positive attitudes toward environmentally sustainable residences also reported greater intentions to purchase such properties. Subsequently, another team of researchers surveyed the attitudes of members of various demographic groups in Turkey about a new food product that is environmentally sustainable. Finding that suburban residents had the most positive attitude toward the food product, the researchers, citing the results of Tan and Goh’s study, concluded that suburban residents are more likely than other groups to purchase the food product, suggesting that the researchers may have assumed that _____",
         "prompt": "Which choice most logically completes the text?",
         "choices": [
           "the relationship between attitude and purchase intention for environmentally sustainable goods is not substantially affected by the type of good being purchased.",
@@ -1118,7 +1118,7 @@ window.SAT_TESTS["october2026-practice1"] = {
       {
         "n": 25,
         "skill": "Transitions",
-        "passage": "Between April 1848 and October 1849, Edward Bulwer-Lytton’s novel <em>The Caxtons</em> was serialized in fourteen parts in <em>Blackwood’s Magazine</em>. (All past digital sat real test papers can be found at https://www.hdfedu.com/, all free.) Scholars typically regard the serial version of Bulwer-Lytton’s novel as less authoritative than the version later published in book form. _____ as scholar Philip Allingham notes, serialized texts were the versions in which the nineteenth-century readership first “saw itself and its world reflected, and to which it responded, often with great emotion.”",
+        "passage": "Between April 1848 and October 1849, Edward Bulwer-Lytton’s novel <em>The Caxtons</em> was serialized in fourteen parts in <em>Blackwood’s Magazine</em>. Scholars typically regard the serial version of Bulwer-Lytton’s novel as less authoritative than the version later published in book form. _____ as scholar Philip Allingham notes, serialized texts were the versions in which the nineteenth-century readership first “saw itself and its world reflected, and to which it responded, often with great emotion.”",
         "prompt": "Which choice completes the text with the most logical transition?",
         "choices": [
           "Accordingly, they emphasize the appeal of the serial version for Victorian audiences;",
