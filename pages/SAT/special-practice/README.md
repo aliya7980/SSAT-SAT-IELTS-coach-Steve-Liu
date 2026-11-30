@@ -1,4 +1,4 @@
-# SAT Special Section Practice — Details
+# SAT Special Section Practice — Details and Evidence
 
 34 untimed questions from the user-supplied Details.pdf (2025 collection), in PDF order. Each question has its own question.html?q=N address. Passages and choices reflow as readable text, with full-text clickable radio choices. Original PDF formatting remains available in an expandable source section; select a crop to enlarge it. The source images are authoritative. Source crops use lossless WebP compression. The source PDFs are unchanged and are not published.
 
@@ -8,7 +8,7 @@ Enter name, answer questions, optionally mark for review, then open My response 
 ## Private teacher grading
 The local tool lives at .sat-private/details-teacher-grader.html. Open it directly in a browser, load a student response JSON, review the private key and choices, and download the student grade report. Return that report to the student. The supplied detailskeys.pdf was transcribed and visually checked for questions 1–34.
 
-The entire .sat-private directory is excluded by .gitignore. Never copy the teacher grader, key JSON, or source key PDF into public pages or assets. Correct answers are not included in any public practice file or exported student report. This is a manual teacher-return workflow, not automatic online grading; GitHub Pages has no private grading server. Grade report files are ordinary local feedback documents, not cryptographically authenticated records.
+The entire .sat-private directory is excluded by .gitignore. Never copy the teacher grader, key JSON, or source key PDF into public pages or assets. Per the user’s explicit choice, both practice modules now publish their answer keys in `answer-key.js` for instant student feedback. These keys are publicly accessible. The optional full-set teacher-return workflow still exports totals only; GitHub Pages has no private grading server. Grade report files are ordinary local feedback documents, not cryptographically authenticated records.
 
 ## Source verification
 source-manifest.json records the source PDF SHA-256 and 68 source-image crops, with original PDF page index/number and coordinates measured on 3840 × 2160 source images. No charts or tables were redrawn. All passage and four-choice crops were inspected in contact sheets. No answer analyses were published.
@@ -17,4 +17,8 @@ source-manifest.json records the source PDF SHA-256 and 68 source-image crops, w
 
 `evidence/` adds 51 untimed strengthening/weakening questions from the supplied `SAT_evidence_enh_uderm.pdf`, in PDF page order, using the same shared styles, navigation, response sheet, marking tools, and manual grading workflow as Details. Student progress and grade reports have separate Evidence identifiers and browser storage keys. Underlined claims are preserved in readable text. Original passage/choice crops are lossless WebP; the module manifest records source hash and crop coordinates. See its transcription notes for source irregularities.
 
-Open `.sat-private/evidence-teacher-grader.html` locally to grade Evidence response files with the supplied `SAT evidencekeys.pdf` key. All 51 letters were visually checked. It rejects Details submissions; the student Evidence report loader rejects Details reports. Keys and the private grader remain excluded from git and must not be uploaded. No backend or hosting configuration is needed. Keep a private backup of this local grader when moving computers.
+Open `.sat-private/evidence-teacher-grader.html` locally to grade Evidence response files with the supplied `SAT evidencekeys.pdf` key. All 51 letters were visually checked. It rejects Details submissions; the student Evidence report loader rejects Details reports. Private grading tools and source key documents remain excluded from git. The 51 answer letters are also intentionally published in Evidence’s `answer-key.js` for instant practice feedback. No backend or hosting configuration is needed. Keep a private backup of this local grader when moving computers.
+
+## Instant question checking
+
+Both sets place Submit & Check Answer at the bottom left below the options, with Previous/Next at the bottom right. Submission checks the current question, shows correct/incorrect/unanswered feedback and the correct option, and leaves progress editable. Changing or clearing a choice hides stale feedback. These controls are outside the drawing surface so marking does not block navigation or checking. No backend setup is required; public keys are intentional for this practice mode.
