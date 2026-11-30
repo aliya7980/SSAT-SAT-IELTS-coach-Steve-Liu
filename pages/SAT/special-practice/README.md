@@ -12,3 +12,9 @@ The entire .sat-private directory is excluded by .gitignore. Never copy the teac
 
 ## Source verification
 source-manifest.json records the source PDF SHA-256 and 68 source-image crops, with original PDF page index/number and coordinates measured on 3840 × 2160 source images. No charts or tables were redrawn. All passage and four-choice crops were inspected in contact sheets. No answer analyses were published.
+
+## Evidence module
+
+`evidence/` adds 51 untimed strengthening/weakening questions from the supplied `SAT_evidence_enh_uderm.pdf`, in PDF page order, using the same shared styles, navigation, response sheet, marking tools, and manual grading workflow as Details. Student progress and grade reports have separate Evidence identifiers and browser storage keys. Underlined claims are preserved in readable text. Original passage/choice crops are lossless WebP; the module manifest records source hash and crop coordinates. See its transcription notes for source irregularities.
+
+Open `.sat-private/evidence-teacher-grader.html` locally to grade Evidence response files with the supplied `SAT evidencekeys.pdf` key. All 51 letters were visually checked. It rejects Details submissions; the student Evidence report loader rejects Details reports. Keys and the private grader remain excluded from git and must not be uploaded. No backend or hosting configuration is needed. Keep a private backup of this local grader when moving computers.
