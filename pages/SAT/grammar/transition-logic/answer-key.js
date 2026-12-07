@@ -1,0 +1,2 @@
+// Public key for instant student practice feedback.
+window.TRANSITION_LOGIC_ANSWER_KEY = ["A", "D", "A", "D", "D", "D", "A", "D", "B", "C", "D", "C", "D", "B", "B", "D", "C", "A", "A", "C", "A", "A", "B", "D", "D", "A", "C", "B", "C", "C", "A", "B", "C", "A", "B", "B", "B", "B", "C", "B", "C", "A", "D", "C", "B", "A", "B", "B", "C", "C", "C", "C", "B", "B", "B", "B", "D", "D", "D", "C", "D", "B", "D", "B", "A", "B", "D", "C", "C", "D"];
