@@ -1,0 +1,2 @@
+// Public answer key for instant student practice feedback.
+window.INFERENCE_ANSWER_KEY = ["C", "B", "B", "D", "B", "D", "D", "C", "A", "B", "D", "D", "C", "A", "B", "C", "B", "C", "C", "A", "C", "D", "D", "A", "A", "A", "B", "B", "A", "D", "A", "A", "C", "B", "D", "B", "D", "D", "B", "D", "C", "A", "A", "D", "D", "D", "C", "A", "D", "C", "A", "A", "A", "C", "A", "D", "D", "B", "C", "D", "C", "A", "A"];
