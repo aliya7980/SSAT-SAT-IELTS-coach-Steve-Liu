@@ -22,3 +22,9 @@ Open `.sat-private/evidence-teacher-grader.html` locally to grade Evidence respo
 ## Submit and check results
 
 Both sets place Submit & Check Answers at the bottom left below the options, with Previous/Next at the bottom right. Submission saves current responses and opens `results.html`, which checks the full set and shows accuracy among answered questions, full-set raw correct counts, incorrect and unanswered counts, an accessible question grid, and an answer review table. Each question links back to practice. Unanswered questions count as incorrect in the full-set total. Responses remain editable and can be resubmitted at any time. Empty, partial, and completed attempts are supported. The results use the module’s existing progress; no separate attempt is created. Public keys are intentional for this practice mode; no backend is required. The optional teacher export remains available on the response sheet.
+
+## Evidence Versus Quotation
+
+`evidence-versus-quotation/` adds 34 questions from the supplied Evidence Quotes Practice.pdf and EQ keys.pdf. The module uses the same shared styles, Previous/Next positioning, drawing tools, response export/restore, and submit-anytime results as the other two sets. Progress, ink, and teacher report identifiers are independent. Submission checks every saved response and opens the correct/incorrect/unanswered question grid. The key is intentionally public for instant feedback, consistent with the other practice sets. An optional local teacher grader is `.sat-private/evidence-quotation-teacher-grader.html`.
+
+The source manifest records the PDF hash and coordinates of 68 lossless WebP crops rendered from 3840 × 2160 images. Readable text preserves underlined claims and restores answer blanks lost during OCR. The source PDFs are not published.
