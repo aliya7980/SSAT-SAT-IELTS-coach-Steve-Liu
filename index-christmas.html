@@ -1,0 +1,1665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personalized SSAT, SAT, English reading, and STEM tutoring with Steve Liu.">
+  <title>HuskyDaddy | SSAT, SAT, English Reading & STEM</title>
+  <style>
+    :root {
+      --navy: #0a2942;
+      --navy-deep: #061b2d;
+      --blue: #17658b;
+      --ice: #eaf4f8;
+      --white: #ffffff;
+      --ink: #1d2b36;
+      --muted: #526370;
+      --gold: #d3a84b;
+      --line: rgba(10, 41, 66, 0.14);
+      --shadow: 0 18px 42px rgba(10, 41, 66, 0.14);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--white);
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.5;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .navbar {
+      align-items: center;
+      background: var(--navy-deep);
+      color: var(--white);
+      display: flex;
+      justify-content: space-between;
+      min-height: 72px;
+      padding: 12px 7%;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .brand strong {
+      display: block;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 27px;
+      letter-spacing: 0.2px;
+    }
+
+    .brand span {
+      color: #cfe0ea;
+      display: block;
+      font-size: 12px;
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      align-items: center;
+      display: flex;
+      gap: 24px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: #f4f9fb;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      color: #8fd0ed;
+    }
+
+    .hero {
+      background:
+        linear-gradient(90deg, rgba(6, 27, 45, 0.97) 0%, rgba(6, 27, 45, 0.88) 45%, rgba(6, 27, 45, 0.18) 72%),
+        url("./assets/images/content/huskystudy.jpeg") center / cover no-repeat;
+      min-height: 440px;
+      overflow: hidden;
+      padding: 62px 7% 108px;
+      position: relative;
+    }
+
+    .hero-content {
+      max-width: 680px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .eyebrow {
+      color: #efc875;
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: 1.3px;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      color: var(--white);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(40px, 5vw, 62px);
+      line-height: 1.06;
+      margin-bottom: 18px;
+    }
+
+    .hero p {
+      color: #e2edf3;
+      font-size: 20px;
+      margin-bottom: 24px;
+      max-width: 600px;
+    }
+
+    .button {
+      align-items: center;
+      background: var(--navy);
+      border: 2px solid var(--navy);
+      border-radius: 7px;
+      color: var(--white);
+      display: inline-flex;
+      font-weight: 800;
+      justify-content: center;
+      min-height: 48px;
+      padding: 11px 21px;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .button:hover,
+    .button:focus-visible {
+      background: var(--blue);
+      border-color: var(--blue);
+      transform: translateY(-2px);
+    }
+
+    .services {
+      margin: -34px auto 0;
+      max-width: 1240px;
+      padding: 0 4% 64px;
+      position: relative;
+    }
+
+    .services-panel {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      box-shadow: var(--shadow);
+      padding: 30px;
+    }
+
+    .section-heading {
+      margin-bottom: 24px;
+      text-align: center;
+    }
+
+    .section-heading h2 {
+      color: var(--navy-deep);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(29px, 3vw, 39px);
+      margin-bottom: 6px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .service-grid {
+      display: grid;
+      gap: 18px;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .service-card {
+      border: 1px solid var(--line);
+      border-top: 5px solid var(--gold);
+      border-radius: 9px;
+      display: flex;
+      flex-direction: column;
+      min-height: 218px;
+      padding: 23px 20px 20px;
+    }
+
+    .service-card h3 {
+      color: var(--navy);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 25px;
+      margin-bottom: 9px;
+    }
+
+    .service-card p {
+      color: var(--muted);
+      flex: 1;
+      margin-bottom: 18px;
+    }
+
+    .service-card .button {
+      width: 100%;
+    }
+
+    .quick-info {
+      align-items: center;
+      background: var(--ice);
+      display: flex;
+      gap: 40px;
+      justify-content: center;
+      padding: 34px 7%;
+      text-align: center;
+    }
+
+    .quick-info strong {
+      color: var(--navy);
+      display: block;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 24px;
+    }
+
+    .quick-info span {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .about {
+      padding: 72px 7%;
+    }
+
+    .about-inner {
+      align-items: center;
+      display: grid;
+      gap: clamp(34px, 6vw, 76px);
+      grid-template-columns: minmax(280px, 0.85fr) minmax(320px, 1.15fr);
+      margin: 0 auto;
+      max-width: 1120px;
+    }
+
+    .about-photo-wrap {
+      position: relative;
+    }
+
+    .about-photo-wrap::before {
+      background: var(--gold);
+      border-radius: 12px;
+      content: "";
+      inset: 18px -18px -18px 18px;
+      opacity: 0.3;
+      position: absolute;
+    }
+
+    .about-photo {
+      aspect-ratio: 4 / 5;
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+      display: block;
+      object-fit: cover;
+      object-position: center 28%;
+      position: relative;
+      width: 100%;
+    }
+
+    .about-copy .eyebrow {
+      color: var(--blue);
+    }
+
+    .about-copy h2 {
+      color: var(--navy-deep);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(34px, 4vw, 48px);
+      line-height: 1.12;
+      margin-bottom: 18px;
+    }
+
+    .about-copy p {
+      color: var(--muted);
+      font-size: 18px;
+      margin-bottom: 15px;
+    }
+
+    .about-highlights {
+      display: grid;
+      gap: 12px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      margin: 25px 0;
+    }
+
+    .about-highlight {
+      background: var(--ice);
+      border-left: 4px solid var(--gold);
+      border-radius: 6px;
+      padding: 14px 16px;
+    }
+
+    .about-highlight strong {
+      color: var(--navy);
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    .about-highlight span {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .cat-reflection {
+      background: var(--ice);
+      padding: 72px 7%;
+    }
+
+    .cat-reflection-inner {
+      align-items: center;
+      display: grid;
+      gap: clamp(30px, 5vw, 62px);
+      grid-template-columns: minmax(300px, 0.98fr) minmax(320px, 1.02fr);
+      margin: 0 auto;
+      max-width: 1120px;
+    }
+
+    .cat-reflection-copy {
+      background: var(--white);
+      border-left: 5px solid var(--gold);
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+      padding: 30px;
+    }
+
+    .cat-reflection-copy .eyebrow {
+      color: var(--blue);
+    }
+
+    .cat-reflection-copy h2 {
+      color: var(--navy-deep);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(30px, 3.4vw, 44px);
+      line-height: 1.12;
+      margin-bottom: 16px;
+    }
+
+    .cat-reflection-copy p {
+      color: var(--muted);
+      font-size: 18px;
+      margin-bottom: 15px;
+    }
+
+    .cat-reflection-image {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+      display: block;
+      padding: 10px;
+      width: 100%;
+    }
+
+    .cat-reflection-image img {
+      border-radius: 7px;
+      display: block;
+      height: auto;
+      width: 100%;
+    }
+
+    /* Animated homepage husky */
+    .husky-runner {
+      bottom: 18px;
+      height: 94px;
+      left: 0;
+      position: absolute;
+      transform: translate3d(calc(100vw - 138px), 0, 0);
+      width: 130px;
+      z-index: 3;
+      animation: husky-cross 18s linear infinite;
+      will-change: transform;
+    }
+
+    .husky-puppy {
+      bottom: 12px;
+      height: 58px;
+      left: 25px;
+      position: absolute;
+      width: 88px;
+      animation: husky-bob 0.42s ease-in-out infinite alternate;
+      transform-origin: center bottom;
+      will-change: transform;
+    }
+
+    .husky-body {
+      background: linear-gradient(180deg, #344b5c 0%, #172c3b 100%);
+      border: 2px solid #081b28;
+      border-radius: 52% 45% 44% 48%;
+      box-shadow: inset 0 -9px 0 rgba(237, 244, 246, 0.9);
+      height: 45px;
+      left: 17px;
+      position: absolute;
+      top: 10px;
+      width: 69px;
+    }
+
+    .husky-body::after {
+      background: #f1f5f5;
+      border-radius: 50%;
+      content: "";
+      height: 25px;
+      left: 5px;
+      opacity: 0.95;
+      position: absolute;
+      top: 15px;
+      transform: rotate(-8deg);
+      width: 38px;
+    }
+
+    .husky-head {
+      background: linear-gradient(145deg, #3d5566, #172c3b);
+      border: 2px solid #081b28;
+      border-radius: 48% 48% 46% 50%;
+      height: 49px;
+      left: -7px;
+      position: absolute;
+      top: -18px;
+      transform-origin: 70% 80%;
+      width: 51px;
+      z-index: 4;
+      animation: husky-look 12s ease-in-out infinite;
+      will-change: transform;
+    }
+
+    .husky-ear {
+      border-bottom: 22px solid #263f50;
+      border-left: 9px solid transparent;
+      border-right: 9px solid transparent;
+      height: 0;
+      position: absolute;
+      top: -15px;
+      transform-origin: center bottom;
+      width: 0;
+      animation: husky-ear-bounce 0.84s ease-in-out infinite alternate;
+    }
+
+    .husky-ear::after {
+      border-bottom: 13px solid #d9a8a6;
+      border-left: 5px solid transparent;
+      border-right: 5px solid transparent;
+      content: "";
+      left: -5px;
+      position: absolute;
+      top: 5px;
+    }
+
+    .husky-ear-left { --ear-tilt: -11deg; left: 2px; }
+    .husky-ear-right { --ear-tilt: 12deg; right: 1px; animation-delay: -0.42s; }
+
+    .husky-face {
+      background: #f3f6f5;
+      border-radius: 48% 48% 50% 50%;
+      bottom: 2px;
+      height: 34px;
+      left: 7px;
+      position: absolute;
+      width: 36px;
+    }
+
+    .husky-mask {
+      border-left: 9px solid transparent;
+      border-right: 9px solid transparent;
+      border-top: 18px solid #30495a;
+      height: 0;
+      left: 9px;
+      position: absolute;
+      top: 2px;
+      width: 18px;
+    }
+
+    .husky-eye {
+      background: #8ed5f3;
+      border: 2px solid #071f36;
+      border-radius: 50%;
+      height: 8px;
+      position: absolute;
+      top: 12px;
+      transform-origin: center;
+      width: 8px;
+      z-index: 2;
+      animation: husky-blink 12s linear infinite;
+    }
+
+    .husky-eye::after {
+      background: #07131c;
+      border-radius: 50%;
+      content: "";
+      height: 3px;
+      left: 1px;
+      position: absolute;
+      top: 1px;
+      width: 3px;
+      animation: husky-eye-look 12s ease-in-out infinite;
+    }
+
+    .husky-eye-left { left: 7px; }
+    .husky-eye-right { right: 7px; }
+
+    .husky-muzzle {
+      background: #ffffff;
+      border-radius: 50%;
+      bottom: 2px;
+      height: 16px;
+      left: 9px;
+      position: absolute;
+      width: 23px;
+      z-index: 3;
+    }
+
+    .husky-nose {
+      background: #091821;
+      border-radius: 60% 60% 50% 50%;
+      height: 7px;
+      left: 8px;
+      position: absolute;
+      top: 1px;
+      width: 8px;
+    }
+
+    .husky-mouth {
+      border-bottom: 1px solid #21323c;
+      border-radius: 50%;
+      bottom: 2px;
+      height: 5px;
+      left: 8px;
+      position: absolute;
+      width: 9px;
+    }
+
+    .husky-leg {
+      background: linear-gradient(#263f50 0 55%, #f3f6f5 56%);
+      border: 1px solid #081b28;
+      border-radius: 7px 7px 5px 5px;
+      bottom: -20px;
+      height: 29px;
+      position: absolute;
+      transform-origin: center top;
+      width: 10px;
+      will-change: transform;
+    }
+
+    .husky-leg::after {
+      background: #f3f6f5;
+      border-radius: 7px 7px 4px 4px;
+      bottom: -2px;
+      content: "";
+      height: 7px;
+      left: -2px;
+      position: absolute;
+      width: 14px;
+    }
+
+    .husky-leg-front-left { left: 9px; animation: husky-leg-forward 0.42s ease-in-out infinite alternate; }
+    .husky-leg-front-right { left: 27px; animation: husky-leg-back 0.42s ease-in-out infinite alternate; }
+    .husky-leg-back-left { right: 20px; animation: husky-leg-back 0.42s ease-in-out infinite alternate; }
+    .husky-leg-back-right { right: 4px; animation: husky-leg-forward 0.42s ease-in-out infinite alternate; }
+
+    .husky-tail-joint {
+      height: 31px;
+      position: absolute;
+      right: -19px;
+      top: -5px;
+      transform-origin: left bottom;
+      width: 34px;
+      animation: husky-tail-wag 0.5s ease-in-out infinite alternate;
+      will-change: transform;
+    }
+
+    .husky-tail {
+      background: linear-gradient(90deg, #1c3343 0 60%, #f3f6f5 62%);
+      border: 2px solid #081b28;
+      border-radius: 70% 90% 80% 40%;
+      height: 15px;
+      position: absolute;
+      right: 0;
+      top: 2px;
+      transform: rotate(-28deg);
+      width: 36px;
+      animation: husky-tail-boost 12s ease-in-out infinite;
+    }
+
+    .husky-bubble {
+      background: #ffffff;
+      border: 2px solid var(--gold);
+      border-radius: 12px;
+      bottom: 87px;
+      color: var(--navy-deep);
+      font-size: 13px;
+      font-weight: 700;
+      left: -78px;
+      line-height: 1.25;
+      opacity: 0;
+      padding: 9px 12px;
+      pointer-events: none;
+      position: absolute;
+      text-align: center;
+      transform: translateY(7px);
+      transition: opacity 0.18s ease, transform 0.18s ease;
+      visibility: hidden;
+      white-space: nowrap;
+    }
+
+    .husky-bubble::after {
+      border-left: 7px solid transparent;
+      border-right: 7px solid transparent;
+      border-top: 9px solid var(--gold);
+      bottom: -9px;
+      content: "";
+      position: absolute;
+      right: 28px;
+    }
+
+    .husky-runner:hover,
+    .husky-runner:hover * {
+      animation-play-state: paused;
+    }
+
+    .husky-runner:hover .husky-head {
+      transform: rotate(9deg) translateY(1px);
+    }
+
+    .husky-runner:hover .husky-bubble {
+      opacity: 1;
+      transform: translateY(0);
+      visibility: visible;
+    }
+
+    .real-husky-look {
+      bottom: 0;
+      height: 118px;
+      left: -18px;
+      position: absolute;
+      transform-origin: 38% 62%;
+      width: 178px;
+      animation: real-husky-look 12s ease-in-out infinite;
+      will-change: transform;
+    }
+
+    .real-husky-image {
+      display: block;
+      filter: drop-shadow(0 7px 5px rgba(2, 17, 27, 0.28));
+      height: auto;
+      pointer-events: none;
+      width: 178px;
+      animation: real-husky-bob 0.44s ease-in-out infinite alternate;
+      transform-origin: center bottom;
+      will-change: transform;
+    }
+
+    .real-husky-blink {
+      background: #152630;
+      border-radius: 50%;
+      height: 3px;
+      left: 46px;
+      opacity: 0;
+      pointer-events: none;
+      position: absolute;
+      top: 36px;
+      transform: rotate(-7deg);
+      width: 7px;
+      z-index: 2;
+      animation: real-husky-blink 12s linear infinite;
+    }
+
+    .husky-runner:hover .real-husky-look {
+      transform: rotate(6deg) translateY(2px);
+    }
+
+    @keyframes real-husky-bob {
+      from { transform: translate3d(0, 1px, 0) rotate(-0.8deg); }
+      to { transform: translate3d(0, -4px, 0) rotate(0.8deg); }
+    }
+
+    @keyframes real-husky-look {
+      0%, 81%, 100% { transform: rotate(0) translate3d(0, 0, 0); }
+      83%, 99% { transform: rotate(-4deg) translate3d(-2px, 2px, 0) scale(1.025); }
+    }
+
+    @keyframes real-husky-blink {
+      0%, 82.7%, 83.5%, 100% { opacity: 0; }
+      82.9%, 83.3% { opacity: 1; }
+    }
+
+    /* State-driven multi-frame mascot */
+    .husky-habitat {
+      bottom: 0;
+      height: 158px;
+      max-width: 520px;
+      pointer-events: none;
+      position: absolute;
+      right: 2%;
+      width: 43vw;
+      z-index: 3;
+    }
+
+    .husky-habitat .husky-runner {
+      animation: none;
+      bottom: 2px;
+      cursor: pointer;
+      height: 150px;
+      left: 0;
+      outline: none;
+      pointer-events: auto;
+      position: absolute;
+      transform: translate3d(0, 0, 0);
+      transition: transform 700ms cubic-bezier(.22, .72, .2, 1);
+      width: 150px;
+      will-change: transform;
+    }
+
+    .husky-habitat .husky-runner:focus-visible {
+      border-radius: 50%;
+      outline: 3px solid #f0c75e;
+      outline-offset: 3px;
+    }
+
+    .husky-sprite-shell {
+      height: 150px;
+      transform: scaleX(var(--husky-facing, 1)) rotate(var(--husky-tilt, 0deg));
+      transform-origin: center 75%;
+      transition: transform 320ms ease;
+      width: 150px;
+      will-change: transform;
+    }
+
+    .husky-sprite {
+      background-image: url("./assets/images/branding/yuexinmao-cat-transparent.gif");
+      background-position: 0 0;
+      background-repeat: no-repeat;
+      background-size: 400% 400%;
+      filter: drop-shadow(0 6px 5px rgba(2, 17, 27, 0.28));
+      height: 150px;
+      width: 150px;
+      will-change: background-position, transform;
+    }
+
+    .husky-runner[data-state="running"] .husky-sprite {
+      animation: husky-sprite-run 0.48s steps(1, end) infinite;
+    }
+
+    .husky-runner[data-state="slowing"] .husky-sprite {
+      background-position: 0 33.333%;
+      animation: husky-slow-settle 0.7s ease-out both;
+    }
+
+    .husky-runner[data-state="idle"] .husky-sprite {
+      background-position: 100% 33.333%;
+      animation: husky-breathe 1.8s ease-in-out infinite;
+    }
+
+    .husky-runner[data-state="looking"] .husky-sprite,
+    .husky-runner.is-hovered .husky-sprite {
+      background-position: 66.666% 33.333%;
+      animation: husky-curious 1.15s ease-in-out infinite alternate;
+    }
+
+    .husky-runner[data-state="playBow"] .husky-sprite {
+      animation: husky-play-bow 0.9s steps(1, end) infinite;
+    }
+
+    .husky-runner[data-state="sitting"] .husky-sprite {
+      animation: husky-sit-scratch 2.4s steps(1, end) infinite;
+    }
+
+    .husky-runner[data-state="standingUp"] .husky-sprite {
+      background-position: 0 100%;
+      animation: husky-stand-up 0.62s ease-out both;
+    }
+
+    .husky-runner[data-state="jumping"] .husky-sprite {
+      background-position: 33.333% 100%;
+      animation: husky-happy-jump 0.55s ease-out both;
+    }
+
+    .husky-runner[data-state="landing"] .husky-sprite {
+      background-position: 66.666% 100%;
+      animation: husky-land 0.32s ease-out both;
+    }
+
+    .husky-runner[data-state="paw"] .husky-sprite {
+      background-position: 100% 100%;
+      animation: husky-breathe 1.4s ease-in-out infinite;
+    }
+
+    .husky-habitat .husky-bubble {
+      bottom: 136px;
+      left: -43px;
+      z-index: 5;
+    }
+
+    .husky-runner.is-hovered .husky-bubble,
+    .husky-runner.is-speaking .husky-bubble,
+    .husky-runner:focus-visible .husky-bubble {
+      opacity: 1;
+      transform: translateY(0);
+      visibility: visible;
+    }
+
+    .husky-runner.is-hovered .husky-sprite-shell {
+      --husky-tilt: 8deg;
+      animation: husky-hover-wag 0.34s ease-in-out infinite alternate;
+    }
+
+    .husky-habitat.is-paused *,
+    .husky-habitat.is-paused .husky-runner {
+      animation-play-state: paused !important;
+      transition-play-state: paused;
+    }
+
+    @keyframes husky-sprite-run {
+      0%, 12.49% {
+        background-position: 0 0;
+        transform: translateY(0) scaleX(0.99) scaleY(1);
+      }
+      12.5%, 24.99% {
+        background-position: 33.333% 0;
+        transform: translateY(-2px) scaleX(1.005) scaleY(1.005);
+      }
+      25%, 37.49% {
+        background-position: 66.666% 0;
+        transform: translateY(-4px) scaleX(1.015) scaleY(1.01);
+      }
+      37.5%, 49.99% {
+        background-position: 100% 0;
+        transform: translateY(-1px) scaleX(0.995) scaleY(0.998);
+      }
+      50%, 62.49% {
+        background-position: 0 0;
+        transform: translateY(0) scaleX(0.99) scaleY(1);
+      }
+      62.5%, 74.99% {
+        background-position: 33.333% 0;
+        transform: translateY(-2px) scaleX(1.005) scaleY(1.005);
+      }
+      75%, 87.49% {
+        background-position: 66.666% 0;
+        transform: translateY(-4px) scaleX(1.015) scaleY(1.01);
+      }
+      87.5%, 100% {
+        background-position: 100% 0;
+        transform: translateY(-1px) scaleX(0.995) scaleY(0.998);
+      }
+    }
+
+    @keyframes husky-slow-settle {
+      0% { transform: translateX(-3px) rotate(-2deg); }
+      60% { transform: translateX(1px) rotate(1.5deg); }
+      100% { transform: translateX(0) rotate(0); }
+    }
+
+    @keyframes husky-breathe {
+      0%, 100% { transform: translateY(0) scaleY(1); }
+      50% { transform: translateY(-1px) scaleY(1.012); }
+    }
+
+    @keyframes husky-curious {
+      from { transform: rotate(-2deg) translateY(0); }
+      to { transform: rotate(2deg) translateY(-2px); }
+    }
+
+    @keyframes husky-play-bow {
+      0%, 47% { background-position: 0 66.666%; transform: translateY(0); }
+      48%, 100% { background-position: 33.333% 66.666%; transform: translateY(2px); }
+    }
+
+    @keyframes husky-sit-scratch {
+      0%, 64% { background-position: 66.666% 66.666%; }
+      65%, 82% { background-position: 100% 66.666%; }
+      83%, 100% { background-position: 66.666% 66.666%; }
+    }
+
+    @keyframes husky-stand-up {
+      from { transform: translateY(5px) scaleY(0.95); }
+      to { transform: translateY(0) scaleY(1); }
+    }
+
+    @keyframes husky-happy-jump {
+      0% { transform: translateY(0) rotate(0); }
+      48% { transform: translateY(-18px) rotate(-3deg); }
+      100% { transform: translateY(-2px) rotate(1deg); }
+    }
+
+    @keyframes husky-land {
+      from { transform: translateY(-4px) scaleY(1.04); }
+      to { transform: translateY(3px) scaleY(0.94); }
+    }
+
+    @keyframes husky-hover-wag {
+      from { transform: scaleX(var(--husky-facing, 1)) rotate(calc(var(--cursor-tilt, 8deg) - 2deg)) translateY(0); }
+      to { transform: scaleX(var(--husky-facing, 1)) rotate(calc(var(--cursor-tilt, 8deg) + 2deg)) translateY(-2px); }
+    }
+
+    .husky-habitat .husky-runner:hover,
+    .husky-habitat .husky-runner:hover * {
+      animation-play-state: running;
+    }
+
+    @keyframes husky-cross {
+      from { transform: translate3d(calc(100vw - 138px), 0, 0); }
+      to { transform: translate3d(-155px, 0, 0); }
+    }
+
+    @keyframes husky-bob {
+      from { transform: translate3d(0, 0, 0) rotate(-1deg); }
+      to { transform: translate3d(0, -4px, 0) rotate(1deg); }
+    }
+
+    @keyframes husky-leg-forward {
+      from { transform: rotate(25deg) translateY(-1px); }
+      to { transform: rotate(-24deg) translateY(1px); }
+    }
+
+    @keyframes husky-leg-back {
+      from { transform: rotate(-24deg) translateY(1px); }
+      to { transform: rotate(25deg) translateY(-1px); }
+    }
+
+    @keyframes husky-tail-wag {
+      from { transform: rotate(-18deg); }
+      to { transform: rotate(22deg); }
+    }
+
+    @keyframes husky-tail-boost {
+      0%, 81%, 100% { transform: rotate(-28deg); }
+      83% { transform: rotate(-43deg); }
+      86% { transform: rotate(-12deg); }
+      89% { transform: rotate(-45deg); }
+      92% { transform: rotate(-10deg); }
+      95% { transform: rotate(-40deg); }
+      98% { transform: rotate(-12deg); }
+    }
+
+    @keyframes husky-ear-bounce {
+      from { transform: rotate(var(--ear-tilt)) translateY(0); }
+      to { transform: rotate(var(--ear-tilt)) translateY(2px); }
+    }
+
+    @keyframes husky-blink {
+      0%, 82%, 84%, 100% { transform: scaleY(1); }
+      83% { transform: scaleY(0.08); }
+    }
+
+    @keyframes husky-look {
+      0%, 81%, 100% { transform: rotate(0) translate3d(0, 0, 0); }
+      83%, 99% { transform: rotate(-7deg) translate3d(-2px, 2px, 0); }
+    }
+
+    @keyframes husky-eye-look {
+      0%, 81%, 100% { transform: translateX(0); }
+      83%, 99% { transform: translateX(-2px); }
+    }
+
+    .contact {
+      padding: 54px 7%;
+      text-align: center;
+    }
+
+    .contact h2 {
+      color: var(--navy-deep);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(28px, 3vw, 38px);
+      margin-bottom: 10px;
+    }
+
+    .contact p {
+      color: var(--muted);
+      margin: 0 auto 20px;
+      max-width: 580px;
+    }
+
+    footer {
+      background: var(--navy-deep);
+      color: #d6e3eb;
+      padding: 24px 7%;
+      text-align: center;
+    }
+
+    @media (max-width: 900px) {
+      .service-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .hero {
+        background:
+          linear-gradient(rgba(6, 27, 45, 0.84), rgba(6, 27, 45, 0.9)),
+          url("./assets/images/content/huskystudy.jpeg") center / cover no-repeat;
+      }
+
+      .about-inner {
+        grid-template-columns: 0.8fr 1.2fr;
+      }
+
+      .cat-reflection-inner {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .navbar {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .nav-links {
+        gap: 15px;
+        overflow-x: auto;
+        padding-bottom: 4px;
+        width: 100%;
+      }
+
+      .hero {
+        min-height: 380px;
+        padding: 50px 6% 104px;
+      }
+
+      .hero p {
+        font-size: 18px;
+      }
+
+      .services {
+        padding-left: 5%;
+        padding-right: 5%;
+      }
+
+      .services-panel {
+        padding: 22px 16px;
+      }
+
+      .service-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .service-card {
+        min-height: 190px;
+      }
+
+      .quick-info {
+        align-items: stretch;
+        flex-direction: column;
+        gap: 18px;
+      }
+
+      .about {
+        padding: 56px 6%;
+      }
+
+      .about-inner {
+        grid-template-columns: 1fr;
+      }
+
+      .about-photo-wrap {
+        margin: 0 auto;
+        max-width: 390px;
+      }
+
+      .about-highlights {
+        grid-template-columns: 1fr;
+      }
+
+      .cat-reflection {
+        padding: 56px 6%;
+      }
+
+      .cat-reflection-copy {
+        padding: 24px;
+      }
+
+      .husky-runner {
+        transform: translate3d(calc(100vw - 112px), 0, 0) scale(0.82);
+        transform-origin: bottom left;
+      }
+
+      .husky-habitat {
+        height: 125px;
+        right: 1%;
+        width: 58vw;
+      }
+
+      .husky-habitat .husky-runner,
+      .husky-sprite-shell,
+      .husky-sprite {
+        height: 118px;
+        width: 118px;
+      }
+
+      .husky-habitat .husky-bubble {
+        bottom: 108px;
+        font-size: 12px;
+        left: -72px;
+      }
+
+      @keyframes husky-cross {
+        from { transform: translate3d(calc(100vw - 112px), 0, 0) scale(0.82); }
+        to { transform: translate3d(-132px, 0, 0) scale(0.82); }
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .husky-runner {
+        animation: none;
+        left: auto;
+        right: 4%;
+        transform: none;
+      }
+
+      .husky-habitat .husky-runner {
+        left: auto;
+        right: 0;
+        transform: none !important;
+        transition: none;
+      }
+
+      .husky-sprite {
+        animation: none !important;
+        background-position: 100% 33.333% !important;
+        transform: none !important;
+      }
+
+      .husky-puppy,
+      .real-husky-look,
+      .real-husky-image,
+      .real-husky-blink,
+      .husky-head,
+      .husky-ear,
+      .husky-eye,
+      .husky-eye::after,
+      .husky-leg,
+      .husky-tail-joint,
+      .husky-tail {
+        animation: none;
+      }
+    }
+
+
+    /* Draggable homepage cat */
+    .husky-habitat {
+      bottom: 18px;
+      height: 190px;
+      max-width: 560px;
+      pointer-events: none;
+      right: 2%;
+      width: 44vw;
+    }
+
+    .husky-habitat .husky-runner {
+      animation: none !important;
+      bottom: 0;
+      cursor: grab;
+      height: 170px;
+      left: auto;
+      right: 0;
+      touch-action: none;
+      transition: none !important;
+      width: 170px;
+    }
+
+    .husky-habitat .husky-runner.is-dragging {
+      cursor: grabbing;
+    }
+
+    .husky-sprite-shell {
+      animation: none !important;
+      height: 170px;
+      transform: none !important;
+      transition: none !important;
+      width: 170px;
+    }
+
+    .husky-sprite {
+      animation: none !important;
+      background-image: url("./assets/images/branding/yuexinmao-cat-transparent.gif");
+      background-position: center !important;
+      background-repeat: no-repeat;
+      background-size: contain !important;
+      filter: drop-shadow(0 9px 8px rgba(2, 17, 27, 0.26));
+      height: 170px;
+      transform: none !important;
+      width: 170px;
+      will-change: transform;
+    }
+
+    .husky-runner[data-state] .husky-sprite,
+    .husky-runner.is-hovered .husky-sprite {
+      background-position: center !important;
+      animation: none !important;
+    }
+
+    .husky-habitat .husky-bubble {
+      bottom: 148px;
+      left: 5px;
+    }
+
+    .husky-runner.is-dragging .husky-bubble,
+    .husky-runner:focus-visible .husky-bubble {
+      opacity: 1;
+      transform: translateY(0);
+      visibility: visible;
+    }
+
+    @media (max-width: 760px) {
+      .husky-habitat {
+        height: 136px;
+        width: 50vw;
+      }
+
+      .husky-habitat .husky-runner,
+      .husky-sprite-shell,
+      .husky-sprite {
+        height: 120px;
+        width: 120px;
+      }
+
+      .husky-habitat .husky-bubble {
+        bottom: 106px;
+        left: -6px;
+      }
+    }
+
+
+
+    /* Reliable draggable cat overlay */
+    .husky-habitat {
+      bottom: 0 !important;
+      height: 100vh !important;
+      left: 0 !important;
+      max-width: none !important;
+      pointer-events: none;
+      position: fixed !important;
+      right: auto !important;
+      top: 0 !important;
+      width: 100vw !important;
+      z-index: 1200;
+    }
+
+    .husky-habitat .husky-runner {
+      animation: none !important;
+      bottom: auto !important;
+      cursor: grab;
+      height: 150px !important;
+      left: 0 !important;
+      pointer-events: auto;
+      position: absolute !important;
+      right: auto !important;
+      top: 0 !important;
+      touch-action: none;
+      transform: translate3d(calc(100vw - 178px), calc(100vh - 178px), 0);
+      transition: none !important;
+      width: 150px !important;
+    }
+
+    .husky-habitat .husky-runner.is-dragging {
+      cursor: grabbing;
+    }
+
+    .husky-sprite-shell,
+    .husky-sprite,
+    .cat-mascot-img {
+      animation: none !important;
+      display: block;
+      height: 150px !important;
+      transform: none !important;
+      transition: none !important;
+      width: 150px !important;
+    }
+
+    .cat-mascot-img {
+      background: transparent !important;
+      filter: drop-shadow(0 9px 8px rgba(2, 17, 27, 0.26));
+      object-fit: contain;
+      user-select: none;
+      -webkit-user-drag: none;
+    }
+
+    .husky-habitat .husky-bubble {
+      bottom: 132px !important;
+      left: 8px !important;
+    }
+
+    @media (max-width: 760px) {
+      .husky-habitat .husky-runner,
+      .husky-sprite-shell,
+      .husky-sprite,
+      .cat-mascot-img {
+        height: 112px !important;
+        width: 112px !important;
+      }
+
+      .husky-habitat .husky-bubble {
+        bottom: 96px !important;
+      }
+    }
+
+  </style>
+<link rel="stylesheet" href="assets/christmas/village-world/style.css">
+<link rel="stylesheet" href="assets/christmas/christmas.css">
+</head>
+<body class="christmas-edition">
+  <nav class="navbar" aria-label="Main navigation">
+    <a class="brand" href="index.html">
+      <strong>HuskyDaddy</strong>
+      <span>Steve Liu · Personalized Tutoring</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="pages/clients.html">Results</a></li>
+      <li><a href="pages/contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="hero" aria-label="Christmas village and tutoring introduction">
+      <div id="christmas-village" aria-hidden="true"></div>
+      <div class="seasonal-intro"><span class="seasonal-kicker">A winter welcome</span><h2>Merry Christmas<br>&amp; Happy New Year</h2><p>Warm wishes from HuskyDaddy.</p></div>
+      <div class="hero-content">
+        <div class="eyebrow">Intelligence · Tenacity · Study Spirit</div>
+        <h1>Think deeper. Keep going.</h1>
+        <p>Personalized SSAT, SAT, English reading, and STEM tutoring with Steve Liu.</p>
+        <a class="button" href="#services">Choose a Service</a>
+      </div>
+
+      <div class="christmas-controls" aria-label="Christmas scene controls">
+        <fieldset><legend>Winter weather</legend><label><input type="radio" name="snow" value="off"> Snow off</label><label><input type="radio" name="snow" value="light" checked> Light snow</label><label><input type="radio" name="snow" value="heavy"> Heavy snow</label></fieldset>
+        <div class="music-controls"><button type="button" id="christmas-music" aria-pressed="false">Play music</button><label for="christmas-volume">Volume</label><input id="christmas-volume" type="range" min="0" max="0.5" step="0.01" value="0.12"><button id="christmas-motion" type="button" aria-pressed="false">Pause scene</button></div>
+        <p id="christmas-status" role="status">Music is off. Choose Play music for a gentle Jingle Bells arrangement.</p>
+        <a href="index-original.html">Classic homepage →</a>
+      </div>
+      <button type="button" id="christmas-santa" aria-label="Santa: show Christmas greeting"><svg viewBox="0 0 100 140" aria-hidden="true"><ellipse cx="52" cy="133" rx="43" ry="6" fill="#082b40" opacity=".3"/><path d="M63 75Q110 67 89 122H60" fill="#8c6540"/><path d="M23 82Q13 107 22 124H75L69 83Z" fill="#b53436"/><path d="M24 122H44V132H17V126M53 122H72L82 132H53" fill="#162939"/><path d="M25 98H73" stroke="#182b36" stroke-width="7"/><rect x="44" y="94" width="12" height="10" rx="1" fill="#ffc36a"/><circle cx="48" cy="60" r="24" fill="#f2c6aa"/><path d="M24 61Q18 89 48 99Q79 86 71 62L58 72H36Z" fill="#fff5df"/><path d="M22 43L44 8Q65 5 72 39Z" fill="#ba3538"/><path d="M23 42Q45 35 73 42" stroke="#fff4dc" stroke-width="10"/><circle cx="49" cy="10" r="8" fill="#fff4dc"/><circle cx="40" cy="57" r="2" fill="#162939"/><circle cx="58" cy="57" r="2" fill="#162939"/><circle cx="49" cy="66" r="5" fill="#e9a28b"/><g class="santa-wave"><path d="M27 85L10 69L5 44" fill="none" stroke="#ba3538" stroke-width="14" stroke-linecap="round"/><circle cx="5" cy="43" r="8" fill="#fff4dc"/></g></svg></button>
+      <p id="santa-greeting" role="status" hidden>Ho! Ho! Ho! Merry Christmas!</p>
+      <noscript><p class="christmas-fallback">A peaceful winter welcome. Enable JavaScript for the village, weather controls and optional music.</p></noscript>
+      <div class="husky-habitat" aria-label="Draggable cat mascot area">
+        <div
+          class="husky-runner"
+          data-state="idle"
+          role="button"
+          tabindex="0"
+          aria-label="Draggable cat mascot. Drag to move it."
+        >
+          <div class="husky-bubble" aria-hidden="true">Oh. You again.</div>
+          <div class="husky-sprite-shell">
+            <img class="husky-sprite cat-mascot-img" src="./assets/images/branding/yuexinmao-cat-transparent.gif" alt="Draggable cat mascot">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="services-panel">
+        <div class="section-heading">
+          <h2>Main Services</h2>
+          <p>Choose the area your student needs.</p>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card">
+            <h3>SSAT</h3>
+            <p>Verbal, reading, vocabulary, test strategy, and SSAT math preparation.</p>
+            <a class="button" href="pages/ssat.html">View SSAT</a>
+          </article>
+
+          <article class="service-card">
+            <h3>SAT</h3>
+            <p>Digital SAT reading, writing, vocabulary, grammar, and exam strategy.</p>
+            <a class="button" href="pages/sat.html">View SAT</a>
+          </article>
+
+          <article class="service-card">
+            <h3>English Language Arts (ELA)</h3>
+            <p>Active reading, comprehension, literature, inference, and summary skills.</p>
+            <a class="button" href="pages/readingtips.html">View Reading</a>
+          </article>
+
+          <article class="service-card">
+            <h3>STEM</h3>
+            <p>Math tutoring plus hands-on Arduino electronics and coding projects.</p>
+            <a class="button" href="pages/stem.html">Explore STEM</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="quick-info" aria-label="Teaching experience">
+      <div>
+        <strong>20+ Years</strong>
+        <span>Teaching experience</span>
+      </div>
+      <div>
+        <strong>5000+ Students</strong>
+        <span>Guided through learning and test preparation</span>
+      </div>
+      <div>
+        <strong>Personalized</strong>
+        <span>Lessons based on each student's needs</span>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-inner">
+        <div class="about-photo-wrap">
+          <img
+            class="about-photo"
+            src="./assets/images/content/steve-with-cat.jpeg"
+            alt="Steve Liu reading at a table with his cat"
+          >
+        </div>
+
+        <div class="about-copy">
+          <div class="eyebrow">Meet Your Teacher</div>
+          <h2>Hello, I’m Steve Liu.</h2>
+          <p>
+            I am an experienced educator who helps students build stronger academic
+            skills, better test strategies, and greater confidence.
+          </p>
+          <p>
+            My teaching is calm, structured, and personal. I look closely at how each
+            student reads, thinks, and solves problems, then build lessons around the
+            skills they need most.
+          </p>
+
+          <div class="about-highlights">
+            <div class="about-highlight">
+              <strong>Master of Education (M.Ed.)</strong>
+              <span>Educational Administration</span>
+            </div>
+            <div class="about-highlight">
+              <strong>20+ Years of Teaching</strong>
+              <span>Supporting students with patience and clear direction</span>
+            </div>
+          </div>
+
+          <a class="button" href="pages/contact.html">Learn With Steve</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cat-reflection" aria-labelledby="cat-reflection-title">
+      <div class="cat-reflection-inner">
+        <a class="cat-reflection-image" href="pages/reading_summary.html" aria-label="Open the miscellaneous page">
+          <img
+            src="./assets/images/content/whatcatsarethinking.PNG"
+            alt="A cat surrounded by physics formulas and diagrams"
+          >
+        </a>
+
+        <div class="cat-reflection-copy">
+          <div class="eyebrow">A Personal Note</div>
+          <h2 id="cat-reflection-title">I am, unmistakably, a cat person.</h2>
+          <p>
+            I am drawn to cats because their intelligence is subtle, independent,
+            and wonderfully difficult to predict. Their curious habits and sudden
+            changes of mood make them endlessly fascinating companions.
+          </p>
+          <p>
+            That quiet unpredictability is part of their charm: cats remind me that
+            observation, patience, and a sense of humor are essential parts of both
+            learning and living.
+          </p>
+          <a class="button" href="pages/reading_summary.html">Visit Miscellaneous</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact">
+      <h2>Not sure where to begin?</h2>
+      <p>Tell Steve about the student's goals and current challenges.</p>
+      <a class="button" href="pages/contact.html">Contact Steve</a>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 HuskyDaddy · Steve Liu · <a href="assets/christmas/LICENSES.md">Christmas credits</a>
+  </footer>
+
+  <script>
+    (() => {
+      const habitat = document.querySelector(".husky-habitat");
+      const puppy = habitat?.querySelector(".husky-runner");
+      const bubble = habitat?.querySelector(".husky-bubble");
+
+      if (!habitat || !puppy || !bubble) return;
+
+      let dragging = false;
+      let pointerId = null;
+      let startPointerX = 0;
+      let startPointerY = 0;
+      let startX = 0;
+      let startY = 0;
+      let currentX = 0;
+      let currentY = 0;
+      let speechTimer;
+      let hideSpeechTimer;
+      let lastPhrase = "";
+
+      const storageKey = "huskydaddy-draggable-cat-position";
+      const phrases = {
+        idle: [
+          "Oh. You again.",
+          "Fine. Let's learn.",
+          "I was napping, but sure.",
+          "Another lesson? Bold choice.",
+          "I'm awake. That's already progress.",
+          "Focus. My nap depends on it.",
+          "Finish the task, then we discuss snacks."
+        ],
+        click: [
+          "You clicked me. Ambitious.",
+          "Yes, I'm still judging the homework.",
+          "Read carefully. I dislike repeating myself.",
+          "Confidence is nice. Accuracy is better.",
+          "Think first. Panic later.",
+          "You can do this. I am mildly surprised too."
+        ],
+        drag: [
+          "Careful. This is premium cat cargo.",
+          "Place me somewhere productive.",
+          "Fine, rearrange the genius.",
+          "Dragging me counts as exercise. For you.",
+          "Try not to drop the academic advisor.",
+          "I moved. That is enough effort for both of us."
+        ],
+        blurt: [
+          "Mistakes are fine. Repeating them is a lifestyle choice.",
+          "One problem at a time. I have only one patience.",
+          "If it feels hard, your brain is probably doing something.",
+          "Guessing is not a strategy. It is a cry for help.",
+          "Slow is acceptable. Careless is expensive.",
+          "The answer is hiding in the details. Rude, but true.",
+          "Learning builds character. Unfortunately.",
+          "Your pencil knows nothing. You must guide it."
+        ]
+      };
+
+      const pickPhrase = (group) => {
+        const list = phrases[group] || phrases.idle;
+        let phrase = list[Math.floor(Math.random() * list.length)];
+        if (list.length > 1) {
+          while (phrase === lastPhrase) {
+            phrase = list[Math.floor(Math.random() * list.length)];
+          }
+        }
+        lastPhrase = phrase;
+        return phrase;
+      };
+
+      const speak = (group = "idle", linger = 3600) => {
+        window.clearTimeout(hideSpeechTimer);
+        bubble.textContent = pickPhrase(group);
+        puppy.classList.add("is-speaking");
+        hideSpeechTimer = window.setTimeout(() => {
+          if (!dragging) puppy.classList.remove("is-speaking");
+        }, linger);
+      };
+
+      const scheduleBlurt = () => {
+        window.clearTimeout(speechTimer);
+        const delay = 8500 + Math.random() * 12000;
+        speechTimer = window.setTimeout(() => {
+          if (!document.hidden && !dragging) speak("blurt", 5200);
+          scheduleBlurt();
+        }, delay);
+      };
+
+      const bounds = () => ({
+        maxX: Math.max(0, window.innerWidth - puppy.offsetWidth - 18),
+        maxY: Math.max(0, window.innerHeight - puppy.offsetHeight - 18)
+      });
+
+      const place = (x, y, save = false) => {
+        const limit = bounds();
+        currentX = Math.max(0, Math.min(limit.maxX, x));
+        currentY = Math.max(0, Math.min(limit.maxY, y));
+        puppy.style.transform = `translate3d(${currentX}px, ${currentY}px, 0)`;
+        if (save) {
+          localStorage.setItem(storageKey, JSON.stringify({ x: currentX, y: currentY }));
+        }
+      };
+
+      const restorePosition = () => {
+        try {
+          const saved = JSON.parse(localStorage.getItem(storageKey) || "null");
+          if (saved && Number.isFinite(saved.x) && Number.isFinite(saved.y)) {
+            place(saved.x, saved.y);
+            return;
+          }
+        } catch (error) {
+          localStorage.removeItem(storageKey);
+        }
+        place(bounds().maxX, bounds().maxY);
+      };
+
+      puppy.addEventListener("pointerdown", (event) => {
+        dragging = true;
+        pointerId = event.pointerId;
+        startPointerX = event.clientX;
+        startPointerY = event.clientY;
+        startX = currentX;
+        startY = currentY;
+        puppy.setPointerCapture(pointerId);
+        puppy.classList.add("is-dragging");
+        speak("drag", 999999);
+      });
+
+      puppy.addEventListener("pointermove", (event) => {
+        if (!dragging || event.pointerId !== pointerId) return;
+        event.preventDefault();
+        place(startX + event.clientX - startPointerX, startY + event.clientY - startPointerY);
+      });
+
+      const finishDrag = (event) => {
+        if (!dragging || event.pointerId !== pointerId) return;
+        dragging = false;
+        puppy.classList.remove("is-dragging");
+        place(currentX, currentY, true);
+        speak("drag", 3600);
+      };
+
+      puppy.addEventListener("pointerup", finishDrag);
+      puppy.addEventListener("pointercancel", finishDrag);
+      puppy.addEventListener("click", () => {
+        if (!dragging) speak("click", 4200);
+      });
+
+      puppy.addEventListener("keydown", (event) => {
+        const step = event.shiftKey ? 20 : 8;
+        if (event.key === "ArrowLeft") place(currentX - step, currentY, true);
+        else if (event.key === "ArrowRight") place(currentX + step, currentY, true);
+        else if (event.key === "ArrowUp") place(currentX, currentY - step, true);
+        else if (event.key === "ArrowDown") place(currentX, currentY + step, true);
+        else return;
+        event.preventDefault();
+      });
+
+      document.addEventListener("visibilitychange", () => {
+        if (document.hidden) {
+          window.clearTimeout(speechTimer);
+          window.clearTimeout(hideSpeechTimer);
+          puppy.classList.remove("is-speaking");
+        } else {
+          scheduleBlurt();
+        }
+      });
+
+      window.addEventListener("resize", () => place(currentX, currentY, true), { passive: true });
+      restorePosition();
+      speak("idle", 3800);
+      scheduleBlurt();
+    })();
+  </script>
+<script type="module" src="assets/christmas/christmas.js"></script>
+</body>
+</html>
