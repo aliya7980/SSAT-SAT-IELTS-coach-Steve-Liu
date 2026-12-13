@@ -77,10 +77,6 @@ function syncMotion(){const paused=manuallyPaused||motion.matches||navigator.con
 document.getElementById('christmas-motion').addEventListener('click',event=>{manuallyPaused=!manuallyPaused;event.currentTarget.setAttribute('aria-pressed',String(manuallyPaused));event.currentTarget.textContent=manuallyPaused?'Resume scene':'Pause scene';syncMotion();});
 motion.addEventListener('change',()=>{if(motion.matches){weather='off';updateWeather();}syncMotion();});
 new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;syncMotion();}).observe(document.querySelector('.hero'));
-let greetingTimer;
-function greet(){const bubble=document.getElementById('santa-greeting');bubble.hidden=false;clearTimeout(greetingTimer);greetingTimer=setTimeout(()=>bubble.hidden=true,4500);}
-document.getElementById('christmas-santa').addEventListener('click',greet);
-const greetingInterval=setInterval(()=>{if(!document.hidden&&visible&&!motion.matches&&!manuallyPaused)greet();},36000);
 const musicButton = document.getElementById('christmas-music');
 const volume = document.getElementById('christmas-volume');
 const audio = new Audio();
@@ -133,6 +129,6 @@ document.addEventListener('visibilitychange', () => {
     status.textContent = 'Music paused while the page was hidden. Play to resume.';
   }
 });
-window.addEventListener('pagehide',()=>{stopMusic();clearInterval(greetingInterval);clearTimeout(greetingTimer);world.destroy();});
+window.addEventListener('pagehide',()=>{stopMusic();world.destroy();});
 window.addEventListener('pageshow',event=>{if(event.persisted)location.reload();});
 updateWeather();syncMotion();
