@@ -88,32 +88,32 @@ class ChristmasVillage extends Dorfwelt {
         const color = bulbColors[(bulb + row * 2) % bulbColors.length];
         const wave = moving ? currentPattern(t, row, bulb) * (1 - blend) + nextPattern(t, row, bulb) * blend : .8;
         const brightness = .1 + .9 * wave;
-        this.glow(x, bulbY, 9 + 9 * wave, color, .65 * brightness);
-        this.ellipse(x, bulbY, 3.1, 3.6, `rgba(${color.join(',')},${brightness})`);
-        this.ellipse(x - .6, bulbY - .8, 1.25, 1.25, `rgba(255,250,239,${brightness ** 2})`);
+        this.glow(x, bulbY, 14 + 12 * wave, color, .9 * brightness);
+        this.ellipse(x, bulbY, 4.1, 4.6, `rgba(${color.join(',')},${brightness})`);
+        this.ellipse(x - .6, bulbY - .8, 1.65, 1.65, `rgba(255,250,239,${brightness ** 2})`);
       }
     }
 
     const starY = -235;
     const pulse = moving ? lightWave(t * Math.PI / 3) : .75;
-    this.glow(0, starY, 37 + 22 * pulse, [255, 177, 71], .16 + .39 * pulse);
-    this.glow(0, starY, 22, [255, 230, 163], .23 + .43 * pulse);
+    this.glow(0, starY, 45 + 30 * pulse, [255, 193, 96], .19 + .53 * pulse);
+    this.glow(0, starY, 28, [255, 239, 182], .29 + .52 * pulse);
     for (let ray = 0; ray < 8; ray++) {
       const angle = ray * Math.PI / 4;
       const dx = Math.cos(angle), dy = Math.sin(angle);
       const glitter = moving ? lightWave(t * 2.1 - ray * .78) ** 4 : .42;
-      const tip = 27 + 13 * glitter;
+      const tip = 30 + 17 * glitter;
       this.line(dx * 20, starY + dy * 20, dx * tip, starY + dy * tip,
-        `rgba(255,230,160,${.06 + .8 * glitter * pulse})`, 1.2);
+        `rgba(255,230,160,${.12 + .84 * glitter * pulse})`, 1.6);
     }
     let star = '';
     for (let point = 0; point < 10; point++) {
       const angle = -Math.PI / 2 + point * Math.PI / 5;
-      const radius = point % 2 ? 7 : 17;
+      const radius = point % 2 ? 8 : 19;
       star += `${point ? 'L' : 'M'}${Math.cos(angle) * radius} ${starY + Math.sin(angle) * radius}`;
     }
-    const gold = Math.round(184 + 65 * pulse);
-    this.path(star + 'Z', `rgb(255,${gold},${Math.round(92 + 114 * pulse)})`);
+    const gold = Math.round(198 + 55 * pulse);
+    this.path(star + 'Z', `rgb(255,${gold},${Math.round(116 + 122 * pulse)})`);
     for(const [x,y,color] of [[-43,-3,'#a9383e'],[18,3,'#d2aa58'],[-8,12,'#2e7670']]){this.rect(x,y-18,24,22,color);this.rect(x+10,y-18,4,22,'#ffe6a3');this.line(x,y-11,x+24,y-11,'#ffe6a3',3);}
     c.restore();
   }
