@@ -81,17 +81,58 @@ let greetingTimer;
 function greet(){const bubble=document.getElementById('santa-greeting');bubble.hidden=false;clearTimeout(greetingTimer);greetingTimer=setTimeout(()=>bubble.hidden=true,4500);}
 document.getElementById('christmas-santa').addEventListener('click',greet);
 const greetingInterval=setInterval(()=>{if(!document.hidden&&visible&&!motion.matches&&!manuallyPaused)greet();},36000);
-// Original music-box arrangement of the traditional Jingle Bells chorus (1857).
-const notes=[['E5',1],['E5',1],['E5',2],['E5',1],['E5',1],['E5',2],['E5',1],['G5',1],['C5',1.5],['D5',.5],['E5',4],['F5',1],['F5',1],['F5',1.5],['F5',.5],['F5',1],['E5',1],['E5',1],['E5',.5],['E5',.5],['E5',1],['D5',1],['D5',1],['E5',1],['D5',2],['G5',2],['E5',1],['E5',1],['E5',2],['E5',1],['E5',1],['E5',2],['E5',1],['G5',1],['C5',1.5],['D5',.5],['E5',4],['F5',1],['F5',1],['F5',1],['F5',1],['F5',1],['E5',1],['E5',1],['E5',.5],['E5',.5],['G5',1],['G5',1],['F5',1],['D5',1],['C5',4]];
-const frequencies={C5:523.25,D5:587.33,E5:659.25,F5:698.46,G5:783.99};
-let audio,master,playing=false,desiredMusic=false,nextNote=0,noteIndex=0,musicTimer;
-const voices=new Set();const musicButton=document.getElementById('christmas-music');const volume=document.getElementById('christmas-volume');
-function stopMusic(){playing=false;clearInterval(musicTimer);if(master&&audio){master.gain.cancelScheduledValues(audio.currentTime);master.gain.setTargetAtTime(0,audio.currentTime,.015);for(const voice of voices){try{voice.stop(audio.currentTime+.06);}catch{}}voices.clear();}musicButton.textContent='Play music';musicButton.setAttribute('aria-pressed','false');}
-function scheduleNotes(){if(!playing)return;while(nextNote<audio.currentTime+.2){const [note,beats]=notes[noteIndex++%notes.length];const osc=audio.createOscillator(),gain=audio.createGain();osc.type='sine';osc.frequency.value=frequencies[note];gain.gain.setValueAtTime(0,nextNote);gain.gain.linearRampToValueAtTime(.23,nextNote+.015);gain.gain.exponentialRampToValueAtTime(.001,nextNote+Math.min(beats*.53,1.2));osc.connect(gain);gain.connect(master);osc.start(nextNote);osc.stop(nextNote+1.3);voices.add(osc);osc.onended=()=>{voices.delete(osc);osc.disconnect();gain.disconnect();};nextNote+=beats*.53;if(noteIndex%notes.length===0)nextNote+=2;}}
-async function startMusic(){if(playing)return;try{if(!audio){const Audio=window.AudioContext||window.webkitAudioContext;if(!Audio)throw Error();audio=new Audio();master=audio.createGain();master.gain.value=0;master.connect(audio.destination);}await audio.resume();if(!desiredMusic||document.hidden||playing)return;playing=true;master.gain.setTargetAtTime(+volume.value,audio.currentTime,.2);nextNote=audio.currentTime+.05;scheduleNotes();musicTimer=setInterval(scheduleNotes,100);musicButton.textContent='Pause music';musicButton.setAttribute('aria-pressed','true');status.textContent='Playing an original, synthesized Jingle Bells arrangement.';}catch{desiredMusic=false;status.textContent='Music is unavailable in this browser. The village and learning links still work.';}}
-musicButton.addEventListener('click',()=>{desiredMusic=!desiredMusic;if(desiredMusic)startMusic();else{stopMusic();status.textContent='Music paused. Play to continue.';}});
-volume.addEventListener('input',()=>{if(master&&playing)master.gain.setTargetAtTime(+volume.value,audio.currentTime,.05);});
-document.addEventListener('visibilitychange',()=>{syncMotion();if(document.hidden){stopMusic();desiredMusic=false;status.textContent='Music paused while the page was hidden. Play to resume.';}});
+const musicButton = document.getElementById('christmas-music');
+const volume = document.getElementById('christmas-volume');
+const audio = new Audio();
+audio.preload = 'none';
+audio.loop = true;
+audio.volume = Number(volume.value);
+let playRequest = 0;
+
+function stopMusic() {
+  playRequest++;
+  audio.pause();
+  musicButton.textContent = 'Play music';
+  musicButton.setAttribute('aria-pressed', 'false');
+}
+
+async function startMusic() {
+  const request = ++playRequest;
+  musicButton.textContent = 'Pause music';
+  musicButton.setAttribute('aria-pressed', 'true');
+  if (!audio.getAttribute('src')) {
+    audio.src = new URL('./somewhere-in-my-memory.mp3', import.meta.url).href;
+  }
+  try {
+    await audio.play();
+    if (request === playRequest) status.textContent = 'Playing “Somewhere in My Memory.”';
+  } catch (error) {
+    if (request !== playRequest) return;
+    stopMusic();
+    status.textContent = error.name === 'NotAllowedError'
+      ? 'Press Play music to hear “Somewhere in My Memory.”'
+      : 'Unable to play the Christmas track.';
+  }
+}
+
+musicButton.addEventListener('click', () => {
+  if (musicButton.getAttribute('aria-pressed') === 'true') {
+    stopMusic();
+    status.textContent = 'Music paused. Play to continue.';
+  } else {
+    startMusic();
+  }
+});
+if (!document.hidden) startMusic();
+
+volume.addEventListener('input', () => { audio.volume = Number(volume.value); });
+document.addEventListener('visibilitychange', () => {
+  syncMotion();
+  if (document.hidden && musicButton.getAttribute('aria-pressed') === 'true') {
+    stopMusic();
+    status.textContent = 'Music paused while the page was hidden. Play to resume.';
+  }
+});
 window.addEventListener('pagehide',()=>{stopMusic();clearInterval(greetingInterval);clearTimeout(greetingTimer);world.destroy();});
 window.addEventListener('pageshow',event=>{if(event.persisted)location.reload();});
 updateWeather();syncMotion();
