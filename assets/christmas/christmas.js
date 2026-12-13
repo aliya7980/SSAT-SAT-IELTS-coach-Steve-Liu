@@ -6,6 +6,13 @@ const storageKey = 'huskydaddy-christmas-weather';
 let weather = 'light';
 try { const saved = localStorage.getItem(storageKey); if (['off','light','heavy'].includes(saved)) weather = saved; } catch {}
 if (motion.matches) weather = 'off';
+const lightWave = angle => .5 + .5 * Math.cos(angle);
+const treePatterns = [
+  (t, row, bulb) => lightWave(t * 2.4 - row * 1.2 - bulb * .26),
+  (t, row, bulb) => lightWave(t * 1.75 + ((row + bulb) % 2) * Math.PI),
+  (t, row, bulb) => lightWave(t * 2 + row * 1.8 + bulb * 2.3) ** 3,
+];
+
 class ChristmasVillage extends Dorfwelt {
   sky() {
     const gradient = this.ctx.createLinearGradient(0,this.skyTop,0,530);
@@ -63,6 +70,14 @@ class ChristmasVillage extends Dorfwelt {
       [255, 224, 82], [255, 109, 199],
     ];
     const moving = this.moving();
+    const t = this.elapsed;
+    const patternLength = 8;
+    const patternIndex = Math.floor(t / patternLength) % treePatterns.length;
+    const transition = Math.max(0, t % patternLength - (patternLength - 1));
+    const blend = transition ** 2 * (3 - 2 * transition);
+    const currentPattern = treePatterns[patternIndex];
+    const nextPattern = treePatterns[(patternIndex + 1) % treePatterns.length];
+
     for (let row = 0; row < 4; row++) {
       const y = -185 + row * 43;
       const width = 34 + row * 17;
@@ -71,14 +86,34 @@ class ChristmasVillage extends Dorfwelt {
         const x = offset * width * .32;
         const bulbY = y + 23 - Math.abs(offset) * 3;
         const color = bulbColors[(bulb + row * 2) % bulbColors.length];
-        const brightness = moving ? .76 + .24 * Math.sin(this.elapsed * 1.8 + row * 2.4 + bulb * 1.9) : .85;
-        this.glow(x, bulbY, 13, color, .58 * brightness);
+        const wave = moving ? currentPattern(t, row, bulb) * (1 - blend) + nextPattern(t, row, bulb) * blend : .8;
+        const brightness = .1 + .9 * wave;
+        this.glow(x, bulbY, 9 + 9 * wave, color, .65 * brightness);
         this.ellipse(x, bulbY, 3.1, 3.6, `rgba(${color.join(',')},${brightness})`);
-        this.ellipse(x - .6, bulbY - .8, 1.25, 1.25, `rgba(255,250,239,${brightness * .8})`);
+        this.ellipse(x - .6, bulbY - .8, 1.25, 1.25, `rgba(255,250,239,${brightness ** 2})`);
       }
     }
-    this.glow(0,-235,37,[255,195,106],.35);
-    let star='';for(let i=0;i<10;i++){const a=-Math.PI/2+i*Math.PI/5,r=i%2?7:17;star+=`${i?'L':'M'}${Math.cos(a)*r} ${-235+Math.sin(a)*r}`;}this.path(star+'Z','#ffe6a3');
+
+    const starY = -235;
+    const pulse = moving ? lightWave(t * Math.PI / 3) : .75;
+    this.glow(0, starY, 37 + 22 * pulse, [255, 177, 71], .16 + .39 * pulse);
+    this.glow(0, starY, 22, [255, 230, 163], .23 + .43 * pulse);
+    for (let ray = 0; ray < 8; ray++) {
+      const angle = ray * Math.PI / 4;
+      const dx = Math.cos(angle), dy = Math.sin(angle);
+      const glitter = moving ? lightWave(t * 2.1 - ray * .78) ** 4 : .42;
+      const tip = 27 + 13 * glitter;
+      this.line(dx * 20, starY + dy * 20, dx * tip, starY + dy * tip,
+        `rgba(255,230,160,${.06 + .8 * glitter * pulse})`, 1.2);
+    }
+    let star = '';
+    for (let point = 0; point < 10; point++) {
+      const angle = -Math.PI / 2 + point * Math.PI / 5;
+      const radius = point % 2 ? 7 : 17;
+      star += `${point ? 'L' : 'M'}${Math.cos(angle) * radius} ${starY + Math.sin(angle) * radius}`;
+    }
+    const gold = Math.round(184 + 65 * pulse);
+    this.path(star + 'Z', `rgb(255,${gold},${Math.round(92 + 114 * pulse)})`);
     for(const [x,y,color] of [[-43,-3,'#a9383e'],[18,3,'#d2aa58'],[-8,12,'#2e7670']]){this.rect(x,y-18,24,22,color);this.rect(x+10,y-18,4,22,'#ffe6a3');this.line(x,y-11,x+24,y-11,'#ffe6a3',3);}
     c.restore();
   }
