@@ -12,16 +12,39 @@ class ChristmasVillage extends Dorfwelt {
     gradient.addColorStop(0,'#06172e'); gradient.addColorStop(.55,'#082b40'); gradient.addColorStop(1,'#176071');
     this.horizon=[23,96,113]; this.rect(0,this.skyTop,1440,720-this.skyTop,gradient);
   }
-  window(x,y,index,width=12) {
-    super.window(x,y,index,width);
-    // Slow independent sine components give each window an irregular candle glow.
-    const t=this.elapsed;
-    const intensity=this.moving() ? .81+.10*Math.sin(t*.67+index)+.06*Math.sin(t*1.11+index*2.7) : .85;
-    this.glow(x+width/2,y+7,32,[255,195,106],intensity*.25);
-    this.rect(x+1,y+1,width-2,11,`rgba(255,230,163,${intensity})`);
-    this.ellipse(x+width/2,y+32,width*1.9,4,`rgba(255,195,106,${intensity*.15})`);
-    this.line(x+width/2,y,x+width/2,y+13,'#6d6751',1);
-    this.line(x,y+5,x+width,y+5,'#6d6751',1);
+  house(x, y, scale, type) {
+    this.cottageX = x;
+    try {
+      super.house(x, y, scale, type);
+    } finally {
+      this.cottageX = undefined;
+    }
+  }
+
+  window(x, y, index, width = 12) {
+    if (this.cottageX === undefined) {
+      super.window(x, y, index, width);
+      return;
+    }
+
+    const t = this.elapsed;
+    const moving = this.moving();
+    const period = 18 + this.cottageX % 9;
+    const phase = (t + this.cottageX * .37) % period;
+    // Each cottage has a four-second dark interval and a short fade on either side.
+    const level = moving ? Math.max(0, Math.min(1, phase - 4, period - phase)) : 1;
+    const flicker = moving ? .81 + .10 * Math.sin(t * .67 + index) + .06 * Math.sin(t * 1.11 + index * 2.7) : .85;
+    const intensity = level * flicker;
+
+    this.rect(x - 2, y - 2, width + 4, 17, '#53584b');
+    this.rect(x, y, width, 13, '#1a2e36');
+    if (intensity > 0) {
+      this.glow(x + width / 2, y + 7, 32, [255, 195, 106], intensity * .25);
+      this.rect(x + 1, y + 1, width - 2, 11, `rgba(255,230,163,${intensity})`);
+      this.ellipse(x + width / 2, y + 32, width * 1.9, 4, `rgba(255,195,106,${intensity * .15})`);
+    }
+    this.line(x + width / 2, y, x + width / 2, y + 13, '#6d6751', 1);
+    this.line(x, y + 5, x + width, y + 5, '#6d6751', 1);
   }
   specials() {
     super.specials();
