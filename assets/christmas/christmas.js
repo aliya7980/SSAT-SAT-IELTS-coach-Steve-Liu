@@ -56,11 +56,25 @@ class ChristmasVillage extends Dorfwelt {
       const y=-185+i*43,w=34+i*17;
       this.path(`M0 ${y-43}Q${-w*.4} ${y-3} ${-w} ${y+35}Q0 ${y+53} ${w} ${y+35}Q${w*.4} ${y-3} 0 ${y-43}Z`,i%2?'#164b45':'#1b5b50');
       this.path(`M0 ${y-43}L${-w*.55} ${y+9}Q0 ${y+23} ${w*.55} ${y+9}Z`,'#dce9e8');
-      for(let j=0;j<5;j++) {
-        const x=(j-2)*w*.32,ly=y+23+Math.abs(j-2)*-3;
-        this.ellipse(x,ly,3,4,j%2?'#ffc36a':'#bd393e');
-        const glow=this.moving()?.66+.2*Math.sin(this.elapsed*.8+i+j):.8;
-        this.glow(x,ly,8,[255,230,163],glow*.35);this.ellipse(x,ly-10,1.8,1.8,'#ffe6a3');
+    }
+
+    const bulbColors = [
+      [77, 255, 137], [255, 76, 85], [79, 173, 255],
+      [255, 224, 82], [255, 109, 199],
+    ];
+    const moving = this.moving();
+    for (let row = 0; row < 4; row++) {
+      const y = -185 + row * 43;
+      const width = 34 + row * 17;
+      for (let bulb = 0; bulb < 5; bulb++) {
+        const offset = bulb - 2;
+        const x = offset * width * .32;
+        const bulbY = y + 23 - Math.abs(offset) * 3;
+        const color = bulbColors[(bulb + row * 2) % bulbColors.length];
+        const brightness = moving ? .76 + .24 * Math.sin(this.elapsed * 1.8 + row * 2.4 + bulb * 1.9) : .85;
+        this.glow(x, bulbY, 13, color, .58 * brightness);
+        this.ellipse(x, bulbY, 3.1, 3.6, `rgba(${color.join(',')},${brightness})`);
+        this.ellipse(x - .6, bulbY - .8, 1.25, 1.25, `rgba(255,250,239,${brightness * .8})`);
       }
     }
     this.glow(0,-235,37,[255,195,106],.35);
