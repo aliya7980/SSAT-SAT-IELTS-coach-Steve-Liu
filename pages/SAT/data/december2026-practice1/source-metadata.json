@@ -1,0 +1,30 @@
+{
+  "testId": "december2026-practice1",
+  "sources": [
+    {
+      "role": "questions",
+      "fileName": "2026年12月第1套-题目文本-分享版.pdf",
+      "sha256": "af8247be194be3b458d67a75cdc12b54d83a0159b889e8f3b6480ff3a0b22cd0",
+      "sizeBytes": 87319768
+    },
+    {
+      "role": "answerKey",
+      "fileName": "2026年12月第1套-答案解析-分享版.pdf",
+      "sha256": "a38be1b4ea212c9a4c2b95b80c0a5f6215634bff60d67f32cb7a918bad683f25",
+      "sizeBytes": 44015468
+    }
+  ],
+  "questionPdfPages": [
+    8,
+    44
+  ],
+  "excludedQuestionPdfPages": [
+    15,
+    27
+  ],
+  "answerKeyPdfPages": [
+    3,
+    5
+  ],
+  "scope": "Reading and Writing Modules 1 and 2."
+}

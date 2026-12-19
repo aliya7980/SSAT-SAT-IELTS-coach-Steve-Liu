@@ -100,3 +100,17 @@ On the current mock test page, open **Teacher**, enter the existing teacher acce
 SVG layers are inside the content's scrolling flow, with separate passage, prompt, and answer regions. They do not cover navigation or the inline controls. Normalized region coordinates adapt to region-size changes; after a responsive text reflow, marks scale with their region rather than following individual words.
 
 Validation: `node tools/check-sat-teacher-ink.cjs` exercises the actual pointer handlers for mouse, stylus, and touch, the teacher gate, pen on/off, Undo/Clear, scrolling coordinates, question/module/test isolation, navigation, page exit, and a fresh-page instance. `node tools/check-sat-tests.cjs` covers teacher unlocking/return and existing scoring, saved progress, results, and resume across all four sets. Browser visual QA could not run because this session cannot bind a local preview server.
+
+## December 2026 Practice 1
+
+The December set uses question PDF pages 8–44, skipping the advertising inserts on pages 15 and 27. The 54 answer letters come from pages 3–5 of the answer PDF. The set includes both Reading and Writing modules, with the same 32-minute timers, saved progress, results, and teacher tools as the other mocks. The test files, transcription, and source metadata are in `data/december2026-practice1/`.
+
+| Module | Question | PDF page | Printed page | Visual |
+|---|---|---|---|---|
+| 1 | 9 | 12 | 10 | Home video game systems and worldwide unit sales |
+| 1 | 11 | 14 | 12 | Commodity prices under two agricultural trade reforms |
+| 2 | 10 | 33 | 29 | Form 4720 filings and penalties |
+
+The three visuals were cropped directly from the question PDF and retain its watermark. Their crop coordinates are in the visual manifest. The question text was transcribed using OCR with manual corrections. Module 1 Question 26 uses both “Sato” and “Soto” in the original, and those spellings and the supplied answer C are preserved.
+
+The December web test omits promotional text from Module 1 questions 3, 7, 13, 21, and 26 and Module 2 questions 4, 8, 15, 22, and 26. The source question PDF includes external link annotations on PDF pages 39 and 62. PDF annotations do not carry over to the web test's PNG crops.

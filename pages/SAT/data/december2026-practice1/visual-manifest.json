@@ -1,0 +1,71 @@
+[
+  {
+    "testId": "december2026-practice1",
+    "module": 1,
+    "questionNumber": 9,
+    "sourcePdfPageIndex": 11,
+    "sourcePdfPageNumber": 12,
+    "printedPageNumber": 10,
+    "cropCoordinates": [
+      216,
+      965,
+      1274,
+      1378
+    ],
+    "cropCoordinateUnits": "pixels",
+    "renderWidth": 1488,
+    "renderHeight": 2104,
+    "renderScale": 2.5,
+    "imageFilename": "images/december2026-practice1/m1-q09-table.png",
+    "imageWidth": 1058,
+    "imageHeight": 413,
+    "verifiedQuestionMatch": true,
+    "method": "Direct crop from the rendered source PDF."
+  },
+  {
+    "testId": "december2026-practice1",
+    "module": 1,
+    "questionNumber": 11,
+    "sourcePdfPageIndex": 13,
+    "sourcePdfPageNumber": 14,
+    "printedPageNumber": 12,
+    "cropCoordinates": [
+      175,
+      268,
+      1369,
+      716
+    ],
+    "cropCoordinateUnits": "pixels",
+    "renderWidth": 1488,
+    "renderHeight": 2104,
+    "renderScale": 2.5,
+    "imageFilename": "images/december2026-practice1/m1-q11-table.png",
+    "imageWidth": 1194,
+    "imageHeight": 448,
+    "verifiedQuestionMatch": true,
+    "method": "Direct crop from the rendered source PDF."
+  },
+  {
+    "testId": "december2026-practice1",
+    "module": 2,
+    "questionNumber": 10,
+    "sourcePdfPageIndex": 32,
+    "sourcePdfPageNumber": 33,
+    "printedPageNumber": 29,
+    "cropCoordinates": [
+      374,
+      268,
+      1114,
+      850
+    ],
+    "cropCoordinateUnits": "pixels",
+    "renderWidth": 1488,
+    "renderHeight": 2104,
+    "renderScale": 2.5,
+    "imageFilename": "images/december2026-practice1/m2-q10-chart.png",
+    "imageWidth": 740,
+    "imageHeight": 582,
+    "verifiedQuestionMatch": true,
+    "method": "Direct crop from the rendered source PDF."
+  }
+]
