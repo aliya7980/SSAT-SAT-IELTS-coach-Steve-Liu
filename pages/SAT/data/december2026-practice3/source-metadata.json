@@ -1,0 +1,51 @@
+{
+  "testId": "december2026-practice3",
+  "sources": [
+    {
+      "role": "questions",
+      "sha256": "5fed8756b47a89f7d1bf50b2a35281251b17639cbc64afd9712459e3b54e4559",
+      "sizeBytes": 9780947,
+      "libraryFileId": "libfile_63f96f899388819185f5294aeb51667a"
+    },
+    {
+      "role": "answerKey",
+      "sha256": "f7de1aac669c195f142bf06a33cdb9bf28d7382f1b8668b4de801f4cdc5c430e",
+      "sizeBytes": 16961217,
+      "libraryFileId": "libfile_602bd23737848191889289619549eace"
+    }
+  ],
+  "questionPdfPages": [
+    [
+      3,
+      19
+    ]
+  ],
+  "excludedQuestionPdfPages": [],
+  "answerKeyPdfPages": [
+    3,
+    4,
+    10
+  ],
+  "removedPromotions": [
+    [
+      1,
+      5
+    ],
+    [
+      1,
+      16
+    ],
+    [
+      1,
+      17
+    ],
+    [
+      1,
+      24
+    ]
+  ],
+  "answerKeyNotes": [
+    "Question 3 is labeled A in the listing and explanation heading, but the explanation identifies “collaboration with,” choice C in the question PDF. C is used for scoring.",
+    "Question 26 is omitted from the answer contents page. The explanation on PDF page 10 supplies B."
+  ]
+}

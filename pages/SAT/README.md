@@ -114,3 +114,20 @@ The December set uses question PDF pages 8–44, skipping the advertising insert
 The three visuals were cropped directly from the question PDF and retain its watermark. Their crop coordinates are in the visual manifest. The question text was transcribed using OCR with manual corrections. Module 1 Question 26 uses both “Sato” and “Soto” in the original, and those spellings and the supplied answer C are preserved.
 
 The December web test omits promotional text from Module 1 questions 3, 7, 13, 21, and 26 and Module 2 questions 4, 8, 15, 22, and 26. The source question PDF includes external link annotations on PDF pages 39 and 62. PDF annotations do not carry over to the web test's PNG crops.
+
+## December Suites 2 and 3
+
+Suite 2 imports 54 Reading and Writing questions from question PDF pages 7–48. PDF page 17 is an advertisement and is excluded. Suite 3 imports the 27 questions in the supplied deduplicated Reading and Writing PDF, using a single 32-minute module. Both suites have their own progress, results, and teacher tools.
+
+| Suite | Module | Question | PDF page | Visual |
+|---|---|---|---|---|
+| 2 | 1 | 9 | 13 | Orangutan diet overlap chart |
+| 2 | 1 | 11 | 15 | Migrating animal travel distance table |
+| 2 | 2 | 11 | 36 | Painting enjoyment correlations table |
+| 2 | 2 | 13 | 38 | Cooling and energy efficiency chart |
+
+The two charts use direct source crops with pale watermark colors suppressed. The two tables needed only cropping. All four visuals were compared with the original pages for completeness and legibility. Suite 3 has no source figures.
+
+Seven embedded promotions were excluded from Suite 2 and four from Suite 3. Suite 2's question PDF has an external link on PDF page 72, outside the imported Reading and Writing section. Its answer PDF and the two Suite 3 PDFs contain internal navigation links, with no external link annotations found. Source page headers, footers, QR codes, and PDF link annotations are excluded from the web tests.
+
+Suite 3 Question 3 is labeled A in the answer PDF, but the written explanation specifies “collaboration with,” which is choice C in the question PDF. The web test uses C. Question 26 is absent from the answer contents page, but its explanation on PDF page 10 gives B.

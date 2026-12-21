@@ -1,0 +1,65 @@
+{
+  "testId": "december2026-practice2",
+  "sources": [
+    {
+      "role": "questions",
+      "sha256": "c15b1148b2820f45dbd33e5d748389720794f76f10392a5eca7b45629f777594",
+      "sizeBytes": 94684188,
+      "libraryFileId": "libfile_0b482ac72a3c8191825a6874bd997511"
+    },
+    {
+      "role": "answerKey",
+      "sha256": "c4c6c5f06605c5c2037f165811464a8df2a1f896471109d2ccc0eb76e93b841f",
+      "sizeBytes": 48619817,
+      "libraryFileId": "libfile_af7b2504a75c8191b12cf6443c67c3d2"
+    }
+  ],
+  "questionPdfPages": [
+    [
+      7,
+      27
+    ],
+    [
+      28,
+      48
+    ]
+  ],
+  "excludedQuestionPdfPages": [
+    17
+  ],
+  "answerKeyPdfPages": [
+    3,
+    4,
+    5
+  ],
+  "removedPromotions": [
+    [
+      1,
+      7
+    ],
+    [
+      1,
+      8
+    ],
+    [
+      1,
+      12
+    ],
+    [
+      1,
+      17
+    ],
+    [
+      2,
+      16
+    ],
+    [
+      2,
+      22
+    ],
+    [
+      2,
+      26
+    ]
+  ]
+}
