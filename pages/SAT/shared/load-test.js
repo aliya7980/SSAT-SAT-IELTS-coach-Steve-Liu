@@ -9,6 +9,7 @@
   };
   if (!known.includes(id)) { showError('Unknown mock test. Return to Mock Tests to choose a test.'); return; }
   window.SAT_ROOT = root;
+  window.SAT_TEST_IDS = known;
   window.SAT_ASSET_BASE = new URL('august-2026/', root);
   const data = document.createElement('script');
   data.src = new URL(`data/${id}.js`, root).href;
@@ -16,9 +17,11 @@
   data.onload = () => {
     window.SAT_ACTIVE_TEST = window.SAT_TESTS[id];
     const engine = document.createElement('script');
-    engine.src = new URL(ownScript.dataset.mode === 'results' ? 'shared/results.js' : 'shared/test.js', root).href;
+    const mode = ownScript.dataset.mode;
+    const entry = { results: 'shared/results.js', prep: 'class-prep/prep.js' }[mode] || 'shared/test.js';
+    engine.src = new URL(entry, root).href;
     engine.onerror = () => showError('The test could not start. Please reload this page.');
-    if (ownScript.dataset.mode === 'results') {
+    if (mode === 'results' || mode === 'prep') {
       document.head.appendChild(engine);
     } else {
       const ink = document.createElement('script');

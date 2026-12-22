@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SAT Class Prep | HuskyDaddy</title>
+  <link rel="stylesheet" href="../august-2026/css/sat.css">
+  <link rel="stylesheet" href="../shared/mock-tests.css">
+  <link rel="stylesheet" href="prep.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">HuskyDaddy | SAT</div>
+    <ul class="nav-links"><li><a href="../index.html">Mock Tests</a></li><li><a id="teacher-dashboard" href="../august-2026/teacher.html">Teacher Dashboard</a></li></ul>
+  </nav>
+  <header class="hero">
+    <h1>SAT Class Prep</h1>
+    <p id="set-title">Reading &amp; Writing</p>
+  </header>
+  <main class="container prep-shell">
+    <section class="card" id="prep-sign-in">
+      <h2>Open Class Prep from Teacher Mode</h2>
+      <p>Enter your teacher access code in the dashboard, then select <strong>Class Prep</strong>.</p>
+      <a class="btn" id="sign-in-link" href="../august-2026/teacher.html">Open Teacher Dashboard</a>
+    </section>
+    <div id="prep-content" hidden>
+      <div class="card prep-set"><label for="prep-set">Mock test</label> <select id="prep-set"></select></div>
+      <form class="card prep-filters" id="prep-filters">
+        <label>Module<select id="prep-module"><option value="">All modules</option></select></label>
+        <label>Question pattern<select id="prep-skill"><option value="">All patterns</option></select></label>
+        <label>Search<input id="prep-search" type="search" placeholder="Topic, phrase or question number"></label>
+        <label class="prep-check"><input id="prep-priority" type="checkbox"> Worked teaching notes</label>
+      </form>
+      <div class="prep-list-bar">
+        <p id="prep-count" role="status" aria-live="polite"></p>
+        <div><button class="btn secondary" id="prep-expand" type="button">Expand all</button> <button class="btn secondary" id="prep-print" type="button">Print</button></div>
+      </div>
+      <nav class="prep-jump" id="prep-jump" aria-label="Jump to question"></nav>
+      <section id="prep-questions" aria-label="Question walkthroughs"></section>
+    </div>
+  </main>
+  <footer>© HuskyDaddy | SAT Class Prep</footer>
+  <script src="worked-notes.js" defer></script>
+  <script src="../shared/load-test.js" data-mode="prep" defer></script>
+</body>
+</html>

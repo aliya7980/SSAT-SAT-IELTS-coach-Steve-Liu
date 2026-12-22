@@ -106,6 +106,13 @@ $("saveKeyBtn").onclick=()=>{let key={};document.querySelectorAll("[data-k]").fo
 $("attemptSelect").onchange=()=>{let id=Number($("attemptSelect").value),attempt=readSaved('attempts', []).find(a=>a.id===id);if(!attempt){$("analysisBox").innerHTML="";return}let key=getKey(),skills={};moduleNumbers.forEach(mod=>QUESTIONS[mod].forEach(item=>{let k=key[`m${mod}q${item.n}`];if(!k)return;skills[item.skill]??={c:0,t:0};skills[item.skill].t++;if(attempt.answers?.[mod]?.[item.n]===k)skills[item.skill].c++}));let entries=Object.entries(skills).sort((a,b)=>(a[1].c/a[1].t)-(b[1].c/b[1].t));$("analysisBox").innerHTML=`<h4>${escapeHtml(attempt.name)}</h4>`+entries.map(([s,v])=>`<div class="result-row"><span>${s}</span><strong>${v.c}/${v.t} (${Math.round(v.c/v.t*100)}%)</strong></div>`).join("")+(entries.length?`<div class="notice" style="margin-top:16px">Priority review: <strong>${entries.slice(0,3).map(x=>x[0]).join(", ")}</strong>.</div>`:`<div class="notice">Enter the answer key first to generate the analysis.</div>`)}
 
 const teacherInk = window.createSATTeacherInk();
+const classPrepLink = $('classPrepLink');
+if (classPrepLink) {
+ classPrepLink.href = new URL(`class-prep/index.html?test=${TEST.id}`, window.SAT_ROOT).href;
+ classPrepLink.onclick = () => {
+  try { sessionStorage.setItem('hd_sat_class_prep', 'open'); } catch { /* Browser storage unavailable. */ }
+ };
+}
 
 document.title = `HuskyDaddy SAT Practice | ${TEST.name}`;
 document.querySelector('.hero h1').textContent = `SAT Practice: ${TEST.name}`;
