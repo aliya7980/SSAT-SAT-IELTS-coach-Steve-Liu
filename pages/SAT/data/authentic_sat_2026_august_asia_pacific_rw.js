@@ -328,7 +328,7 @@ window.SAT_2026_AUGUST_ASIA_PACIFIC_RW = [
     "section": "Reading and Writing",
     "number": 20,
     "skill": "Reading and Writing",
-    "passage": "The four-minute mile had long seemed an unbreakable barrier in middle-distance\nrunning, but after Elias Carter shattered it in 1954, his achievement was quickly\nsurpassed by others (Reach out to our assistant sat_800800 at wechat to receive more\nsat learning resources.). Marcus Hale lowered the mark to 3:58.0 just six weeks after\nCarter’s historic 3:59.4 Nolan Price broke Hale’s record with a time of 3:57.2\nin 1957.",
+    "passage": "The four-minute mile had long seemed an unbreakable barrier in middle-distance\nrunning, but after Elias Carter shattered it in 1954, his achievement was quickly\nsurpassed by others. Marcus Hale lowered the mark to 3:58.0 just six weeks after\nCarter’s historic 3:59.4 Nolan Price broke Hale’s record with a time of 3:57.2\nin 1957.",
     "question": "Which choice completes the text so that it conforms to the conventions of Standard\nEnglish?",
     "choices": {
       "A": "race, for instance, while",
@@ -413,7 +413,7 @@ window.SAT_2026_AUGUST_ASIA_PACIFIC_RW = [
     "section": "Reading and Writing",
     "number": 25,
     "skill": "Rhetorical Synthesis",
-    "passage": "While researching a topic, a student has taken the following notes:\n@ The A.M. Turing Award is a prestigious award given for “major contributions of\nlasting importance to computing.”\n@ Frances E. Allen won the award in 2006 for pioneering work in optimizing\ncompiler techniques.\n@ John McCarthy won the award in 1971 for contributions to the field of artificial\nintelligence(Reach sat_6688 in wechat to receive more resources.).\n@ The student wants to emphasize the order in which Frances E. Allen and John\nMcCarthy won the A.M. Turing Award.",
+    "passage": "While researching a topic, a student has taken the following notes:\n@ The A.M. Turing Award is a prestigious award given for “major contributions of\nlasting importance to computing.”\n@ Frances E. Allen won the award in 2006 for pioneering work in optimizing\ncompiler techniques.\n@ John McCarthy won the award in 1971 for contributions to the field of artificial\nintelligence.\n@ The student wants to emphasize the order in which Frances E. Allen and John\nMcCarthy won the A.M. Turing Award.",
     "question": "Which choice most effectively uses relevant information from the notes to accomplish\nthis goal?",
     "choices": {
       "A": "In 2006, Frances E. Allen won the A.M. Turing Award for pioneering work in optimizing compiler techniques.",
@@ -566,7 +566,7 @@ window.SAT_2026_AUGUST_ASIA_PACIFIC_RW = [
     "section": "Reading and Writing",
     "number": 7,
     "skill": "Reading and Writing",
-    "passage": "The following text is adapted from Lady Gregory’s 1904 play Spreading the News.\nTom Reed and Martin Doyle have encountered each other at the village market.\nTOM: It isn’t to the market I came myself, but up to the Long Field I’m going,\nwhere I have a contract for the hay. We’ll get a share of it into tramps [drying\nstacks] to-day.\nMARTIN: You will not get it into tramps to-day. The rain will be down on it by\nevening, and on myself too. It’s seldom I ever started on a journey but the rain\nwould come down on me before I’d find any place of shelter (For additional SAT\nstudy materials, contact vx: 13161855117.).\nTOM: If it didn’t itself, Martin, it is my belief you would carry a leaky pail on your\nhead in place of a hat, that way you’d not be without some cause of complaining.",
+    "passage": "The following text is adapted from Lady Gregory’s 1904 play Spreading the News.\nTom Reed and Martin Doyle have encountered each other at the village market.\nTOM: It isn’t to the market I came myself, but up to the Long Field I’m going,\nwhere I have a contract for the hay. We’ll get a share of it into tramps [drying\nstacks] to-day.\nMARTIN: You will not get it into tramps to-day. The rain will be down on it by\nevening, and on myself too. It’s seldom I ever started on a journey but the rain\nwould come down on me before I’d find any place of shelter.\nTOM: If it didn’t itself, Martin, it is my belief you would carry a leaky pail on your\nhead in place of a hat, that way you’d not be without some cause of complaining.",
     "question": "Based on the text, what does Tom most likely believe about Martin?",
     "choices": {
       "A": "Martin is concerned that Tom hasn’t prepared for the weather.",

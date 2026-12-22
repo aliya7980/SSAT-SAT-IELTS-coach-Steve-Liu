@@ -85,7 +85,7 @@ Correct answer: **D**.
 
 Source PDF page 8 (index 7), printed page 7.
 
-In 2015 Floriana Lai and colleagues published a study concluding that ocean acidification has a strong effect on the behavior of <em>Gasterosteus aculeatus</em>, a species of fish. However, Lai and colleagues’ study relied on a mean sample size of only 12 fish. In a 2022 review of various scientists’ conclusions about the impacts of ocean acidification on fish behavior, Jeff C. Clements and colleagues caution that relying on such a relatively small sample size can increase the potential for biased analysis. (This SAT real test paper has been compiled by the HaoDeFen institution.) <u>Such analysis, in turn, can contribute to reports of exaggerated effects.</u>
+In 2015 Floriana Lai and colleagues published a study concluding that ocean acidification has a strong effect on the behavior of <em>Gasterosteus aculeatus</em>, a species of fish. However, Lai and colleagues’ study relied on a mean sample size of only 12 fish. In a 2022 review of various scientists’ conclusions about the impacts of ocean acidification on fish behavior, Jeff C. Clements and colleagues caution that relying on such a relatively small sample size can increase the potential for biased analysis. <u>Such analysis, in turn, can contribute to reports of exaggerated effects.</u>
 
 Which choice best describes the function of the underlined sentence in the text as a whole?
 
@@ -162,7 +162,7 @@ Source PDF page 13 (index 12), printed page 12.
 
 ![Commercial airline routes and passenger counts in 2017–18](../../august-2026/images/september2026-practice1/m1-q11-table.png)
 
-A study of commercial airline routes that carried the greatest number of passengers in 2017 and 2018 shows that, in general, domestic routes (routes within a single country) carried many more passengers than international routes. (Follow the official account <em>SAT Shishengshuo</em> for more SAT preparation tips.)However, a few international routes were so popular that they carried more travelers than some of the most highly traveled domestic routes, as can be seen when comparing the _____.
+A study of commercial airline routes that carried the greatest number of passengers in 2017 and 2018 shows that, in general, domestic routes (routes within a single country) carried many more passengers than international routes. However, a few international routes were so popular that they carried more travelers than some of the most highly traveled domestic routes, as can be seen when comparing the _____.
 
 Which choice most effectively uses data from the table to complete the example?
 
@@ -224,7 +224,7 @@ Correct answer: **C**.
 
 Source PDF page 17 (index 16), printed page 16.
 
-Given a growing market in organic foods, grocery stores want to understand what factors make organic food options more appealing to customers than nonorganic foods, including placement in a store, pricing, and advertising. According to some studies, social media posts and dedicated organic product sections are among the most effective ways to increase sales of organic foods. (For additional SAT study materials, contact wechat: 13311268274.) However, most interventions have had varied success: for instance, price reductions and in-store promotional messaging have been found to be effective only for certain categories of customers buying organic foods of only certain types, and only in some stores. This finding suggests that grocery stores hoping to improve their performance in the growing market would most benefit from _____.
+Given a growing market in organic foods, grocery stores want to understand what factors make organic food options more appealing to customers than nonorganic foods, including placement in a store, pricing, and advertising. According to some studies, social media posts and dedicated organic product sections are among the most effective ways to increase sales of organic foods. However, most interventions have had varied success: for instance, price reductions and in-store promotional messaging have been found to be effective only for certain categories of customers buying organic foods of only certain types, and only in some stores. This finding suggests that grocery stores hoping to improve their performance in the growing market would most benefit from _____.
 
 Which choice most logically completes the text?
 
@@ -329,7 +329,7 @@ Correct answer: **B**.
 
 Source PDF page 21 (index 20), printed page 20.
 
-The star Arcturus is unvaryingly bright, consistently ranking as one of the brightest stars in the sky (Arcturus ranked 4th on a recent list). By contrast, the brightness of the red giant Betelgeuse varies considerably. (For additional SAT study materials, contact vx: sat_1600.) Indeed, between April and June 2023, Betelgeuse became an astonishing 40% brighter; _____ its ranking rose from 10th to 7th.
+The star Arcturus is unvaryingly bright, consistently ranking as one of the brightest stars in the sky (Arcturus ranked 4th on a recent list). By contrast, the brightness of the red giant Betelgeuse varies considerably. Indeed, between April and June 2023, Betelgeuse became an astonishing 40% brighter; _____ its ranking rose from 10th to 7th.
 
 Which choice completes the text with the most logical transition?
 
@@ -481,7 +481,7 @@ Correct answer: **D**.
 
 Source PDF page 27 (index 26), printed page 26.
 
-In 1879, in an effort to determine the longevity of certain seeds left in soil, botanist William Beal buried 20 glass bottles filled with sand and seeds from a variety of plants, including Verbascum, Anthemis cotula, and Rumex crispus. (Reach out to our assistant sat_800800 at wechat to receive more sat learning resources.) Since then, some of the bottles have been retrieved in the periodic checks of seed viability researchers are conducting. After 60 years had elapsed, most of the seeds in those bottles stopped germinating, but <em>Verbascum</em> seeds have remained viable, including those from a bottle dug up in 2021 by Margaret Fleming, Lauren Stanley, and colleagues.
+In 1879, in an effort to determine the longevity of certain seeds left in soil, botanist William Beal buried 20 glass bottles filled with sand and seeds from a variety of plants, including Verbascum, Anthemis cotula, and Rumex crispus. Since then, some of the bottles have been retrieved in the periodic checks of seed viability researchers are conducting. After 60 years had elapsed, most of the seeds in those bottles stopped germinating, but <em>Verbascum</em> seeds have remained viable, including those from a bottle dug up in 2021 by Margaret Fleming, Lauren Stanley, and colleagues.
 
 Which choice best states the main purpose of the text?
 
@@ -577,7 +577,7 @@ Source PDF page 33 (index 32), printed page 32.
 
 ![Monthly temperatures and male and female fruit fly wing centroid sizes](../../august-2026/images/september2026-practice1/m2-q11-table.png)
 
-<em>Drosophila</em> (fruit flies) have generation times of 10–12 days, so seasonal changes in rainfall and other environmental conditions can drive seasonal fluctuations in chromosome rearrangements in species such as <em>D. persimilis</em> and <em>D. subobscura</em>. <em>Drosophila</em> body size (for which wing centroid size serves as a proxy measure) correlates with reproductive fitness. (Reach sat_6688 in wechat to receive more resources.)Banu Şebnem Önder and Cansu Fidan Aksoy measured wing sizes of members of a <em>D. melanogaster</em> population in Teqiş, Turkey, that were collected monthly between May and October over three years. Their research suggests that <em>Drosophila</em> collected in relatively cooler months should tend to have lower reproductive fitness, as is illustrated by the finding that _____. 
+<em>Drosophila</em> (fruit flies) have generation times of 10–12 days, so seasonal changes in rainfall and other environmental conditions can drive seasonal fluctuations in chromosome rearrangements in species such as <em>D. persimilis</em> and <em>D. subobscura</em>. <em>Drosophila</em> body size (for which wing centroid size serves as a proxy measure) correlates with reproductive fitness. Banu Şebnem Önder and Cansu Fidan Aksoy measured wing sizes of members of a <em>D. melanogaster</em> population in Teqiş, Turkey, that were collected monthly between May and October over three years. Their research suggests that <em>Drosophila</em> collected in relatively cooler months should tend to have lower reproductive fitness, as is illustrated by the finding that _____.
 
 Which choice most effectively uses data from the table to complete the assertion?
 
@@ -637,7 +637,7 @@ Correct answer: **B**.
 
 Source PDF page 37 (index 36), printed page 36.
 
-Support for the argument that a “consumer revolution,” in which possession of consumer goods among an increasingly wide range of socioeconomic groups surged despite only marginal wage growth, (For additional SAT study materials, contact vx: 13161855117.)occurred in England between 1600 and 1750 has largely hinged on scholars’ analyses of probate inventories (detailed legal records of deceased persons’ possessions). Reexamining these data, Gregory Clark notes that while inventories from the period appear consistent with the consumer-revolution argument, the proportion of the population whose wills included such documentation decreased considerably between 1600 and 1750, with this documentation increasingly representing more affluent individuals. Clark’s findings thus directly raise the possibility that _____.
+Support for the argument that a “consumer revolution,” in which possession of consumer goods among an increasingly wide range of socioeconomic groups surged despite only marginal wage growth, occurred in England between 1600 and 1750 has largely hinged on scholars’ analyses of probate inventories (detailed legal records of deceased persons’ possessions). Reexamining these data, Gregory Clark notes that while inventories from the period appear consistent with the consumer-revolution argument, the proportion of the population whose wills included such documentation decreased considerably between 1600 and 1750, with this documentation increasingly representing more affluent individuals. Clark’s findings thus directly raise the possibility that _____.
 
 Which choice most logically completes the text?
 
@@ -742,7 +742,7 @@ Correct answer: **C**.
 
 Source PDF page 41 (index 40), printed page 40.
 
-Whereas humans have trichromatic vision (a function of having three types of cone cells in the retina), birds have tetrachromatic vision; _____ birds have a fourth type of cone cell in their retinas, one sensitive to ultraviolet (UV) light, (Visit the HDF website at https://www.hdfedu.com/ to access all SAT past papers and free mock exams.) which allows them to see UV-reflective patterns in plumage that reveal male-female distinctions invisible to human eyes.
+Whereas humans have trichromatic vision (a function of having three types of cone cells in the retina), birds have tetrachromatic vision; _____ birds have a fourth type of cone cell in their retinas, one sensitive to ultraviolet (UV) light, which allows them to see UV-reflective patterns in plumage that reveal male-female distinctions invisible to human eyes.
 
 Which choice completes the text with the most logical transition?
 
@@ -802,7 +802,7 @@ Correct answer: **C**.
 
 Source PDF page 44 (index 43), printed page 43.
 
-While researching a topic, a student has taken the following notes:<br><br><ul><li>In 2011, Keller and Schubert asked thirty-five musicians to rate syncopated and unsyncopated rhythms for complexity, arousal, tension, happiness, and enjoyment.</li><li>Keller and Schubert: Syncopation “produces expectancy violations...by emphasizing weak temporal locations and de-emphasizing strong locations.”</li><li>Keller and Schubert: “Complexity, arousal, and tension ratings did not correlate significantly with enjoyment-[but] happiness ratings did.”(All past digital sat real test papers can be found at https://www.hdfedu.com/ all free.)</li><li>Keller and Schubert: “Syncopated rhythms were enjoyed more and considered happier than unsyncopated rhythms.”</li><li>Ethan Hein: “If you place your rhythmic accents where listeners expect them, then the music gets boring fast. If you place them where listeners don’t expect them, that’s where the fun starts.”</li></ul>
+While researching a topic, a student has taken the following notes:<br><br><ul><li>In 2011, Keller and Schubert asked thirty-five musicians to rate syncopated and unsyncopated rhythms for complexity, arousal, tension, happiness, and enjoyment.</li><li>Keller and Schubert: Syncopation “produces expectancy violations...by emphasizing weak temporal locations and de-emphasizing strong locations.”</li><li>Keller and Schubert: “Complexity, arousal, and tension ratings did not correlate significantly with enjoyment-[but] happiness ratings did.” </li><li>Keller and Schubert: “Syncopated rhythms were enjoyed more and considered happier than unsyncopated rhythms.”</li><li>Ethan Hein: “If you place your rhythmic accents where listeners expect them, then the music gets boring fast. If you place them where listeners don’t expect them, that’s where the fun starts.”</li></ul>
 
 The student wants to connect one of Keller and Schubert’s findings to Hein’s argument. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 

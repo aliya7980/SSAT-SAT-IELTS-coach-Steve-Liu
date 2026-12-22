@@ -27,9 +27,18 @@
   $('studentDetails').textContent = `${attempt.name} · ${attempt.date}`;
   // Current keys also grade responses submitted while the September key was pending.
   const key={...attempt.answerKey,...TEST.answerKey,...read('key',{})};
+  // Older attempts can still contain vendor messages from before the cleanup.
+  const vendorPromotion = /[ \t]*\((?:This SAT real test paper has been compiled by|Follow the official account|For additional SAT\s+study materials|Reach out to our assistant|Reach sat_6688|Visit the HDF website|All past digital sat real test papers)[^()]*\)[ \t]*/gi;
+  const cleanSnapshotText = value => value.replace(vendorPromotion, (match, offset, original) => {
+    const next = original.slice(offset + match.length);
+    return offset && next && !/^[\n,.;:]|^<br>/i.test(next) ? ' ' : '';
+  });
   // Restore newly added visuals when reviewing older saved question snapshots.
   const questions=Object.fromEntries(moduleNumbers.map(mod=>[mod,(attempt.questions?.[mod] || TEST.questions[mod]).map(question=>({
     ...question,
+    passage: cleanSnapshotText(question.passage),
+    prompt: cleanSnapshotText(question.prompt),
+    choices: question.choices.map(cleanSnapshotText),
     images: TEST.questions[mod].find(current=>current.n===question.n)?.images || question.images || []
   }))]));
   const modules=moduleNumbers.map(mod=>({mod,rows:questions[mod].map(question=>{

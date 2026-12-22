@@ -72,7 +72,7 @@ window.SAT_TESTS["october2026-practice1"] = {
       {
         "n": 4,
         "skill": "Words in Context",
-        "passage": "In 1970, Maggie Kuhn had to retire from her job as a secretary because the organization she worked for had a mandatory retirement age of sixty-five.  Kuhn noted that since her capabilities did not change when she turned sixty-five, such a policy was entirely _____. This observation prompted her to become an advocate for the rights of older people in the United States.",
+        "passage": "In 1970, Maggie Kuhn had to retire from her job as a secretary because the organization she worked for had a mandatory retirement age of sixty-five. Kuhn noted that since her capabilities did not change when she turned sixty-five, such a policy was entirely _____. This observation prompted her to become an advocate for the rights of older people in the United States.",
         "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
         "choices": [
           "convoluted",
@@ -177,7 +177,7 @@ window.SAT_TESTS["october2026-practice1"] = {
       {
         "n": 9,
         "skill": "Central Ideas and Details",
-        "passage": "Biologist Nathalie Stroeymeyt and her team found that black garden ants demonstrated a sophisticated form of “architectural immunity.” When confronted with fungal pathogens, these ants modified their excavation patterns in several strategic ways to speed up nest growth, increase spacing between entrances,  and reduce the centrality of key chambers (containing the queen, food, or nursery). The team noted that these architectural modifications weren’t random but specifically arranged to minimize fungal spread.",
+        "passage": "Biologist Nathalie Stroeymeyt and her team found that black garden ants demonstrated a sophisticated form of “architectural immunity.” When confronted with fungal pathogens, these ants modified their excavation patterns in several strategic ways to speed up nest growth, increase spacing between entrances, and reduce the centrality of key chambers (containing the queen, food, or nursery). The team noted that these architectural modifications weren’t random but specifically arranged to minimize fungal spread.",
         "prompt": "Which choice best states the main idea of the text?",
         "choices": [
           "A team of scientists noticed that fungal pathogen exposure causes black garden ants to abandon their existing nest structures.",
@@ -789,7 +789,7 @@ window.SAT_TESTS["october2026-practice1"] = {
       {
         "n": 10,
         "skill": "Command of Evidence",
-        "passage": "Tribal nations employ a large percentage of their populations in tribally owned businesses as well as in government and public administration. This is especially true in Oklahoma and other states with robust tribal economies and large Native population. Between end-of-year 2017 and end-of-year 2023, the percentage of tribal employees working in the public sector increased, from 34.0% to 34.6%, while the percentage working in the business sector declined from 66.0% to 65.4%.",
+        "passage": "Tribal nations employ a large percentage of their populations in tribally owned businesses as well as in government and public administration. This is especially true in Oklahoma and other states with robust tribal economies and large Native populations. Between end-of-year 2017 and end-of-year 2023, the percentage of tribal employees working in the public sector increased, from 34.0% to 34.6%, while the percentage working in the business sector declined from 66.0% to 65.4%.",
         "prompt": "Which statement about the decline in the percentage of tribal employees working in the business sector is best supported by information in the table?",
         "choices": [
           "It didn’t result from an overall contraction of that sector, since the total number of employees in that sector increased by several thousand during this period.",

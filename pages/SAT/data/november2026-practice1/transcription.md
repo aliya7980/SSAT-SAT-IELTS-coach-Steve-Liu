@@ -40,7 +40,7 @@ C. credible
 D. advantageous
 
 ### Question 5 (PDF page 9)
-According to a study led by Claire Heeryung Kim, artifact emojis—pictorial symbols representing objects, such as a flower—generally elicit consumer skepticism when used in digital marketing messages. However, the effect was found to be moderated by the emojis' relevance to the message content: for instance, a pizza company's email about football and pizza prompted less skepticism when it included football and pizza symbols than when it included gift-box and speaker symbols. This suggests that, barring avoidance of artifact emojis altogether, marketers would benefit from selecting symbols based on their pertinence. (This SAT real test paper has been compiled by the HaoDeFen institution.)
+According to a study led by Claire Heeryung Kim, artifact emojis—pictorial symbols representing objects, such as a flower—generally elicit consumer skepticism when used in digital marketing messages. However, the effect was found to be moderated by the emojis' relevance to the message content: for instance, a pizza company's email about football and pizza prompted less skepticism when it included football and pizza symbols than when it included gift-box and speaker symbols. This suggests that, barring avoidance of artifact emojis altogether, marketers would benefit from selecting symbols based on their pertinence.
 
 Which choice best describes the main purpose of the text?
 A. To present research findings about consumer responses to artifact emojis that point to a recommendation for more effective implementation in marketing messages
@@ -85,7 +85,7 @@ C. "Toto looked up into [Dorothy's] face with his little black eyes and wagged h
 D. "It was Toto that made Dorothy laugh, and saved her from growing as gray as her other surroundings."
 
 ### Question 10 (PDF page 12)
-Some scientists have suggested that as ocean temperatures rise, many fish and corals found in the shallow zone (less than 30 meters below the surface) could take refuge in the cooler, darker mesophotic zone (30 to 150 meters below the surface). However, it isn't clear that all such species will be able to tolerate mesophotic conditions. In 2018, Luiz Rocha and colleagues studied stony corals in the two zones in Caribbean and Indo-Pacific waters. Based on the depths at which those corals are now found, the species that seems best suited to a full migration to the mesophotic zone is _____ (Follow the official account SAT Shishengshuo for more SAT preparation tips.)
+Some scientists have suggested that as ocean temperatures rise, many fish and corals found in the shallow zone (less than 30 meters below the surface) could take refuge in the cooler, darker mesophotic zone (30 to 150 meters below the surface). However, it isn't clear that all such species will be able to tolerate mesophotic conditions. In 2018, Luiz Rocha and colleagues studied stony corals in the two zones in Caribbean and Indo-Pacific waters. Based on the depths at which those corals are now found, the species that seems best suited to a full migration to the mesophotic zone is _____
 
 Which choice most effectively uses data from the table to complete the statement?
 A. <em>Acropora echinata</em>, because its maximum depth is closest to the point where the shallow zone and mesophotic zone meet.
@@ -184,7 +184,7 @@ C. biologist Dr. Purnima Devi Barman
 D. biologist, Dr. Purnima Devi Barman
 
 ### Question 21 (PDF page 18)
-As volcanologists like Tamsin Mather are apt to make clear, not all volcanoes are the same. Tendürek in Turkey, for example, is a shield volcano, a type of volcano named for its low profile, resembling a warrior's shield lying on the ground. Opala in Russia, _____ is a caldera, a large cauldron-like hollow that forms shortly after the emptying of a magma chamber in a volcanic eruption. (For additional SAT study materials, contact wechat: 13311268274.)
+As volcanologists like Tamsin Mather are apt to make clear, not all volcanoes are the same. Tendürek in Turkey, for example, is a shield volcano, a type of volcano named for its low profile, resembling a warrior's shield lying on the ground. Opala in Russia, _____ is a caldera, a large cauldron-like hollow that forms shortly after the emptying of a magma chamber in a volcanic eruption.
 
 Which choice completes the text with the most logical transition?
 A. in any case,
@@ -229,7 +229,7 @@ C. Maya Lin's <em>2×4 Landscape</em> is composed of hemlock wood; <em>Silver Up
 D. After completing the Vietnam Veterans Memorial, Maya Lin completed <em>2×4 Landscape</em>, another large-scale work.
 
 ### Question 26 (PDF page 22)
-While researching a topic, a student has taken the following notes:<ul><li>Most of the plant and bird species in Oahu, Hawaii, are non-native.</li><li>In a 2019 study, researchers wanted to know what role non-native birds play in dispersing plant seeds in Oahu.</li><li>Researchers catalogued plant seeds found in fecal samples from non-native birds.</li><li><em>Leptecophylla tameiameiae</em>, a flowering shrub, was one of fifteen native species catalogued.</li><li><em>Passiflora edulis</em>, a fruiting vine, was one of twenty-nine non-native species catalogued</li><li>Researchers concluded that non-native birds play a vital role in dispersing the seeds of native and non-native plants. (For additional SAT study materials, contact vx: sat_1600.)</li></ul>
+While researching a topic, a student has taken the following notes:<ul><li>Most of the plant and bird species in Oahu, Hawaii, are non-native.</li><li>In a 2019 study, researchers wanted to know what role non-native birds play in dispersing plant seeds in Oahu.</li><li>Researchers catalogued plant seeds found in fecal samples from non-native birds.</li><li><em>Leptecophylla tameiameiae</em>, a flowering shrub, was one of fifteen native species catalogued.</li><li><em>Passiflora edulis</em>, a fruiting vine, was one of twenty-nine non-native species catalogued</li><li>Researchers concluded that non-native birds play a vital role in dispersing the seeds of native and non-native plants. </li></ul>
 
 The student wants to emphasize a difference between the two plants. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 A. Most plant species found in Oahu, Hawaii, like <em>Passiflora edulis</em>, are non-native.
@@ -285,7 +285,7 @@ C. uncharacteristic of
 D. determinative of
 
 ### Question 5 (PDF page 26)
-Can artificial intelligence (AI) truly capture human consciousness? Louisa Hall's novel <em>Speak</em> pursues this inquiry by weaving together five stories across different centuries, from a Puritan woman's diary to an AI's confessions. These narratives reveal unexpected connections, suggesting that our drive to preserve human expression through technology stems from fear that without such mediation, our voices might be lost to time. Hall ultimately posits that AI represents not merely a technological achievement but the latest manifestation of an existential attempt to transcend mortality. (Reach out to our assistant sat_800800 at wechat to receive more sat learning resources.)
+Can artificial intelligence (AI) truly capture human consciousness? Louisa Hall's novel <em>Speak</em> pursues this inquiry by weaving together five stories across different centuries, from a Puritan woman's diary to an AI's confessions. These narratives reveal unexpected connections, suggesting that our drive to preserve human expression through technology stems from fear that without such mediation, our voices might be lost to time. Hall ultimately posits that AI represents not merely a technological achievement but the latest manifestation of an existential attempt to transcend mortality.
 
 Which choice best describes the overall structure of the text?
 A. It begins with a question about the role of AI in society, explains how an author seeks to answer that question in a novel, and proposes that preserving human expression is more important than technological advancement.
@@ -339,7 +339,7 @@ C. "Say not the age is hard and cold — / I think it brave and grand; / When me
 D. "God help our native land, / Bring surcease to her strife, / And shower from thy hand / A more abundant life." (from "God Bless Our Native Land")
 
 ### Question 11 (PDF page 32)
-The ability of honey bee populations to tolerate disease, predation, and environmental changes, which is important given bees' crucial role in pollination, is supported by healthy genetic diversity in those populations. Mohamed Alburaki, Jillian Lopez, and colleagues analyzed a large sample of honey bees (<em>Apis mellifera L.</em>) collected from most US states, assessing mitochondrial DNA markers to identify three maternal evolutionary lineages—North Mediterranean, West Mediterranean, and African—and the distinct haplotypes (inherited DNA variants) associated with each. A student asserts that if the data in the table are broadly representative, the researchers' findings suggest that _____ (Reach sat_6688 in wechat to receive more resources.)
+The ability of honey bee populations to tolerate disease, predation, and environmental changes, which is important given bees' crucial role in pollination, is supported by healthy genetic diversity in those populations. Mohamed Alburaki, Jillian Lopez, and colleagues analyzed a large sample of honey bees (<em>Apis mellifera L.</em>) collected from most US states, assessing mitochondrial DNA markers to identify three maternal evolutionary lineages—North Mediterranean, West Mediterranean, and African—and the distinct haplotypes (inherited DNA variants) associated with each. A student asserts that if the data in the table are broadly representative, the researchers' findings suggest that _____
 
 Which choice most effectively uses data from the table to complete the student's conclusion?
 A. certain haplotypes are prevalent throughout US honey bee populations because they confer resistance to a broader range of stressors than haplotypes limited to regional populations do.
@@ -375,7 +375,7 @@ C. demonstrate that the riddles' presentation of the natural world from the pers
 D. ensure that interpretations attributing an environmental ethic to the riddles can be corroborated by attitudes toward the natural world as they are reflected in other documents from the period.
 
 ### Question 15 (PDF page 36)
-The glossy ibis and the little blue heron are long-legged birds that live in wetlands, like the Everglades in Florida. Laura D'Acunto and colleagues wanted to know how these birds choose an area in which to live. They looked at features of the birds' habitats, such as the geographic location of the area and how deep the water is during breeding season. They found that although only glossy ibises prefer areas with deep water during breeding season, both glossy ibises and little blue herons prefer areas that have standing water for more than 60 days per year. The researchers therefore concluded that neither species is very drawn to areas where _____ (For additional SAT study materials, contact vx: 13161855117.)
+The glossy ibis and the little blue heron are long-legged birds that live in wetlands, like the Everglades in Florida. Laura D'Acunto and colleagues wanted to know how these birds choose an area in which to live. They looked at features of the birds' habitats, such as the geographic location of the area and how deep the water is during breeding season. They found that although only glossy ibises prefer areas with deep water during breeding season, both glossy ibises and little blue herons prefer areas that have standing water for more than 60 days per year. The researchers therefore concluded that neither species is very drawn to areas where _____
 
 Which choice most logically completes the text?
 A. there is relatively deep water during the breeding season.
@@ -438,7 +438,7 @@ C. Specifically,
 D. For example,
 
 ### Question 22 (PDF page 40)
-Marine biologist Ruth Gates's hybridization of bleaching-resistant coral polyps was an effort to encourage the evolution of "super-coral" strains. _____ Gates's intervention exemplified a recent shift in priority for some researchers, from simply observing and analyzing the effects of coral bleaching to implementing strategies with the potential to improve survival rates within colonies. (Visit the HDF website at https://www.hdfedu.com/ to access all SAT past papers and free mock exams.)
+Marine biologist Ruth Gates's hybridization of bleaching-resistant coral polyps was an effort to encourage the evolution of "super-coral" strains. _____ Gates's intervention exemplified a recent shift in priority for some researchers, from simply observing and analyzing the effects of coral bleaching to implementing strategies with the potential to improve survival rates within colonies.
 
 Which choice completes the text with the most logical transition?
 A. In response,
@@ -474,7 +474,7 @@ C. The research done on neutrino oscillations exemplifies the work particle phys
 D. By studying neutrino oscillations —to name just one example— particle physicists can learn more about neutrinos.
 
 ### Question 26 (PDF page 43)
-While researching a topic, a student has taken the following notes:<ul><li>The "Four Asian Tigers" (South Korea, Taiwan, Hong Kong, Singapore) all experienced tremendous economic growth in the late 20th century.</li><li>Each eschewed the pure laissez-faire approach of classical economic models and instead embraced some degree of government intervention.</li><li>The South Korean and Taiwanese governments focused on spurring domestic manufacturing and technology.</li><li>Leaders enacted policies to help South Korean and Taiwanese companies compete internationally.</li><li>The Hong Kong and Singaporean governments worked to attract investment from international companies.</li><li>Leaders enacted policies to establish Hong Kong and Singapore as hubs of international trade and finance. (All past digital sat real test papers can be found at https://www.hdfedu.com/, all free.)</li></ul>
+While researching a topic, a student has taken the following notes:<ul><li>The "Four Asian Tigers" (South Korea, Taiwan, Hong Kong, Singapore) all experienced tremendous economic growth in the late 20th century.</li><li>Each eschewed the pure laissez-faire approach of classical economic models and instead embraced some degree of government intervention.</li><li>The South Korean and Taiwanese governments focused on spurring domestic manufacturing and technology.</li><li>Leaders enacted policies to help South Korean and Taiwanese companies compete internationally.</li><li>The Hong Kong and Singaporean governments worked to attract investment from international companies.</li><li>Leaders enacted policies to establish Hong Kong and Singapore as hubs of international trade and finance. </li></ul>
 
 The student wants to contrast South Korea's approach to economic development in the late 20th century with Singapore's. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 A. Unlike in South Korea, where leaders eschewed classical economic models, Singapore's leaders intervened in the economy, using policies to establish the country as a hub of international trade and finance.

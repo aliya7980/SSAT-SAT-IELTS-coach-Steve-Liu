@@ -45,7 +45,7 @@ Results and teacher URLs carry `?test=<test ID>`. Each completed attempt records
 
 1. September’s 54-answer key was supplied by the teacher on 2026-10-19 and is active. Previously ungraded saved attempts are scored when their review is opened.
 2. The original Module 2 Q10 chart clips the beginning of its axis-description text. The crop preserves all visible source content.
-3. The original PDF includes promotional sentences within several passages. These were retained to follow the instruction to preserve original text.
+3. The original PDF includes promotional sentences. The published transcription excludes those sentences.
 
 ## Visual mapping
 
@@ -87,7 +87,7 @@ The new `november-2026/` entry points reuse the shared engine. November is avail
 | 1 | 12 | 14 | 12 | Grapevine leaf-orientation chart |
 | 2 | 11 | 32 | 29 | Honey bee lineage/haplotype table |
 
-All three PNGs are direct crops of source pages rendered at twice the PDF page size, in `august-2026/images/november2026-practice1/`. Titles, labels, legends, and table columns are retained. The chart retains the source watermark; no visual data were redrawn. Crops were visually inspected. Data, answer mappings, blanks, underlining, scoring, results, existing-test regressions, and storage isolation passed automated checks. Browser preview was unavailable, so desktop/mobile browser layout was not visually verified for this import.
+All three PNGs are direct crops of source pages rendered at twice the PDF page size, in `august-2026/images/november2026-practice1/`. Titles, labels, legends, and table columns are retained. The chart was re-rendered to suppress the pale source watermark. No visual data were redrawn. Crops were visually inspected. Data, answer mappings, blanks, underlining, scoring, results, existing-test regressions, and storage isolation passed automated checks. Browser preview was unavailable, so desktop/mobile browser layout was not visually verified for this import.
 
 The supplied answer listing gives **A for Module 2 Question 12**. This is retained as supplied, although the question's resolution-comparison wording appears to support C; confirm with the paper provider before changing the key.
 
@@ -111,7 +111,7 @@ The December set uses question PDF pages 8–44, skipping the advertising insert
 | 1 | 11 | 14 | 12 | Commodity prices under two agricultural trade reforms |
 | 2 | 10 | 33 | 29 | Form 4720 filings and penalties |
 
-The three visuals were cropped directly from the question PDF and retain its watermark. Their crop coordinates are in the visual manifest. The question text was transcribed using OCR with manual corrections. Module 1 Question 26 uses both “Sato” and “Soto” in the original, and those spellings and the supplied answer C are preserved.
+The three visuals were cropped directly from the question PDF and later re-rendered to suppress the pale watermark. Their crop coordinates are in the visual manifest. The question text was transcribed using OCR with manual corrections. Module 1 Question 26 uses both “Sato” and “Soto” in the original, and those spellings and the supplied answer C are preserved.
 
 The December web test omits promotional text from Module 1 questions 3, 7, 13, 21, and 26 and Module 2 questions 4, 8, 15, 22, and 26. The source question PDF includes external link annotations on PDF pages 39 and 62. PDF annotations do not carry over to the web test's PNG crops.
 
@@ -131,3 +131,9 @@ The two charts use direct source crops with pale watermark colors suppressed. Th
 Seven embedded promotions were excluded from Suite 2 and four from Suite 3. Suite 2's question PDF has an external link on PDF page 72, outside the imported Reading and Writing section. Its answer PDF and the two Suite 3 PDFs contain internal navigation links, with no external link annotations found. Source page headers, footers, QR codes, and PDF link annotations are excluded from the web tests.
 
 Suite 3 Question 3 is labeled A in the answer PDF, but the written explanation specifies “collaboration with,” which is choice C in the question PDF. The web test uses C. Question 26 is absent from the answer contents page, but its explanation on PDF page 10 gives B.
+
+## December 22 mock-test ad audit
+
+Reviewed the seven mock-test sets and their 24 chart and table images. Removed nine vendor inserts each from the September, October, and November question sources and three from the standalone August legacy bundle. The shared results page also filters these inserts from older saved question snapshots.
+
+Re-rendered ten source crops in place using pale-color suppression, so existing question and results links still work. The four August visuals, two September charts, one November chart, and three December Suite 1 visuals retain their original dimensions and geometry. Faint marks remain where the watermark overlaps chart bars or table shading.

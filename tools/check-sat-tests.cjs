@@ -141,3 +141,21 @@ for (const {id,key,visuals} of newDecemberSets) {
  assert.equal(JSON.parse(memory[`hd_sat_${id}_attempts`]).length,1);
 }
 console.log('December Suites 2 and 3: answer keys, crop mappings and ad removal verified.');
+
+const vendorContact = /wechat|hdfedu|haodefen|shishengshuo|sat_\s*\d|additional SAT\s+study materials/i;
+for (const id of ids) {
+ for (const question of Object.values(configs[id].questions).flat()) {
+  assert(!vendorContact.test([question.passage, question.prompt, ...question.choices].join('\n')), `${id} Q${question.n}`);
+ }
+}
+const legacyAttemptKey = 'hd_sat_september2026-practice1_attempts';
+const legacyAttempts = JSON.parse(memory[legacyAttemptKey]);
+legacyAttempts[0].questions[1][0].passage = 'Start. (For additional SAT study materials, contact wechat: 13311268274.) End.';
+memory[legacyAttemptKey] = JSON.stringify(legacyAttempts);
+const legacyReview = context('september2026-practice1');
+vm.runInContext(review, legacyReview.c);
+legacyReview.elements.reviewFilter.value = 'all';
+legacyReview.elements.reviewFilter.onchange();
+assert(legacyReview.elements.questionReview.innerHTML.includes('Start. End.'));
+assert(!vendorContact.test(legacyReview.elements.questionReview.innerHTML));
+console.log('Vendor promotions absent from all mock tests and filtered from older results snapshots.');
