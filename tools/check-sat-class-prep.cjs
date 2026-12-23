@@ -6,6 +6,7 @@ const root = path.resolve(__dirname, '../pages/SAT');
 const ids = fs.readdirSync(root+'/data', {withFileTypes:true}).filter(f=>f.isDirectory()).map(f=>f.name);
 const code = fs.readFileSync(root+'/class-prep/prep.js','utf8');
 const notesCode = fs.readFileSync(root+'/class-prep/worked-notes.js','utf8');
+const trimsCode = fs.readFileSync(root+'/class-prep/class-trims.js','utf8');
 const assets = new URL('https://example.test/pages/SAT/');
 function run(id, open) {
  const nodes = new Map();
@@ -23,6 +24,7 @@ function run(id, open) {
  });
  vm.runInContext(fs.readFileSync(`${root}/data/${id}.js`,'utf8'),ctx);
  vm.runInContext(notesCode,ctx);
+ vm.runInContext(trimsCode,ctx);
  ctx.window.SAT_ACTIVE_TEST = ctx.window.SAT_TESTS[id];
  vm.runInContext(code,ctx);
  return {get,store,ctx,test:ctx.window.SAT_ACTIVE_TEST};
@@ -44,8 +46,13 @@ for (const id of ids) {
   assert(html.includes(test.answerKey[key] ? `<h3>Answer ${test.answerKey[key]}</h3>` : '<h3>Answer key pending</h3>'));
   if(id.startsWith('june')) {
    assert.equal(ctx.window.SAT_WORKED_NOTES[id][key]?.length,2);
-   for(const field of ctx.window.SAT_WORKED_NOTES[id][key]) assert(field.length>45);
+   assert(ctx.window.SAT_WORKED_NOTES[id][key][0].length>45);
   }
+  const trim = ctx.window.SAT_CLASS_TRIMS[id]?.[key];
+  assert(trim && /[→—]/.test(trim), `${id} ${key}: missing logic trim`);
+  assert(trim.split(/\s+/).length <= 22, `${id} ${key}: trim too long`);
+  assert(html.includes(trim.replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]))));
+  assert.equal((html.match(/Trim it for class\./g)||[]).length, rows.length);
   for (const img of q.images||[]) {
    assert(html.includes(img.src));
    if(img.caption) assert(html.includes(img.caption));
@@ -69,4 +76,11 @@ for (const id of ids) {
 }
 assert.equal(questionTotal,496);
 assert.equal(noteTotal,205);
-console.log(`Class Prep: ${questionTotal} question cards, ${noteTotal} authored notes, sign-in route, worked filter, search, notes storage and image routes passed.`);
+const entry = fs.readFileSync(root+'/class-prep/index.html','utf8');
+assert(entry.indexOf('class-trims.js') < entry.indexOf('../shared/load-test.js'));
+const trimContext = vm.createContext({window:{}});
+vm.runInContext(trimsCode, trimContext);
+const allTrims = Object.values(trimContext.window.SAT_CLASS_TRIMS).flatMap(items=>Object.values(items));
+assert.equal(allTrims.length, questionTotal);
+assert.equal(new Set(allTrims).size, questionTotal);
+console.log(`Class Prep: ${questionTotal} question cards, ${noteTotal} authored notes, 496 concise question-specific logic trims, sign-in route, worked filter, search, notes storage and image routes passed.`);

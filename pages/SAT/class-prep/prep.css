@@ -45,3 +45,8 @@
 .prep-set { margin-bottom: 1rem; }
 .prep-set label { font-weight: 700; margin-inline-end: .5rem; }
 @media print { .prep-set { display: none; } }
+
+.prep-trim { margin: 1rem 0; border-left: 3px solid #102a43; }
+.prep-trim h4 { margin-top: 0; }
+.prep-logic { margin: .35rem 0 0; line-height: 1.8; font-weight: 600; overflow-wrap: anywhere; }
+@media print { .prep-trim { break-inside: avoid; } }

@@ -91,6 +91,7 @@
   }
 
   const notes = window.SAT_WORKED_NOTES?.[test.id] || {};
+  const trims = window.SAT_CLASS_TRIMS?.[test.id] || {};
   const questions = Object.entries(test.questions).flatMap(([module, items]) => items.map(q => {
     const id = `m${module}q${q.n}`;
     const type = patternFor(q);
@@ -101,8 +102,8 @@
     const clue = marked ? plain(marked) : excerpt.length > 1
       ? `${plain(excerpt[0]).split(' ').slice(-13).join(' ')} _____ ${plain(excerpt[1]).split(' ').slice(0,13).join(' ')}`.trim()
       : ((['details', 'main', 'evidence', 'inference'].includes(type) && readingCue(q.passage, correct)) || plain(q.prompt));
-    return { q, module, id, type, answer, correct, clue, worked: notes[id],
-      search: `${id} question ${q.n} module ${module} ${q.skill} ${patterns[type][0]} ${plain(q.passage)} ${plain(q.prompt)} ${notes[id]?.join(' ') || ''}`.toLowerCase() };
+    return { q, module, id, type, answer, correct, clue, worked: notes[id], trim: trims[id] || notes[id]?.[1],
+      search: `${id} question ${q.n} module ${module} ${q.skill} ${patterns[type][0]} ${plain(q.passage)} ${plain(q.prompt)} ${notes[id]?.join(' ') || ''} ${trims[id] || ''}`.toLowerCase() };
   }));
 
   const noteKey = `hd_sat_${test.id}_prep_notes`;
@@ -123,7 +124,7 @@
   for (const type of new Set(questions.map(item => item.type))) $('prep-skill').add(option(type, patterns[type][0]));
 
   function questionCard(item) {
-    const { q, module, id, answer, correct, clue, type, worked } = item;
+    const { q, module, id, answer, correct, clue, type, worked, trim } = item;
     const [label, approach, verify, tip, practice] = patterns[type];
     const focus = answerFocus(type, correct, clue);
     const related = questions.filter(other => other.id !== id && other.type === type).slice(0,2);
@@ -147,14 +148,15 @@
           ${q.source?.reviewNote ? `<div class="notice"><strong>Source review.</strong> ${escape(q.source.reviewNote)}</div>` : ''}
           <h3>${answer ? `Answer ${answer}` : 'Answer key pending'}</h3>
           ${correct ? `<p>${correct}</p>` : ''}
+          ${trim ? `<div class="notice prep-trim"><h4>Trim it for class.</h4>
+            <p class="prep-logic">${escape(trim)}</p></div>` : ''}
           <h4>Teaching map</h4>
           <ol class="prep-map"><li><strong>Spot the pattern.</strong> ${approach}</li>
             <li><strong>Read and discuss.</strong> ${escape(clue)}</li>
             <li><strong>Verify the choice.</strong> ${verify}${focus ? `<p>${escape(focus)}</p>` : ''}</li></ol>
           <p><strong>Study tip.</strong> ${tip}</p>
           ${worked ? `<div class="notice prep-worked"><h4>Worked teaching notes</h4>
-            <p><strong>Why it works.</strong> ${escape(worked[0])}</p>
-            <p><strong>Trim it for class.</strong> ${escape(worked[1])}</p></div>` : ''}
+            <p><strong>Why it works.</strong> ${escape(worked[0])}</p></div>` : ''}
           ${links.length ? `<h4>Related practice</h4><p class="prep-practice">${links.join(' ')}</p>` : ''}
           <div class="prep-note-entry"><label for="note-${id}"><strong>My prep notes</strong></label>
             <textarea id="note-${id}" rows="3" data-note="${id}">${escape(personalNotes[id] || '')}</textarea>

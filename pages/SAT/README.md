@@ -145,3 +145,10 @@ Imported 145 Reading and Writing questions: Suite 1 has 27 + 27, Suite 2 has 27 
 See [the June review notes](data/JUNE-2026-REVIEW.md) for source provenance and documented repairs. All 145 questions now have scored keys. Suite 1 M2 Q15 uses editorially corrected A because publisher D contradicts the passage. Suite 2 M2 Q15 removes an unsupported happiness claim; Suite 3 M2 Q10 clarifies the suitable-habitat premise. Suite 3 M1 Q11 restores category labels in a caption using the supplied explanation. Original text and keys are retained in the correction logs, and Class Prep distinguishes these repairs from publisher wording. Older completed reviews apply the corrections without rewriting saved responses.
 
 `node tools/check-sat-class-prep.cjs` now checks all Class Prep cards, authored-note coverage, access gating, filtering, and saved prep notes alongside the existing SAT test and teacher-ink checks.
+
+
+## Class Prep logic trims
+
+Every one of the 496 questions across the ten mock sets now has a short, question-specific logic chain in `class-prep/class-trims.js`. The chains use arrows, dashes, contrasts, and compact phrases, with at most 15 space-separated words in the current set. Reading questions show the argument or paragraph progression; grammar questions show the sentence structure or decisive rule; tables and charts show the relevant comparison. Source-key cautions remain visible where applicable.
+
+Each card displays **Trim it for class.** above the shared teaching map. Existing worked explanations, skill practice, teacher access, and personal notes are preserved. When editing questions, update the matching trim by test ID and module/question ID. `node tools/check-sat-class-prep.cjs` verifies complete coverage, concise formatting, rendering, script order, and saved-note behavior.
