@@ -46,7 +46,10 @@ for (const id of ids) {
    assert.equal(ctx.window.SAT_WORKED_NOTES[id][key]?.length,2);
    for(const field of ctx.window.SAT_WORKED_NOTES[id][key]) assert(field.length>45);
   }
-  for (const img of q.images||[]) assert(html.includes(img.src));
+  for (const img of q.images||[]) {
+   assert(html.includes(img.src));
+   if(img.caption) assert(html.includes(img.caption));
+  }
   if(q.source?.reviewNote) assert(html.includes('Source review.') && html.includes(q.source.reviewNote.replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]))));
  }
  const notes = ctx.window.SAT_WORKED_NOTES[id];

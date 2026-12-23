@@ -20,7 +20,15 @@
     "imageWidth": 437,
     "imageHeight": 447,
     "verifiedQuestionMatch": true,
-    "method": "Direct source crop with pale-color watermark suppression; chart marks and values retained."
+    "method": "Direct source crop with pale-color watermark suppression; chart marks and values retained.",
+    "labelRestoration": {
+      "kind": "figure-labels",
+      "originalText": "Impact-category labels absent beneath the three pairs of bars.",
+      "correctedText": "Impact categories, left to right: Direct impact · Indirect impact · Induced impact.",
+      "reason": "The supplied explanation identifies direct impacts as the tallest pair (33, 38), indirect as the middle-height pair (22, 34), and induced as the shortest pair (13, 16). Those distinct height pairs resolve the left-to-right category mapping. Labels are supplied in an HTML caption; no bars or values were redrawn. Exact numerical values are not added because the plotted heights and explanatory rounding differ slightly.",
+      "questionPdfPage": 14,
+      "answerPdfPage": 7
+    }
   },
   {
     "testId": "june2026-practice3",

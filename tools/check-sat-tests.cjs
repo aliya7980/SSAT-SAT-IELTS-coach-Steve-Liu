@@ -168,7 +168,7 @@ console.log('Vendor promotions absent from all mock tests and filtered from olde
 const juneExpected = {
  'june2026-practice1': [
   'B C A A C A C C D C D B C B C B B B D D C C C C B D C',
-  'B C B C C A B A D D D B B A ? C D D B C C C C A A C C'
+  'B C B C C A B A D D D B B A A C D D B C C C C A A C C'
  ],
  'june2026-practice2': [
   'B B B B B B B B C B C B C A C B A B B B C B C C C C C',
@@ -201,10 +201,10 @@ for (const [testId, modules] of Object.entries(juneExpected)) {
   assert(html.includes(`data-default-test="${testId}"`));
  }
 }
-assert(!configs['june2026-practice1'].answerKey.m2q15);
-assert(configs['june2026-practice1'].questions[2][14].source.reviewNote.includes('discrepancy'));
-assert(configs['june2026-practice3'].questions[1][10].source.reviewNote.includes('category labels'));
-console.log('June Suites 1–3: 145 questions, 144 scored keys, ten source crops, source review flags, and entry routes passed.');
+assert.equal(configs['june2026-practice1'].answerKey.m2q15,'A');
+assert(configs['june2026-practice1'].questions[2][14].source.reviewNote.includes('editorial key correction'));
+assert(configs['june2026-practice3'].questions[1][10].source.reviewNote.includes('category mapping'));
+console.log('June Suites 1–3: 145 questions, 145 scored keys, ten source crops, source review flags, and entry routes passed.');
 const catalog = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 for (const testId of Object.keys(juneExpected)) {
  for (const route of ['index', 'results', 'teacher']) assert(catalog.includes(`june-2026-suite-${testId.at(-1)}/${route}.html?test=${testId}`));
@@ -220,3 +220,45 @@ for (const directory of fs.readdirSync(root, {withFileTypes:true}).filter(entry=
  }
 }
 console.log('Catalog links and every student/teacher test selector contain all ten distinct sets.');
+
+// Repairs appear in test, prep, and old completed reviews without rewriting saved answers.
+const chartQuestion = configs['june2026-practice3'].questions[1][10];
+const chartContext = context('june2026-practice3');
+vm.runInContext(engine, chartContext.c);
+chartContext.c.captionQuestion = chartQuestion;
+assert(vm.runInContext('questionImages(captionQuestion)', chartContext.c).includes(chartQuestion.images[0].caption));
+for (const [testId, module, number, originalText] of [
+ ['june2026-practice2', 2, 15, 'the concept of authorship and the happiness associated with the author’s role are mediated by the contexts within which works are written and published.'],
+ ['june2026-practice3', 2, 10, 'but much of the landscape in this area is noticeably susceptible']
+]) {
+ const storageKey = `hd_sat_${testId}_attempts`;
+ const saved = JSON.parse(memory[storageKey]);
+ const question = saved[0].questions[module][number-1];
+ const selected = saved[0].answers[module][number];
+ delete question.source.revision;
+ if (testId.endsWith('2')) question.choices[1] = originalText;
+ else question.passage = question.passage.replace('but much of the landscape in this area appears suitable for these cacti', originalText);
+ saved[0].questions[1][0].passage += ' Unrevised snapshot detail.';
+ memory[storageKey] = JSON.stringify(saved);
+ const before = memory[storageKey];
+ const repaired = context(testId);
+ vm.runInContext(review, repaired.c);
+ repaired.elements.reviewFilter.value = 'all';
+ repaired.elements.reviewFilter.onchange();
+ const html = repaired.elements.questionReview.innerHTML;
+ assert(!html.includes(originalText));
+ assert(html.includes('documented source correction'));
+ assert(html.includes('Unrevised snapshot detail.'));
+ assert.equal(memory[storageKey], before);
+ assert.equal(JSON.parse(memory[storageKey])[0].answers[module][number], selected);
+ if (testId.endsWith('3')) assert(html.includes(chartQuestion.images[0].caption));
+}
+const correctedKeyStorage = 'hd_sat_june2026-practice1_attempts';
+const keyAttempt = JSON.parse(memory[correctedKeyStorage]);
+delete keyAttempt[0].answerKey.m2q15;
+keyAttempt[0].answers[2][15] = 'A';
+memory[correctedKeyStorage] = JSON.stringify(keyAttempt);
+const keyReview = context('june2026-practice1');
+vm.runInContext(review, keyReview.c);
+assert(keyReview.elements.resultSummary.innerHTML.includes('52 / 54'));
+console.log('Restored chart captions, repaired older question snapshots, current-key rescoring, and unchanged saved responses passed.');

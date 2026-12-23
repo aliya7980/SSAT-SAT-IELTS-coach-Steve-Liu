@@ -297,7 +297,7 @@
     {
       "n": 17,
       "skill": "Standard English Conventions",
-      "passage": "The outer edge of the Sun’s magnetic reach is called the heliopause. This invisible border, which _____ created by the solar wind (charged particles from the Sun) colliding with interstellar space, has been crossed by only two spacecraft: Voyage 1 and Voyage 2.",
+      "passage": "The outer edge of the Sun’s magnetic reach is called the heliopause. This invisible border, which _____ created by the solar wind (charged particles from the Sun) colliding with interstellar space, has been crossed by only two spacecraft: Voyager 1 and Voyager 2.",
       "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
       "choices": [
         "is",
@@ -309,7 +309,9 @@
       "source": {
         "pdfPageIndex": 17,
         "pdfPageNumber": 18,
-        "printedPageNumber": 16
+        "printedPageNumber": 16,
+        "revision": "june-source-repair-1",
+        "reviewNote": "Editorial typo correction: Corrected the spacecraft names to Voyager 1 and Voyager 2; the grammar answer remains A. Original source wording is recorded in the import metadata."
       }
     },
     {
@@ -765,7 +767,7 @@
       "prompt": "Which choice most logically completes the text?",
       "choices": [
         "the authors of nineteenth-century newspaper poetry placed less value on artistic control than did their contemporaries who wrote other types of literature.",
-        "the concept of authorship and the happiness associated with the author’s role are mediated by the contexts within which works are written and published.",
+        "the concept of authorship is mediated by the contexts within which works are written and published.",
         "the notion that authors should have control over the reprinting of their works was a contested issue in nineteenth-century literary culture.",
         "the literary characteristics of works disseminated through commercial venues are influenced by the circumstances of publication as well as by authorial choices."
       ],
@@ -774,7 +776,8 @@
         "pdfPageIndex": 37,
         "pdfPageNumber": 38,
         "printedPageNumber": 35,
-        "reviewNote": "Source wording review: choice B says “happiness associated with the author’s role.” The supplied key is B, but happiness is not supported by the passage’s discussion of authorship norms. Wording retained for review (question PDF p38)."
+        "reviewNote": "Source correction: Removed the unsupported happiness claim and changed are to is. The supplied explanation discusses context-dependent authorship norms. This is a documented practice adaptation, not a verbatim restoration of unknown original wording. (Question PDF p38; answer PDF p13).",
+        "revision": "june-source-repair-1"
       }
     },
     {

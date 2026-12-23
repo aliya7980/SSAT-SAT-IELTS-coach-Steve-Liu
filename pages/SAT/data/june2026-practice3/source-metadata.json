@@ -32,16 +32,7 @@
   ],
   "externalUrlAnnotations": [],
   "annotationAudit": "All pages in both source PDFs checked with PDFKit; no external URL actions found.",
-  "reviewIssues": [
-    {
-      "question": "m1q11",
-      "note": "Source figure limitation: the three category labels beneath the bars are absent in the supplied PDF. The source key D is retained, but the category-to-bar mapping cannot be independently verified from this figure (question PDF p14)."
-    },
-    {
-      "question": "m2q10",
-      "note": "Source wording review: the landscape is described as “notably susceptible,” leaving the intended habitat contrast unclear. The source key D is retained; no replacement wording has been invented (question PDF p30)."
-    }
-  ],
+  "reviewIssues": [],
   "questionPdfReadingWritingRanges": [
     [
       6,
@@ -55,5 +46,25 @@
   "answerKeyPdfPages": [
     3,
     4
+  ],
+  "editorialCorrections": [
+    {
+      "question": "m1q11",
+      "kind": "figure-labels",
+      "originalText": "Impact-category labels absent beneath the three pairs of bars.",
+      "correctedText": "Impact categories, left to right: Direct impact · Indirect impact · Induced impact.",
+      "reason": "The supplied explanation identifies direct impacts as the tallest pair (33, 38), indirect as the middle-height pair (22, 34), and induced as the shortest pair (13, 16). Those distinct height pairs resolve the left-to-right category mapping. Labels are supplied in an HTML caption; no bars or values were redrawn. Exact numerical values are not added because the plotted heights and explanatory rounding differ slightly.",
+      "questionPdfPage": 14,
+      "answerPdfPage": 7
+    },
+    {
+      "question": "m2q10",
+      "kind": "wording",
+      "originalText": "but much of the landscape in this area is noticeably susceptible",
+      "correctedText": "but much of the landscape in this area appears suitable for these cacti",
+      "reason": "The supplied explanation explicitly interprets the area as potentially suitable habitat, making insufficient exploration the supported alternative. Replaced the unclear susceptible phrase with that premise. This is a documented practice adaptation, not a claim to recover the original wording.",
+      "questionPdfPage": 30,
+      "answerPdfPage": 12
+    }
   ]
 }

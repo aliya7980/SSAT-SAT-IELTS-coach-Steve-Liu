@@ -200,15 +200,17 @@ window.SAT_TESTS["june2026-practice3"] = {
         "images": [
           {
             "src": "images/june2026-practice3/m1-q11-chart.png",
-            "alt": "Value added to local economies by RECs",
-            "displayWidth": 530
+            "alt": "Value added to local economies by RECs in 2019 and 2022. Impact categories from left to right: direct, indirect, induced.",
+            "displayWidth": 530,
+            "caption": "Impact categories, left to right: Direct impact · Indirect impact · Induced impact."
           }
         ],
         "source": {
           "pdfPageIndex": 13,
           "pdfPageNumber": 14,
           "printedPageNumber": 11,
-          "reviewNote": "Source figure limitation: the three category labels beneath the bars are absent in the supplied PDF. The source key D is retained, but the category-to-bar mapping cannot be independently verified from this figure (question PDF p14)."
+          "reviewNote": "Source correction: The supplied explanation identifies direct impacts as the tallest pair (33, 38), indirect as the middle-height pair (22, 34), and induced as the shortest pair (13, 16). Those distinct height pairs resolve the left-to-right category mapping. Labels are supplied in an HTML caption; no bars or values were redrawn. Exact numerical values are not added because the plotted heights and explanatory rounding differ slightly. (Question PDF p14; answer PDF p7).",
+          "revision": "june-source-repair-1"
         }
       },
       {
@@ -606,7 +608,7 @@ window.SAT_TESTS["june2026-practice3"] = {
       {
         "n": 10,
         "skill": "Inferences",
-        "passage": "There are over 150 species in the cactus genus Mammillaria throughout the Americas, but their survival can be threatened by high precipitation and dense vegetation that blocks sunlight. Researchers have located species from the genus in almost every state in Mexico, with several of those, like M. herrerae, restricted to only one state. The fact that this genus has not been observed in eastern Chihuahua has been attributed to a lack of appropriate habitat, but much of the landscape in this area is noticeably susceptible, which suggests that _____.",
+        "passage": "There are over 150 species in the cactus genus Mammillaria throughout the Americas, but their survival can be threatened by high precipitation and dense vegetation that blocks sunlight. Researchers have located species from the genus in almost every state in Mexico, with several of those, like M. herrerae, restricted to only one state. The fact that this genus has not been observed in eastern Chihuahua has been attributed to a lack of appropriate habitat, but much of the landscape in this area appears suitable for these cacti, which suggests that _____.",
         "prompt": "Which choice most logically completes the text?",
         "choices": [
           "the dense vegetation and high annual precipitation levels in eastern Chihuahua impede the ability of Mammillaria species to survive.",
@@ -619,7 +621,8 @@ window.SAT_TESTS["june2026-practice3"] = {
           "pdfPageIndex": 29,
           "pdfPageNumber": 30,
           "printedPageNumber": 26,
-          "reviewNote": "Source wording review: the landscape is described as “notably susceptible,” leaving the intended habitat contrast unclear. The source key D is retained; no replacement wording has been invented (question PDF p30)."
+          "reviewNote": "Source correction: The supplied explanation explicitly interprets the area as potentially suitable habitat, making insufficient exploration the supported alternative. Replaced the unclear susceptible phrase with that premise. This is a documented practice adaptation, not a claim to recover the original wording. (Question PDF p30; answer PDF p12).",
+          "revision": "june-source-repair-1"
         }
       },
       {

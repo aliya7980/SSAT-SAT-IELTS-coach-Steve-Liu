@@ -35,12 +35,7 @@
   ],
   "externalUrlAnnotations": [],
   "annotationAudit": "All pages in both source PDFs checked with PDFKit; no external URL actions found.",
-  "reviewIssues": [
-    {
-      "question": "m2q15",
-      "note": "Answer-key discrepancy: the source listing and explanation give D, but its claim of no exchange evidence contradicts the passage. A appears supported. No answer is scored until this item is reviewed (question PDF p39; answer PDF p14)."
-    }
-  ],
+  "reviewIssues": [],
   "questionPdfReadingWritingRanges": [
     [
       6,
@@ -54,5 +49,24 @@
   "answerKeyPdfPages": [
     3,
     4
+  ],
+  "editorialCorrections": [
+    {
+      "question": "m2q15",
+      "kind": "key",
+      "originalAnswer": "D",
+      "correctedAnswer": "A",
+      "reason": "The passage explicitly reports considerable evidence of animal exchange and identifies the Peninsula as the viable route for grassland animals. A explains the missing fossil record through preservation/recovery limits; D contradicts the stated exchange evidence. This is an editorial key correction based on the passage, not a corrected publisher key.",
+      "questionPdfPage": 39,
+      "answerPdfPage": 14
+    },
+    {
+      "question": "m1q13",
+      "kind": "typo",
+      "originalText": "“iceberg” 10 or",
+      "correctedText": "“iceberg” or",
+      "reason": "Removed the stray number 10 inside choice C; the answer remains C.",
+      "questionPdfPage": 15
+    }
   ]
 }

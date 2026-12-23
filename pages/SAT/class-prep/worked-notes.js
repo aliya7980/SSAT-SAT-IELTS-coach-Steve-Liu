@@ -419,8 +419,8 @@ window.SAT_WORKED_NOTES = {
       "Build a hypothesis table: cold predicts size? no; predators predict size and duration? yes. Present this as support, not proof of an evolutionary cause."
     ],
     "m2q15": [
-      "ANSWER-KEY DISCREPANCY — the listing and explanation give D, but D asserts an absence of exchange evidence even though the passage explicitly reports considerable evidence of exchange. A is the plausible inference: the fossil gap may reflect preservation or recovery limits. This item is unscored pending review.",
-      "Trim to: exchange occurred; grassland animals needed the Peninsula route; its fossil record has a gap. Separate missing fossils from missing exchange evidence. Review question PDF p39 and answer PDF p14 before finalizing."
+      "A explains why a fossil-record gap need not mean animals were absent: poor preservation, inadequate recovery, or both could hide their passage. The text supplies independent evidence of exchange and identifies the Peninsula as the viable route. The web key is corrected to A; the publisher’s listing and explanation both give D, whose absence-of-evidence claim contradicts the passage.",
+      "Trim to: exchange happened; grassland animals needed the Peninsula; fossils are missing for the interval. Missing fossils do not establish missing animals. Reject B because it denies the only viable route, C because it asserts unestablished preservation conditions, and D because it denies the stated exchange evidence."
     ],
     "m2q16": [
       "C, being given, forms the nonfinite construction ‘with executives ... being given decision-making power.’ The main clause already has ‘have seen’; a new finite verb does not fit after with.",
@@ -637,8 +637,8 @@ window.SAT_WORKED_NOTES = {
       "Trim to short line = clearer quality; recession = avoid uncertainty. Infer a relative likelihood, not an absolute ranking of all brand equity."
     ],
     "m2q15": [
-      "B is the supplied answer: what poets accepted as routine now seems anomalous, suggesting authorship expectations depend on publication context. The printed choice’s word ‘happiness’ is awkward and does not follow from the passage; retain that source wording and review it before class.",
-      "Keep ‘then normal, now surprising → norms depend on context.’ Discuss authorial control, not poets’ emotional happiness; the latter is a source wording concern."
+      "B follows from the change in accepted practice: poets once treated uncontrolled reprinting as routine, whereas modern expectations make it seem anomalous. Thus the concept of authorship depends on publication context. The practice choice removes the source’s unsupported phrase about happiness; the keyed letter remains B.",
+      "Keep then normal → now surprising → context-dependent authorship norms. Compare B with C: acceptance of the practice does not show a contemporary dispute. Identify the wording repair as editorial, rather than attributing the revised sentence to the publisher."
     ],
     "m2q16": [
       "A makes the instrument the subject immediately after ‘Mounted on a telescope in Chile.’ Researchers, galaxies, and matter distribution cannot be the thing mounted in this sentence.",
@@ -731,8 +731,8 @@ window.SAT_WORKED_NOTES = {
       "Match ‘quantify’ to counting stars and measuring glow. Keep the question focused on participants, not only the researchers using their data."
     ],
     "m1q11": [
-      "D reports the graph’s supported comparison: induced impacts are below both direct and indirect impacts in each year. Two historical observations do not establish future growth rates or predictability.",
-      "Check both year bars within each impact category before generalizing. The source omits category labels, so its bar-to-category mapping cannot be independently checked. Keep D as supplied and flag the figure for review."
+      "D compares the induced-impact pair, at the right, with both other pairs: the induced bars are lower in 2019 and 2022. The supplied explanation identifies the missing categories, now restored in the caption as direct, indirect, induced from left to right. No new values were drawn into the source chart.",
+      "Use the restored labels and the legend: compare the dark 2019 bars across all three categories, then the light 2022 bars. The rightmost pair is lowest both times. Two historical years do not establish future growth rates or predictability."
     ],
     "m1q12": [
       "B is the overgeneralization readers are warned against: not every fictional event or character must have a real-life counterpart. Deliberate changes and invention coexist with autobiographical parallels.",
@@ -819,8 +819,8 @@ window.SAT_WORKED_NOTES = {
       "Use an arrows model: faster tempo may raise speed; prior-day fatigue may lower speed. The measured difference can understate the tempo effect."
     ],
     "m2q10": [
-      "D is the supplied answer, proposing insufficient exploration rather than unsuitable habitat. However, the source says the landscape is ‘notably susceptible,’ which fails to clearly establish suitable habitat. The likely intended contrast is unclear; review this source wording before treating the inference as settled.",
-      "Retain the printed wording. Explain D conditionally: if the habitat is suitable, failure to observe a cactus need not mean absence. Do not silently change susceptible to suitable."
+      "D follows from the repaired premise that much of the area appears suitable for the cacti: failure to observe them could reflect insufficient exploration rather than unsuitable habitat. The supplied explanation supports this interpretation. The web practice replaces the source’s unclear susceptible phrase explicitly; the key remains D.",
+      "Trim to: cacti need appropriate habitat; this area appears to have it; no cacti have been observed. Distinguish not observed from not present. A contradicts the suitable-habitat premise; B introduces misclassification elsewhere; C introduces an unsupported species-count claim."
     ],
     "m2q11": [
       "A, provide, agrees with the compound subject bars and circles. The long intervening description does not change that plural subject, and providing would leave the clause without a finite verb.",

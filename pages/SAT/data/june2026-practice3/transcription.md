@@ -1,17 +1,34 @@
 # June 2026 Suite 3 — Reading and Writing
 
-Module counts: 23 + 14. Timing follows the site convention: 32 minutes per module.
+Module counts: 23 + 14. Timing: 32 minutes per module.
 
-## Review flags
+## Documented source corrections
 
-- M1 Q11: Source figure limitation: the three category labels beneath the bars are absent in the supplied PDF. The source key D is retained, but the category-to-bar mapping cannot be independently verified from this figure (question PDF p14).
-- M2 Q10: Source wording review: the landscape is described as “notably susceptible,” leaving the intended habitat contrast unclear. The source key D is retained; no replacement wording has been invented (question PDF p30).
+### M1 Q11
+
+The supplied explanation identifies direct impacts as the tallest pair (33, 38), indirect as the middle-height pair (22, 34), and induced as the shortest pair (13, 16). Those distinct height pairs resolve the left-to-right category mapping. Labels are supplied in an HTML caption; no bars or values were redrawn. Exact numerical values are not added because the plotted heights and explanatory rounding differ slightly.
+
+Evidence: question PDF p14; answer PDF p7.
+
+Source: Impact-category labels absent beneath the three pairs of bars.
+
+Web practice: Impact categories, left to right: Direct impact · Indirect impact · Induced impact.
+
+### M2 Q10
+
+The supplied explanation explicitly interprets the area as potentially suitable habitat, making insufficient exploration the supported alternative. Replaced the unclear susceptible phrase with that premise. This is a documented practice adaptation, not a claim to recover the original wording.
+
+Evidence: question PDF p30; answer PDF p12.
+
+Source: but much of the landscape in this area is noticeably susceptible
+
+Web practice: but much of the landscape in this area appears suitable for these cacti
 
 ## Source cleanup
 
-Removed 8 inline vendor inserts, source page furniture, QR codes, and the advertising pages listed in source-metadata.json. PDFKit found no external URL-action annotations in either supplied PDF. Math is excluded.
+Removed 8 inline vendor inserts and the advertising pages listed in source-metadata.json. Page furniture, QR codes, and Math are excluded. No external URL actions were found in either PDF.
 
-Figures are direct source crops with pale-color watermark suppression. No chart values were redrawn. Faint residual tint may remain where the watermark overlaps meaningful marks. Suite 3 M1 Q11 lacks category labels in the source itself.
+Figures remain direct source crops with pale watermark suppression. No data were redrawn. Faint residual tint may remain where the watermark overlaps meaningful marks.
 
 ## Module 1
 
@@ -133,7 +150,9 @@ According to the text, what is one effect of the Globe at Night project for part
 
 ### Question 11 (question PDF page 14)
 
-![Value added to local economies by RECs](../../august-2026/images/june2026-practice3/m1-q11-chart.png)
+![Value added to local economies by RECs in 2019 and 2022. Impact categories from left to right: direct, indirect, induced.](../../august-2026/images/june2026-practice3/m1-q11-chart.png)
+
+Impact categories, left to right: Direct impact · Indirect impact · Induced impact.
 
 Rural electric cooperatives (RECs), such as the Lea County Electric Cooperative based in Lovington, New Mexico, provide power to areas underserved by traditional utilities and can promote economic activity across related local industries. A 2023 nationwide industry report estimated the value RECs add to local economies. The report identified three types of impact: value added within the electric transmission and distribution industry (direct impact), value added to other industries within the same supply chain (indirect impact), and value added through local spending by employees working for RECs or in related industries (induced impact). Data from both 2019 and 2022 show that _____.
 
@@ -395,7 +414,7 @@ Which choice most logically completes the text?
 
 ### Question 10 (question PDF page 30)
 
-There are over 150 species in the cactus genus Mammillaria throughout the Americas, but their survival can be threatened by high precipitation and dense vegetation that blocks sunlight. Researchers have located species from the genus in almost every state in Mexico, with several of those, like M. herrerae, restricted to only one state. The fact that this genus has not been observed in eastern Chihuahua has been attributed to a lack of appropriate habitat, but much of the landscape in this area is noticeably susceptible, which suggests that _____.
+There are over 150 species in the cactus genus Mammillaria throughout the Americas, but their survival can be threatened by high precipitation and dense vegetation that blocks sunlight. Researchers have located species from the genus in almost every state in Mexico, with several of those, like M. herrerae, restricted to only one state. The fact that this genus has not been observed in eastern Chihuahua has been attributed to a lack of appropriate habitat, but much of the landscape in this area appears suitable for these cacti, which suggests that _____.
 
 Which choice most logically completes the text?
 

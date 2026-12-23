@@ -36,12 +36,7 @@
   ],
   "externalUrlAnnotations": [],
   "annotationAudit": "All pages in both source PDFs checked with PDFKit; no external URL actions found.",
-  "reviewIssues": [
-    {
-      "question": "m2q15",
-      "note": "Source wording review: choice B says “happiness associated with the author’s role.” The supplied key is B, but happiness is not supported by the passage’s discussion of authorship norms. Wording retained for review (question PDF p38)."
-    }
-  ],
+  "reviewIssues": [],
   "questionPdfReadingWritingRanges": [
     [
       6,
@@ -55,5 +50,24 @@
   "answerKeyPdfPages": [
     3,
     4
+  ],
+  "editorialCorrections": [
+    {
+      "question": "m2q15",
+      "kind": "wording",
+      "originalText": "the concept of authorship and the happiness associated with the author’s role are mediated by the contexts within which works are written and published.",
+      "correctedText": "the concept of authorship is mediated by the contexts within which works are written and published.",
+      "reason": "Removed the unsupported happiness claim and changed are to is. The supplied explanation discusses context-dependent authorship norms. This is a documented practice adaptation, not a verbatim restoration of unknown original wording.",
+      "questionPdfPage": 38,
+      "answerPdfPage": 13
+    },
+    {
+      "question": "m1q17",
+      "kind": "typo",
+      "originalText": "Voyage 1 and Voyage 2",
+      "correctedText": "Voyager 1 and Voyager 2",
+      "reason": "Corrected the spacecraft names to Voyager 1 and Voyager 2; the grammar answer remains A.",
+      "questionPdfPage": 18
+    }
   ]
 }

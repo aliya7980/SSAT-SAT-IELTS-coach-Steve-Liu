@@ -1,16 +1,32 @@
 # June 2026 Suite 2 — Reading and Writing
 
-Module counts: 27 + 27. Timing follows the site convention: 32 minutes per module.
+Module counts: 27 + 27. Timing: 32 minutes per module.
 
-## Review flags
+## Documented source corrections
 
-- M2 Q15: Source wording review: choice B says “happiness associated with the author’s role.” The supplied key is B, but happiness is not supported by the passage’s discussion of authorship norms. Wording retained for review (question PDF p38).
+### M2 Q15
+
+Removed the unsupported happiness claim and changed are to is. The supplied explanation discusses context-dependent authorship norms. This is a documented practice adaptation, not a verbatim restoration of unknown original wording.
+
+Evidence: question PDF p38; answer PDF p13.
+
+Source: the concept of authorship and the happiness associated with the author’s role are mediated by the contexts within which works are written and published.
+
+Web practice: the concept of authorship is mediated by the contexts within which works are written and published.
+
+### M1 Q17 — typo correction
+
+Corrected the spacecraft names to Voyager 1 and Voyager 2; the grammar answer remains A.
+
+Source: Voyage 1 and Voyage 2
+
+Web practice: Voyager 1 and Voyager 2
 
 ## Source cleanup
 
-Removed 13 inline vendor inserts, source page furniture, QR codes, and the advertising pages listed in source-metadata.json. PDFKit found no external URL-action annotations in either supplied PDF. Math is excluded.
+Removed 13 inline vendor inserts and the advertising pages listed in source-metadata.json. Page furniture, QR codes, and Math are excluded. No external URL actions were found in either PDF.
 
-Figures are direct source crops with pale-color watermark suppression. No chart values were redrawn. Faint residual tint may remain where the watermark overlaps meaningful marks. Suite 3 M1 Q11 lacks category labels in the source itself.
+Figures remain direct source crops with pale watermark suppression. No data were redrawn. Faint residual tint may remain where the watermark overlaps meaningful marks.
 
 ## Module 1
 
@@ -206,7 +222,7 @@ Which choice completes the text so that it follows the conventions of Standard E
 
 ### Question 17 (question PDF page 18)
 
-The outer edge of the Sun’s magnetic reach is called the heliopause. This invisible border, which _____ created by the solar wind (charged particles from the Sun) colliding with interstellar space, has been crossed by only two spacecraft: Voyage 1 and Voyage 2.
+The outer edge of the Sun’s magnetic reach is called the heliopause. This invisible border, which _____ created by the solar wind (charged particles from the Sun) colliding with interstellar space, has been crossed by only two spacecraft: Voyager 1 and Voyager 2.
 
 Which choice completes the text so that it conforms to the conventions of Standard English?
 
@@ -517,7 +533,7 @@ Which choice most logically completes the text?
 Which choice most logically completes the text?
 
 - A. the authors of nineteenth-century newspaper poetry placed less value on artistic control than did their contemporaries who wrote other types of literature.
-- B. the concept of authorship and the happiness associated with the author’s role are mediated by the contexts within which works are written and published.
+- B. the concept of authorship is mediated by the contexts within which works are written and published.
 - C. the notion that authors should have control over the reprinting of their works was a contested issue in nineteenth-century literary culture.
 - D. the literary characteristics of works disseminated through commercial venues are influenced by the circumstances of publication as well as by authorial choices.
 

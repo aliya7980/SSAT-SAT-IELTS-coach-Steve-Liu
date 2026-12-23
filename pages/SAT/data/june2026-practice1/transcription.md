@@ -1,16 +1,30 @@
 # June 2026 Suite 1 — Reading and Writing
 
-Module counts: 27 + 27. Timing follows the site convention: 32 minutes per module.
+Module counts: 27 + 27. Timing: 32 minutes per module.
 
-## Review flags
+## Documented source corrections
 
-- M2 Q15: Answer-key discrepancy: the source listing and explanation give D, but its claim of no exchange evidence contradicts the passage. A appears supported. No answer is scored until this item is reviewed (question PDF p39; answer PDF p14).
+### M2 Q15
+
+The passage explicitly reports considerable evidence of animal exchange and identifies the Peninsula as the viable route for grassland animals. A explains the missing fossil record through preservation/recovery limits; D contradicts the stated exchange evidence. This is an editorial key correction based on the passage, not a corrected publisher key.
+
+Evidence: question PDF p39; answer PDF p14.
+
+Source key: D. Web practice key: A.
+
+### M1 Q13 — typo correction
+
+Removed the stray number 10 inside choice C; the answer remains C.
+
+Source: “iceberg” 10 or
+
+Web practice: “iceberg” or
 
 ## Source cleanup
 
-Removed 11 inline vendor inserts, source page furniture, QR codes, and the advertising pages listed in source-metadata.json. PDFKit found no external URL-action annotations in either supplied PDF. Math is excluded.
+Removed 11 inline vendor inserts and the advertising pages listed in source-metadata.json. Page furniture, QR codes, and Math are excluded. No external URL actions were found in either PDF.
 
-Figures are direct source crops with pale-color watermark suppression. No chart values were redrawn. Faint residual tint may remain where the watermark overlaps meaningful marks. Suite 3 M1 Q11 lacks category labels in the source itself.
+Figures remain direct source crops with pale watermark suppression. No data were redrawn. Faint residual tint may remain where the watermark overlaps meaningful marks.
 
 ## Module 1
 
@@ -170,7 +184,7 @@ Which finding, if true, would most directly support the scholars’ claim about 
 
 - A. Many of the Exeter Book riddles employ the rhetorical device of prosopopoeia, a form of personification in which a nonhuman entity, usually the solution to a riddle, is represented as speaking, but neither Riddle 68 nor Riddle 69 uses this device.
 - B. Although Riddle 68 opens with a phrase in Old English meaning “I saw” that likewise appears at the beginning of a large number of the Exeter Book riddles, neither it nor Riddle 69 concludes with any phrases that directly invite the audience to solve the riddle, which nearly half of the Exeter Book riddles do.
-- C. Although Riddle 69 appears to be solvable when read on its own or in conjunction with Riddle 68, with “iceberg” 10 or “icicle” having been presented as likely solutions, Riddle 68, whose imagery and sonic patterns are consistent with those of Riddle 69, has been deemed unsolvable given its overly generic clues, unless read in conjunction with Riddle 69.
+- C. Although Riddle 69 appears to be solvable when read on its own or in conjunction with Riddle 68, with “iceberg” or “icicle” having been presented as likely solutions, Riddle 68, whose imagery and sonic patterns are consistent with those of Riddle 69, has been deemed unsolvable given its overly generic clues, unless read in conjunction with Riddle 69.
 - D. Circumstantial evidence, including the fact that most of Riddles 63-72, which appear consecutively in the manuscript, repeat solutions from riddles scattered throughout earlier pages of the manuscript, suggests that Riddles 68 and 69 may have originated from a single source whose author was influenced by those earlier riddles.
 
 ### Question 14 (question PDF page 16)

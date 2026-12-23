@@ -34,13 +34,20 @@
     return offset && next && !/^[\n,.;:]|^<br>/i.test(next) ? ' ' : '';
   });
   // Restore newly added visuals when reviewing older saved question snapshots.
-  const questions=Object.fromEntries(moduleNumbers.map(mod=>[mod,(attempt.questions?.[mod] || TEST.questions[mod]).map(question=>({
-    ...question,
-    passage: cleanSnapshotText(question.passage),
-    prompt: cleanSnapshotText(question.prompt),
-    choices: question.choices.map(cleanSnapshotText),
-    images: TEST.questions[mod].find(current=>current.n===question.n)?.images || question.images || []
-  }))]));
+  const questions=Object.fromEntries(moduleNumbers.map(mod=>[mod,(attempt.questions?.[mod] || TEST.questions[mod]).map(question=>{
+    const current = TEST.questions[mod].find(item=>item.n===question.n);
+    // Apply documented repairs to older snapshots while retaining the student's responses.
+    const revised = Boolean(current?.source?.revision && current.source.revision !== question.source?.revision);
+    const content = revised ? current : question;
+    return {
+      ...content,
+      passage: cleanSnapshotText(content.passage),
+      prompt: cleanSnapshotText(content.prompt),
+      choices: content.choices.map(cleanSnapshotText),
+      images: current?.images || question.images || [],
+      revisionUpdated: revised
+    };
+  })]));
   const modules=moduleNumbers.map(mod=>({mod,rows:questions[mod].map(question=>{
     const selected=attempt.answers?.[mod]?.[question.n], answer=key[`m${mod}q${question.n}`];
     return {question,selected,answer,correct:Boolean(answer && selected===answer),status:!selected?'Unanswered':!answer?'Awaiting answer key':selected===answer?'Correct':'Incorrect'};
@@ -51,14 +58,14 @@
   $('reviewControls').hidden=false;
   if(known<rows.length) {$('reviewFilter').value='all';$('reviewFilter').options[0].textContent='Incorrect, unanswered, or awaiting key';}
   function images(question) {
-    return (question.images||[]).map(img=>`<figure class="question-visual" style="--visual-max-width: ${Number(img.displayWidth) || 900}px"><a href="${escape(new URL(img.src,window.SAT_ASSET_BASE).href)}" target="_blank" rel="noopener"><img src="${escape(new URL(img.src,window.SAT_ASSET_BASE).href)}" alt="${escape(img.alt)}"></a><figcaption>Click the visual to enlarge.</figcaption></figure>`).join('');
+    return (question.images||[]).map(img=>`<figure class="question-visual" style="--visual-max-width: ${Number(img.displayWidth) || 900}px"><a href="${escape(new URL(img.src,window.SAT_ASSET_BASE).href)}" target="_blank" rel="noopener"><img src="${escape(new URL(img.src,window.SAT_ASSET_BASE).href)}" alt="${escape(img.alt)}"></a><figcaption>${img.caption ? `${escape(img.caption)} ` : ''}Click the visual to enlarge.</figcaption></figure>`).join('');
   }
   function render() {
     const missedOnly=$('reviewFilter').value==='missed';
     $('questionReview').innerHTML=modules.map(({mod,rows})=>{
       const visible=missedOnly?rows.filter(r=>!r.correct):rows;
       const keyed=rows.filter(r=>r.answer).length;
-      return `<section aria-label="Module ${mod} review"><h2 class="module-summary">Module ${mod} · ${keyed?`${rows.filter(r=>r.correct).length} / ${keyed}`:'Answer key pending'}</h2>`+(visible.length?visible.map(({question,selected,answer,correct,status})=>`<details class="card answer-review ${correct?'correct':!answer?'pending':!selected?'unanswered':''}"><summary>Question ${question.n} · ${escape(status)} · ${escape(question.skill)}</summary><p><strong>Your answer:</strong> ${escape(selected||'Not answered')} &nbsp; <strong>Correct answer:</strong> ${escape(answer||'Awaiting answer key')}</p><div class="passage">${images(question)}${question.passage}</div><p>${question.prompt}</p>${question.choices.map((choice,i)=>{const letter='ABCD'[i];return `<div class="review-choice ${letter===answer?'right-choice':answer&&letter===selected?'wrong-choice':''}"><span class="choice-label">${letter}${letter===answer?' · Correct answer':''}${letter===selected?' · Your answer':''}</span>${choice}</div>`;}).join('')}</details>`).join(''):'<p class="card">All answers in this module are correct.</p>')+'</section>';
+      return `<section aria-label="Module ${mod} review"><h2 class="module-summary">Module ${mod} · ${keyed?`${rows.filter(r=>r.correct).length} / ${keyed}`:'Answer key pending'}</h2>`+(visible.length?visible.map(({question,selected,answer,correct,status})=>`<details class="card answer-review ${correct?'correct':!answer?'pending':!selected?'unanswered':''}"><summary>Question ${question.n} · ${escape(status)} · ${escape(question.skill)}</summary><p><strong>Your answer:</strong> ${escape(selected||'Not answered')} &nbsp; <strong>Correct answer:</strong> ${escape(answer||'Awaiting answer key')}</p>${question.revisionUpdated ? '<p class="notice">This question has a documented source correction. Review uses the current wording and key; your recorded response is unchanged.</p>' : ''}<div class="passage">${images(question)}${question.passage}</div><p>${question.prompt}</p>${question.choices.map((choice,i)=>{const letter='ABCD'[i];return `<div class="review-choice ${letter===answer?'right-choice':answer&&letter===selected?'wrong-choice':''}"><span class="choice-label">${letter}${letter===answer?' · Correct answer':''}${letter===selected?' · Your answer':''}</span>${choice}</div>`;}).join('')}</details>`).join(''):'<p class="card">All answers in this module are correct.</p>')+'</section>';
     }).join('');
   }
   $('reviewFilter').onchange=render;

@@ -131,7 +131,7 @@
     if (practice) links.push(`<a href="${new URL(practice, window.SAT_ROOT).href}">Skill practice</a>`);
     const images = (q.images || []).map(img => {
       const url = escape(new URL(img.src, window.SAT_ASSET_BASE).href);
-      return `<figure class="question-visual"><a href="${url}" target="_blank" rel="noopener"><img src="${url}" alt="${escape(img.alt)}" loading="lazy"></a></figure>`;
+      return `<figure class="question-visual"><a href="${url}" target="_blank" rel="noopener"><img src="${url}" alt="${escape(img.alt)}" loading="lazy"></a>${img.caption ? `<figcaption>${escape(img.caption)}</figcaption>` : ''}</figure>`;
     }).join('');
     const choices = q.choices.map((choice, index) => {
       const keyed = 'ABCD'[index] === answer;
