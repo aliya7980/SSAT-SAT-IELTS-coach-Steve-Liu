@@ -3,7 +3,7 @@
   const root = new URL('../', ownScript.src);
   const id = new URLSearchParams(location.search).get('test') || ownScript.dataset.defaultTest || 'august2026';
   const mode = ownScript.dataset.mode;
-  const known = ['august2026', 'september2026-practice1', 'october2026-practice1', 'november2026-practice1', 'december2026-practice1', 'december2026-practice2', 'december2026-practice3', 'june2026-practice1', 'june2026-practice2', 'june2026-practice3'];
+  const known = ['june2026-practice1', 'june2026-practice2', 'june2026-practice3', 'august2026', 'september2026-practice1', 'october2026-practice1', 'november2026-practice1', 'december2026-practice1', 'december2026-practice2', 'december2026-practice3'];
   const showError = message => {
     const p = document.createElement('p');p.className='card';p.setAttribute('role','alert');p.textContent=message;
     document.querySelector('main').prepend(p);

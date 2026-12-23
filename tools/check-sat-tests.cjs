@@ -216,7 +216,7 @@ for (const directory of fs.readdirSync(root, {withFileTypes:true}).filter(entry=
   const picker = fs.readFileSync(file, 'utf8').match(/<select id="testSelector">([\s\S]*?)<\/select>/);
   if (!picker) continue;
   const options = [...picker[1].matchAll(/<option value="([^"]+)"/g)].map(match=>match[1]);
-  assert.deepEqual(options, ids, file);
+  assert.deepEqual(options, ['june2026-practice1', 'june2026-practice2', 'june2026-practice3', ...ids.filter(id=>!id.startsWith('june'))], file);
  }
 }
 console.log('Catalog links and every student/teacher test selector contain all ten distinct sets.');
