@@ -1,0 +1,58 @@
+{
+  "testId": "june2026-practice1",
+  "sources": [
+    {
+      "role": "questions",
+      "sha256": "270c6e880e140a77875f2534eb04b17afee7d00a8a0f48698285c9857542f2b1",
+      "sizeBytes": 95621985
+    },
+    {
+      "role": "answerKey",
+      "sha256": "dbd4fbcb2a7524da78f9da94de457cf3bfe71a050bad6805c46eb2c6825c6888",
+      "sizeBytes": 48688968
+    }
+  ],
+  "moduleQuestionCounts": [
+    27,
+    27
+  ],
+  "excludedQuestionPdfPages": [
+    21,
+    36
+  ],
+  "removedPromotions": [
+    "m1q8",
+    "m1q13",
+    "m1q15",
+    "m1q21",
+    "m2q3",
+    "m2q5",
+    "m2q7",
+    "m2q10",
+    "m2q13",
+    "m2q21",
+    "m2q24"
+  ],
+  "externalUrlAnnotations": [],
+  "annotationAudit": "All pages in both source PDFs checked with PDFKit; no external URL actions found.",
+  "reviewIssues": [
+    {
+      "question": "m2q15",
+      "note": "Answer-key discrepancy: the source listing and explanation give D, but its claim of no exchange evidence contradicts the passage. A appears supported. No answer is scored until this item is reviewed (question PDF p39; answer PDF p14)."
+    }
+  ],
+  "questionPdfReadingWritingRanges": [
+    [
+      6,
+      25
+    ],
+    [
+      26,
+      46
+    ]
+  ],
+  "answerKeyPdfPages": [
+    3,
+    4
+  ]
+}

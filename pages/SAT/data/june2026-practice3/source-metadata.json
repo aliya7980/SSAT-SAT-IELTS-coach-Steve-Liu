@@ -1,0 +1,59 @@
+{
+  "testId": "june2026-practice3",
+  "sources": [
+    {
+      "role": "questions",
+      "sha256": "4016cdaef1127b870a2cc364c3d87985374c23b4c13335f0ae966e2b2eb3fb88",
+      "sizeBytes": 21613913
+    },
+    {
+      "role": "answerKey",
+      "sha256": "ee54e372e1f66004409b74203987f5d26832f9857ad9dc0e21d40bb2b6ead4f1",
+      "sizeBytes": 12085657
+    }
+  ],
+  "moduleQuestionCounts": [
+    23,
+    14
+  ],
+  "excludedQuestionPdfPages": [
+    11,
+    25
+  ],
+  "removedPromotions": [
+    "m1q4",
+    "m1q8",
+    "m1q11",
+    "m1q17",
+    "m2q2",
+    "m2q6",
+    "m2q10",
+    "m2q13"
+  ],
+  "externalUrlAnnotations": [],
+  "annotationAudit": "All pages in both source PDFs checked with PDFKit; no external URL actions found.",
+  "reviewIssues": [
+    {
+      "question": "m1q11",
+      "note": "Source figure limitation: the three category labels beneath the bars are absent in the supplied PDF. The source key D is retained, but the category-to-bar mapping cannot be independently verified from this figure (question PDF p14)."
+    },
+    {
+      "question": "m2q10",
+      "note": "Source wording review: the landscape is described as “notably susceptible,” leaving the intended habitat contrast unclear. The source key D is retained; no replacement wording has been invented (question PDF p30)."
+    }
+  ],
+  "questionPdfReadingWritingRanges": [
+    [
+      6,
+      20
+    ],
+    [
+      21,
+      32
+    ]
+  ],
+  "answerKeyPdfPages": [
+    3,
+    4
+  ]
+}

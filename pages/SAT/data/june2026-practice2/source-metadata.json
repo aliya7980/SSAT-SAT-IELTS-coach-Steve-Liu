@@ -1,0 +1,59 @@
+{
+  "testId": "june2026-practice2",
+  "sources": [
+    {
+      "role": "questions",
+      "sha256": "99d3916508ec4bbd0355a306a0ad9ac15d58a468a0a11b5421b879e352ca8f6f",
+      "sizeBytes": 28420324
+    },
+    {
+      "role": "answerKey",
+      "sha256": "a4de7d982ce7c46414c7725f62c8a91671baea85fc5d3a18000fe2455c2e0245",
+      "sizeBytes": 45171818
+    }
+  ],
+  "moduleQuestionCounts": [
+    27,
+    27
+  ],
+  "excludedQuestionPdfPages": [
+    28
+  ],
+  "removedPromotions": [
+    "m1q4",
+    "m1q9",
+    "m1q11",
+    "m1q14",
+    "m1q19",
+    "m1q24",
+    "m1q27",
+    "m2q4",
+    "m2q8",
+    "m2q12",
+    "m2q15",
+    "m2q21",
+    "m2q25"
+  ],
+  "externalUrlAnnotations": [],
+  "annotationAudit": "All pages in both source PDFs checked with PDFKit; no external URL actions found.",
+  "reviewIssues": [
+    {
+      "question": "m2q15",
+      "note": "Source wording review: choice B says “happiness associated with the author’s role.” The supplied key is B, but happiness is not supported by the passage’s discussion of authorship norms. Wording retained for review (question PDF p38)."
+    }
+  ],
+  "questionPdfReadingWritingRanges": [
+    [
+      6,
+      24
+    ],
+    [
+      25,
+      45
+    ]
+  ],
+  "answerKeyPdfPages": [
+    3,
+    4
+  ]
+}

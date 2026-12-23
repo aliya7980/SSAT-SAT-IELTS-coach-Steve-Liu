@@ -1,0 +1,662 @@
+# June 2026 Suite 1 — Reading and Writing
+
+Module counts: 27 + 27. Timing follows the site convention: 32 minutes per module.
+
+## Review flags
+
+- M2 Q15: Answer-key discrepancy: the source listing and explanation give D, but its claim of no exchange evidence contradicts the passage. A appears supported. No answer is scored until this item is reviewed (question PDF p39; answer PDF p14).
+
+## Source cleanup
+
+Removed 11 inline vendor inserts, source page furniture, QR codes, and the advertising pages listed in source-metadata.json. PDFKit found no external URL-action annotations in either supplied PDF. Math is excluded.
+
+Figures are direct source crops with pale-color watermark suppression. No chart values were redrawn. Faint residual tint may remain where the watermark overlaps meaningful marks. Suite 3 M1 Q11 lacks category labels in the source itself.
+
+## Module 1
+
+### Question 1 (question PDF page 6)
+
+In passenger vehicle maintenance guides, brake pad replacement appears to be _____; but as professional technicians will attest, apparent simplicity can mask considerable complexity. Properly done, the procedure requires a detailed inspection of rotors, calipers, and brake lines, as well as detailed checks for fluid leaks and full mechanical operation.
+
+Which choice completes the text with the most logical and precise word or phrase?
+
+- A. complimentary
+- B. straightforward
+- C. infrequent
+- D. hazardous
+
+### Question 2 (question PDF page 7)
+
+The following text is adapted from the 1941 nonfiction book <em>Let Us Now Praise Famous Men</em>, with text by James Agee and photographs by Walker Evans. Agee recounts driving a car through an area of rural Alabama that he is unfamiliar with.
+
+On which road the woods might give way to any extension of farm country there was no deducing: for we were somewhere toward the middle of one of the wider gaps on the road map, and had seen nothing but woods, and infrequent woods farms, for a good while now.
+
+In the text, what does the word “infrequent” most likely indicate?
+
+- A. That long stretches of time presumably intervened between the founding of different farms in the area
+- B. That the farms give the appearance of neglect, with work having been done on them only intermittently
+- C. That the farms that Agee passes by in this area aren’t numerous or located close to one another
+- D. That Agee is frustrated with the progress he is making through the large, wooded area
+
+### Question 3 (question PDF page 7)
+
+Despite the appearance of many more sophisticated tools in recent years, the ordinary pipe wrench remains _____ plumbers. Its combination of simplicity, durability, and easy adjustability has been impossible for toolmakers to match.
+
+Which choice completes the text with the most logical and precise word or phrase?
+
+- A. indispensable to
+- B. excessive for
+- C. controversial among
+- D. dependent on
+
+### Question 4 (question PDF page 8)
+
+Astronomers analyzing the Sun have discovered an important _____ between magnetically active and quiet regions. In active regions, bursts of ultraviolet light typically precede significant decreases in magnetic energy, whereas in quiet regions, there is a continuous correlation between ultraviolet light intensity and magnetic energy without significant energy drops.
+
+Which choice completes the text with the most logical and precise word or phrase?
+
+- A. disparity
+- B. trade-off
+- C. interaction
+- D. analogy
+
+### Question 5 (question PDF page 8)
+
+From Earth, some stars in the night sky appear to form shapes with other stars. These shapes are called constellations. They are often named after the shapes people think the stars form. Some people have thought that one set of stars looks like a hunter. This constellation is named Orion, after a mythical Greek hunter. People have thought that another set of stars looks like a bear. This constellation is named Ursa Major, which means “larger bear” in Latin.
+
+Which choice best describes the overall structure of the text?
+
+- A. It identifies some scientific instruments and then explains how they are used.
+- B. It describes how stars are born and then explains how they eventually die.
+- C. It explains what constellations are and then gives examples of how some were named.
+- D. It lists the names of some stars and then states how far away they are from Earth.
+
+### Question 6 (question PDF page 9)
+
+The moon jar first gained prominence in Korea in the late seventeenth century. Its shape is distinctive: it is a simple orb created by joining two wheel-spun bowl shapes together. Irregularity is an important feature of a moon jar, so it is traditionally finished with a smooth, milky white glaze that may include bits of debris or dashes of color. Modern ceramists continue to create their own versions of these iconic pieces. Los Angeles artist Raina Lee, for example, uses custom glazes to create thick, cratered surfaces on her moon jars.
+
+Which choice best states the main purpose of the text?
+
+- A. To provide an overview of a type of traditional pottery
+- B. To present a history of Korean pottery since the seventeenth century
+- C. To discuss a collection of works by a contemporary artist
+- D. To explain the philosophy that inspired an ancient artistic practice
+
+### Question 7 (question PDF page 10)
+
+The following text is from Richard B. Sheridan’s 1777 satirical play <em>The School for Scandal</em>. Maria, Lady Sneerwell, and Joseph Surface are discussing their mutual acquaintance Sir Benjamin Backbite.
+
+MARIA: [Sir Benjamin] has done nothing—but his conversation is a perpetual libel on all his acquaintance.
+
+SURFACE: Aye and the worst of it is there is no advantage in not knowing him, for he’ll abuse a stranger just as soon as his best friend—and [his uncle] is as bad.
+
+SNEERWELL: Nay but we should make allowance. Sir Benjamin is a wit and a poet.
+
+MARIA: For my part—I own madam—wit loses its respect with me, when I see it in company with malice. What do you think, Mr. Surface?
+
+SURFACE: <u>Certainly, madam, to smile at the jest which plants a thorn on another’s breast is to become a principal in the mischief.</u>
+
+Which choice best describes the function of the underlined sentence in the text as a whole?
+
+- A. It illustrates and expands on one character’s definition of a term that was discussed earlier in the text.
+- B. It contrasts the point of view of one character with that of another through the use of figurative language.
+- C. It presents a position that seems to support the stance of one character and undermine that of another.
+- D. It appears to offer an explanation for the behavior of the character who is the topic of conversation in the text.
+
+### Question 8 (question PDF page 11)
+
+Division of labor is a system of dividing the work of making a product among different people who specialize in specific tasks. Instead of each person making an entire product, workers focus on one step in the process. In a pencil factory, for instance, some workers might cut the wood, others insert the graphite, and still others attach the erasers. Workers become skilled at their specific tasks and save time because they’re not switching between different activities. This system has been important for increasing the amount of goods that can be produced in modern economies.
+
+What is the main topic of the text?
+
+- A. How factories train new workers for their jobs
+- B. The future of the pencil industry
+- C. How division of labor increases efficiency
+- D. The invention of the pencil eraser
+
+### Question 9 (question PDF page 12)
+
+Plants that are pollinated by hummingbirds commonly develop brightly colored flowers that attract these highly visual pollinators, increasing the likelihood of successful pollination. Hammer orchids, however, use a different strategy. These orchids facilitate pollination by deceiving their sole pollinator: thynnid wasps. The flower’s structure mimics the appearance of thynnid wasps. When a wasp attempts to interact with what appears to be another wasp, it triggers a hinged part of the flower that flips the insect upside down, positioning it for optimal pollen transfer.
+
+Which choice best states the main idea of the text?
+
+- A. Attracting pollinators through deception is an effective strategy used by many types of flowering plants.
+- B. Hammer orchids have developed a much better strategy for attracting pollinators than have other flowering plants.
+- C. Hammer orchids have developed the ability to mimic the characteristics of thynnid wasps.
+- D. Unlike species pollinated by hummingbirds, hammer orchids use deception to improve their chances of being pollinated.
+
+### Question 10 (question PDF page 13)
+
+The following text is adapted from Kenneth Grahame’s 1908 novel <em>The Wind in the Willows</em>. The Mole has been found by a friend after getting lost in the woods. It is beginning to snow.
+
+The Mole saw the wood that had been so dreadful to him in quite a changed aspect. Holes, hollows, pools, pitfalls, and other menaces to the wayfarer were vanishing fast, and a gleaming carpet was springing up everywhere, that looked too delicate to be trodden upon by rough feet.
+
+Which choice best states the main idea of the text?
+
+- A. The Mole feels sad that his adventure in the woods is over.
+- B. After being found by his friend, the Mole is embarrassed about getting lost.
+- C. As the landscape gets covered in snow, it no longer seems threatening to the Mole.
+- D. The Mole prefers warm and dry weather to cold and snowy weather.
+
+### Question 11 (question PDF page 13)
+
+<em>Poems of Experience</em> is a 1910 collection of poetry by Ella Wheeler Wilcox. In one of her poems, the speaker encourages readers to persevere through difficulty, saying, _____.
+
+Which quotation from <em>Poems of Experience</em> most effectively illustrates the claim?
+
+- A. “Is the heart heavy with hope long deferred,/ And with prayers that seem vain?” (from “Keep Going”)
+- B. “It is up to you, to be, and do, / What you look for in others. See?” (from “See?”’)
+- C. “Over and over the task was set,/ Over and over I slighted the work.” (from “The Purpose”)
+- D. “Then gird up your courage, and say ‘I am strong,’/ And keep going.” (from “Keep Going”)
+
+### Question 12 (question PDF page 14)
+
+![Population and population density of African countries in 2015](../../august-2026/images/june2026-practice1/m1-q12-table.png)
+
+As the second-most populous continent in the world, Africa was home to an estimated 1.186 billion people in 2015. In a paper for a social studies class, a student nonetheless notes that countries with very large populations may be less densely populated than are countries with much smaller populations, as can be seen by comparing _____.
+
+Which choice most effectively uses data from the table to complete the example?
+
+- A. the populations of both Comoros and Burkina Faso in 2015 with their populations in 2010.
+- B. Mali, which has a high population of 17,600,000 inhabitants and a relatively low density of 14.2 inhabitants/ square kilometer, with Comoros, which has a much lower population and a higher density.
+- C. Equatorial Guinea, which has a low density, with Burkina Faso, which has a similar density despite both countries having different geographic sizes.
+- D. the geographic size of Mali (1,240,000 square kilometers) with its relatively high population of 17,600,000 inhabitants.
+
+### Question 13 (question PDF page 15)
+
+The Exeter Book (ca.960-990 CE) is the sole manuscript source for the entire corpus of Old English riddles. The precise number of riddles is a matter of debate. Identification of consecutive riddles’ boundaries based on content is difficult, given their purposely enigmatic nature, the challenges modern readers face in interpreting the archaic language of Old English, and damage to the manuscript. Moreover, the manuscript lacks any paratextual apparatus—titles, commentary, lists of solutions—to delimit riddles, and the appearance of a distinctive mark to signal the ends of some riddles may be an unreliable clue. For instance, some scholars claim that the use of this mark at the end of the single manuscript line containing the text conventionally known as Riddle 68 may be a scribal error.
+
+Which finding, if true, would most directly support the scholars’ claim about Riddle 68?
+
+- A. Many of the Exeter Book riddles employ the rhetorical device of prosopopoeia, a form of personification in which a nonhuman entity, usually the solution to a riddle, is represented as speaking, but neither Riddle 68 nor Riddle 69 uses this device.
+- B. Although Riddle 68 opens with a phrase in Old English meaning “I saw” that likewise appears at the beginning of a large number of the Exeter Book riddles, neither it nor Riddle 69 concludes with any phrases that directly invite the audience to solve the riddle, which nearly half of the Exeter Book riddles do.
+- C. Although Riddle 69 appears to be solvable when read on its own or in conjunction with Riddle 68, with “iceberg” 10 or “icicle” having been presented as likely solutions, Riddle 68, whose imagery and sonic patterns are consistent with those of Riddle 69, has been deemed unsolvable given its overly generic clues, unless read in conjunction with Riddle 69.
+- D. Circumstantial evidence, including the fact that most of Riddles 63-72, which appear consecutively in the manuscript, repeat solutions from riddles scattered throughout earlier pages of the manuscript, suggests that Riddles 68 and 69 may have originated from a single source whose author was influenced by those earlier riddles.
+
+### Question 14 (question PDF page 16)
+
+Shallow cumulus clouds are too small to be represented accurately in the standard global weather and climate models that weather forecasters use to make predictions. This affects the accuracy of weather forecasts. In 2023, scientists developed a model that predicts how clouds of different sizes interact as they form and change throughout the day. The scientists tested their model using data from a single day in the state of Oklahoma, and it successfully predicted how clouds merged together or split apart over time. Although the results were promising, they are limited in what they can tell us, since _____.
+
+Which choice most logically completes the text?
+
+- A. predicting cloud mergers is more important than predicting cloud splits.
+- B. a single day’s worth of data from one location may not be representative.
+- C. small clouds tend to have little effect on the accuracy of weather forecasts.
+- D. existing forecasting systems already account for shallow cumulus clouds.
+
+### Question 15 (question PDF page 17)
+
+Antonia Olivia Dolan and colleagues conducted a study of the differences between musicians and nonmusicians in their preferred volume, in decibels (dB), for listening to various audio recordings including acoustic folk music, classic rock music, and nature sounds. The musicians, who reported much greater lifetime noise exposure than the nonmusicians did, tended to listen to the recordings at higher volumes than the nonmusicians did. The musicians and the nonmusicians had clinically comparable hearing, however, suggesting that while a musician’s preferred volume for playing a favorite recording might be 90.8 dB and a nonmusician’s might be 61.5 dB, this difference _____.
+
+Which choice most logically completes the text?
+
+- A. cannot be explained as resulting from the musician’s relatively greater musical expertise.
+- B. indicates that the musician is unlikely to listen to a nonfavorite recording at a higher volume than the nonmusician would.
+- C. does not arise from the musician having a clinically significant reduction in hearing ability as a result of lifetime noise exposure.
+- D. shows that both the musician and the nonmusician have lower hearing ability than would be expected of clinically typical individuals with typical levels of lifetime noise exposure.
+
+### Question 16 (question PDF page 17)
+
+The Billy Possum stuffed toy _____ a skeptical public when it was introduced in 1909 as a potential rival to the popular teddy bear. In fact, one reporter wrote that the toy’s appearance was “likely to give a baby [a] nightmare.”
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+
+- A. is facing
+- B. faced
+- C. faces
+- D. will face
+
+### Question 17 (question PDF page 18)
+
+The Trans Bhutan Trail once served as a vital artery connecting fortresses, monasteries, and markets across the country of Bhutan. After a 60-year hiatus, the historic trail has been restored, a project that employed many of the _____ including homestay owner Sangay Choden, who asserts that the trail’s restoration has helped preserve her village’s culture and tradition.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+
+- A. countries residents’,
+- B. country’s residents,
+- C. countries’ resident’s,
+- D. country’s resident’s,
+
+### Question 18 (question PDF page 18)
+
+While being interviewed for the book <em>Latina Authors and Their Muses</em>, poet Maria Gabriela Madrid revealed her favorite book about the craft of _____ Umberto Eco’s <em>Umberto Eco on Literature</em>.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+
+- A. writing: which was
+- B. writing:
+- C. writing, it was
+- D. writing;
+
+### Question 19 (question PDF page 19)
+
+Carnegie Hall’s digital Timeline of African American Music reflects the contributions of many prominent scholars of Black history and music, including Jeff Todd Titon, a professor at Brown _____ and Marisa Parham, a professor at Amherst College.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+
+- A. University; George Starks a professor at Drexel University;
+- B. University, George Starks, a professor at Drexel University;
+- C. University, George Starks a professor at Drexel University,
+- D. University; George Starks, a professor at Drexel University;
+
+### Question 20 (question PDF page 19)
+
+According to historical accounts, medieval recreation—including chess, backgammon, and other board games enjoyed across royal courts and noble households— _____ primarily focused on strategic gameplay that mirrored societal structures. Chess, with its hierarchical pieces representing different social classes, was particularly popular during this period.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+
+- A. being
+- B. were
+- C. are
+- D. was
+
+### Question 21 (question PDF page 20)
+
+Cornelia Konrads is a German sculptor who creates art that seems to be part of its surroundings. Her sculpture entitled red pavilion is built at a pavilion for birdwatching in Taiwan. _____ appearing as a set of red bamboo columns supporting the pavilion, it is cleverly placed into its environment, serving as an example of Konrads’s approach.
+
+Which choice completes the text with the most logical transition?
+
+- A. For instance,
+- B. However,
+- C. There,
+- D. Later,
+
+### Question 22 (question PDF page 20)
+
+Early in the morning, when the temperature is still low, the spiny lizard will sit in sunny areas for warmth. _____ as the temperature rises, the spiny lizard will hide in shady spots and under rocks to keep from getting too hot.
+
+Which choice completes the text with the most logical transition?
+
+- A. For example,
+- B. First,
+- C. Later,
+- D. Previously,
+
+### Question 23 (question PDF page 22)
+
+A citizen of the Blackfeet Nation, Francis Guardipee was born on his tribe’s reservation in Montana. After studying anthropology at the University of Washington, he returned home, where in 1916 he founded the first all-Native troop of the Boy Scouts. _____ Guardipee was one of the first Native people to become a park ranger at Montana’s Glacier National Park in 1932.
+
+Which choice completes the text with the most logical transition?
+
+- A. Nevertheless,
+- B. Specifically,
+- C. In addition,
+- D. Earlier,
+
+### Question 24 (question PDF page 22)
+
+Under drought conditions, avocado plants produce smaller leaves, a common response to water scarcity that limits transpirational water loss and helps maintain osmotic balance. Sugarcane plants subjected to drought stress, _____ experience a marginal elongation of their leaves, as observed by Misra and colleagues in a recent study.
+
+Which choice completes the text with the most logical transition?
+
+- A. moreover,
+- B. specifically,
+- C. by contrast,
+- D. for instance,
+
+### Question 25 (question PDF page 23)
+
+While researching a topic, a student has taken the following notes:
+• In Boston, Massachusetts, there is a true-to-scale model solar system called the Community Solar System Trail.
+• The scale model Earth is 3.2 cm in diameter.
+• The scale model Sun is 350 cm in diameter.
+• The actual Sun is roughly 1.39 million km in diameter.
+• The actual Earth is roughly 12,742 km in diameter.
+• The Sun is over 100 times bigger than Earth.
+
+The student wants to emphasize how much bigger the Sun is than Earth. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+
+- A. The actual Earth is far bigger than the model Earth, which is only 3.2 cm in diameter.
+- B. At 1.39 million km in diameter, the Sun is over 100 times bigger than Earth.
+- C. At the Community Solar System Trail in Boston, Massachusetts, the model Sun is 350 cm in diameter.
+- D. The Community Solar System Trail in Boston, Massachusetts, is true to scale.
+
+### Question 26 (question PDF page 24)
+
+While researching a topic, a student has taken the following notes:
+• A nonnative species that causes environmental or economic harm when introduced to an ecosystem is considered invasive.
+• Quack grass is an invasive species of grass that crowds out crops and native plants.
+• It was first introduced to the US accidentally through seed contamination.
+• Giant reed is an invasive species of wetland plant that crowds out native plants and reduces wildlife habitat.
+• It was first introduced to the US to help control erosion.
+
+The student wants to emphasize a similarity between quack grass and giant reed. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+
+- A. Quack grass is an invasive species of wetland plant, and giant reed was first introduced accidentally through seed contamination.
+- B. Quack grass was first introduced accidentally through seed contamination, but it now crowds out crops and native plants.
+- C. Giant reed is an invasive species that crowds out native plants and reduces wildlife habitat, causing environmental harm.
+- D. The harm to ecosystems caused by giant reed and quack grass has led both species to be considered invasive in the US.
+
+### Question 27 (question PDF page 25)
+
+While researching a topic, a student has taken the following notes:
+• The GREEN SURGE project studied different types of urban natural areas in European cities.
+• Urban natural areas are city spaces that feature natural elements.
+• Ruderal areas are a type of urban natural area included in the study.
+• Ruderal areas are defined as vacant lots that are overrun with wild vegetation.
+• They can benefit cities by increasing plant species diversity.
+
+The student wants to provide a specific example of a type of urban natural area. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+
+- A. GREEN SURGE studied different types of urban natural areas, which are city spaces that feature natural elements.
+- B. Urban natural areas can benefit cities by increasing plant species diversity.
+- C. One specific example of a type of urban natural area is ruderal areas, which are vacant lots that are overrun with wild vegetation.
+- D. The spaces in European cities that feature natural elements are known as urban natural areas.
+
+## Module 2
+
+### Question 1 (question PDF page 26)
+
+Both overwatering and underwatering can significantly reduce agricultural yields and waste valuable resources. To avoid these problems, farmers’ management of agricultural irrigation systems must be _____. Following the careful consideration of crop requirements, soil conditions, and weather patterns, farmers need to make precise, minute adjustments to water allocations to ensure the best outcomes.
+
+Which choice completes the text with the most logical and precise word or phrase?
+
+- A. serendipitous
+- B. meticulous
+- C. perfunctory
+- D. resolute
+
+### Question 2 (question PDF page 26)
+
+Lauren Hoult, Michael Smith, and colleagues reviewed 51 studies about positive expressive writing (writing about positive experiences and emotions like happiness) in an attempt to determine what therapeutic outcomes this kind of writing most reliably achieves. However, large _____ across the studies in the methodologies used and health effects assessed prevented a definitive universal conclusion.
+
+Which choice completes the text with the most logical and precise word or phrase?
+
+- A. vulnerabilities
+- B. compensations
+- C. discrepancies
+- D. endorsements
+
+### Question 3 (question PDF page 27)
+
+Microhistories tackle “big questions” about broad phenomena via narrow subjects. The questions they ask are often _____. Distinct strains of microhistory emerged at different times in Italy, Iceland, and elsewhere, for example, and while microhistories of the 1980s reflected the era’s interest in labor history, the “global turn” in recent historiography sparked a wave of globally contextualized microhistories.
+
+Which choice completes the text with the most logical and precise word or phrase?
+
+- A. peripheral to the practitioner’s discipline
+- B. contingent on the practitioner’s milieu
+- C. indicative of the practitioner’s ingenuity
+- D. controversial within the practitioner’s specialty
+
+### Question 4 (question PDF page 27)
+
+Zoochorous trees— those whose seeds are dispersed mainly by animals—are much more prevalent in the Xishuangbanna rainforest plot than in the Harvard Forest, making species distribution in Xishuangbanna considerably more _____. Animal dispersers may congregate at varying distances from parent trees, may carry seeds for varying lengths of time, and may have idiosyncratic spatial trajectories.
+
+Which choice completes the text with the most logical and precise word or phrase?
+
+- A. symmetrical
+- B. anachronistic
+- C. discontinuous
+- D. iterative
+
+### Question 5 (question PDF page 28)
+
+Early television analysis in the 1970s and 1980s was shaped by film studies, <u>though media scholar Horace Newcomb notes that tools borrowed from that field often proved inadequate when applied to TV’s distinct characteristics.</u> A recognition of the limitations led researchers to approaches that accounted for a domestic viewing context, embedded advertisements, and serialized narratives, and to a shift in audience research toward ethnographic methods that emphasized viewer engagement. By the 1990s, television studies had emerged as a widely recognized academic field, with scholars founding dedicated journals.
+
+Which choice best states the function of the underlined portion in the text as a whole?
+
+- A. It implies that the development of television studies as a discipline was slowed by scholars’ early reluctance to accept that television and film have different characteristics.
+- B. It suggests that Newcomb’s observations were the primary catalyst for the emergence of television studies as a formal academic field.
+- C. It introduces an expert opinion that establishes the impetus for a change in scholarly methods of studying television.
+- D. It questions the extent to which the methodologies of film studies informed methodologies in the emerging field of television studies.
+
+### Question 6 (question PDF page 29)
+
+Dziga Vertov’s <em>Man with a Movie Camera</em> (1929) not only exhibits striking visual effects like multiple exposure, but it also has as a central idea that <u>the camera itself is a character in the film</u>. The camera’s presence is continually accentuated by showing the operator position it, for example, placing it atop a steel structure, where he then adjusts the camera to capture a view of traffic passing underneath, to which the film cuts immediately after.
+
+Which choice best describes the function of the underlined portion in the text as a whole?
+
+- A. It introduces a conceit of the film that helps explain Vertov’s choices as described later in the text.
+- B. It introduces a concept attributed to Vertov, which the remainder of the text affirms is rightly attributed.
+- C. It presents Vertov’s intended message for the film, which the remainder of the text uses as a basis to evaluate how successful the film was at conveying it.
+- D. It presents a metaphor that the text indicates inspired Vertov to structure the film as he did.
+
+### Question 7 (question PDF page 30)
+
+<strong>Text 1</strong>
+ For decades, ornithologists assumed that if they saw a singing Bell’s vireo—a bird species found in temperate North America—they must be observing a male trying to attract a mate or claim territory. As Peter J.B. Slater and Nigel I. Mann have emphasized, however, a similar assumption can’t be made about birds in the tropics, where females sing as often as males do. Slater and Mann call for more research on this discrepancy between tropical and temperate female birdsong.
+
+<strong>Text 2</strong>
+ Recent evidence shows that a female Bell’s vireo is as capable of song as a male is. In fact, female birdsong is more common among temperate species than currently assumed, claim Evangeline Rose and colleagues. These female songbirds sing less frequently than males do, and in duller tones, making it ‘easy for researchers to miss the quiet and hidden females and focus on the loud and colorful males,” says Rose.
+
+Based on the texts, how would Rose and colleagues (Text 2) most likely respond to the assertion by Slater and Mann (Text 1) about the different prevalence of female birdsong in temperate and tropical areas?
+
+- A. They would concede that the geographic difference in prevalence is real but argue that the frequency with which male tropical birds sing has been overstated by previous researchers.
+- B. They would argue that the apparent difference in prevalence may partly reflect a difference in the ease with which female birdsong and male birdsong can be detected.
+- C. They would caution that the seeming difference in prevalence may be an artifact of researchers’ tendency to study birdsong among temperate species more frequently than among tropical species.
+- D. They would raise the possibility that the difference in prevalence may be due to differences in the timing of the mating season among temperate and tropical bird species.
+
+### Question 8 (question PDF page 31)
+
+<strong>Text 1</strong>
+ Studies contributing to the body of evidence that people generally enjoy socializing have routinely focused on interactions in ongoing relationships (from close confidants to neighbors), but psychologist Selin Salman-Engin and colleagues have demonstrated the benefit of making connections with strangers. Greater positive affect was reported by participants in their study who warmly thanked a shuttle driver than by those who didn’t speak to the driver.
+
+<strong>Text 2</strong>
+ Social relations research commonly draws on a model that centers an individual within three concentric circles. The innermost circle holds one’s strongest ties (e.g., a treasured friend), the next holds close but less important ties (e.g., a teammate), and the outermost holds weak ties (those more distant but important enough to be counted as part of one’s social network).
+
+Based on the texts, what would Salman-Engin and colleagues (Text 1) most likely say about the discussion of the model in Text 2?
+
+- A. It underscores that most research on social interactions fails to capture a category of connection that has the capacity to contribute positively to individuals’ sense of well-being.
+- B. It explains researchers’ observations that individuals typically expect interactions with familiar people to be more positive than their interactions with unfamiliar people would be.
+- C. It reflects an overemphasis on relationship longevity in researchers’ evaluations of the relative importance of various connections in an individual’s social network.
+- D. It emphasizes distinctions among types of close connections that aren’t adequately represented in social relations research, since most studies categorize relationships as either close or casual.
+
+### Question 9 (question PDF page 32)
+
+Biologist Grace Herzel and colleagues conducted a study of how butterfly color and weather conditions relate to butterfly behavior, which wouldn’t have been possible without data gathered by students and other amateur science enthusiasts in the community. Considering over three years’ worth of data, the researchers found that white butterflies were observed on green flowers more often than any other butterflies were, and that butterflies were observed to feed more often on cloudy days than on other days.
+
+According to the text, which factors seemed to be linked to the behavior of butterflies in Grace Herzel and colleagues’ study?
+
+- A. Butterfly color but not weather conditions
+- B. Weather conditions but not butterfly color
+- C. Neither butterfly color nor weather conditions
+- D. Both butterfly color and weather conditions
+
+### Question 10 (question PDF page 33)
+
+![Participants’ openness to marketing message content](../../august-2026/images/june2026-practice1/m2-q10-chart.png)
+
+Having found that emoji images of objects generally have a negative effect when used in social media marketing, Lura Forcum and team studied reactions to three versions of a cafe’s message about coffee: one with a coffee cup emoji after the text (supplement), one with the emoji standing in for the word “coffee” (substitute), and one with no emoji (control). Participants rated their openness to the content of the version of the message they saw, on a scale from 1 (not at all open) to 7 (very open). The team hypothesized that the general effect they’d previously observed would be reduced when an emoji replaces the word it represents
+
+Which choice best describes data from the graph that support the team’s hypothesis?
+
+- A. The substitute condition and the control condition both received an average rating of about 4.
+- B. The highest average rating for any of the three conditions was well below the maximum rating of 7.
+- C. The average rating for the control condition was higher than the average rating for the supplement condition.
+- D. The average rating for the substitute condition was higher than the average rating for the supplement condition.
+
+### Question 11 (question PDF page 34)
+
+![Days to construct modular retail facilities](../../august-2026/images/june2026-practice1/m2-q11-table.png)
+
+The rapid completion of the Specialty Granules Field Office, a modular structure (a structure built in pieces elsewhere and assembled on site) located in the United States, led an employee at another company to collect data on other facilities built using modular construction methods. The employee concluded that modular construction is more efficient than other construction methods.
+
+Based on the text and the table, is the employee’s conclusion supported?
+
+- A. No, because the data in the table show that modular construction projects vary considerably in their number of construction days
+- B. Yes, because the Constitutional Hill Coffee Shop was completed in only 23 days
+- C. Yes, because even the project with the longest construction time shown in the table was completed more quickly than it would have been if a different method had been used
+- D. No, because not enough information has been provided to allow a comparison of different construction methods’ efficiency
+
+### Question 12 (question PDF page 35)
+
+![Estimated electricity requirements for green hydrogen production in 2020 and 2050](../../august-2026/images/june2026-practice1/m2-q12-table.png)
+
+In 2020, most hydrogen was produced through steam methane reforming, which emits carbon gases. Using electricity from renewable sources to produce green hydrogen sourced from water would enable countries to reduce industrial carbon emissions, but doing so depends on countries’ capacity for direct-use electricity (electricity produced and used at the same facility). Researchers estimated the amount of electricity needed in 2020 if green hydrogen had been adopted and the amount needed to meet projected green hydrogen demand in 2050. Comparison between these estimates and estimates of capacity suggests that in most countries, projected green hydrogen production would require a larger share of electricity produced on-site. One exception is _____.
+
+Which choice most effectively uses data from the table to complete the statement?
+
+- A. Taiwan, since the percentage of direct-use electricity needed to produce green hydrogen there in 2050 is the lowest of the countries listed.
+- B. the Netherlands, since the percentage of direct-use electricity needed to produce green hydrogen in 2050 is expected to be the same as it was in 2020.
+- C. South Africa, since the estimated electricity needed for green hydrogen production in 2050 is expected to be lower there than in any other country listed.
+- D. Indonesia, since the estimated electricity needed for green hydrogen production in 2050 is expected to be the same as it was in 2020.
+
+### Question 13 (question PDF page 37)
+
+Having demonstrated that the power conversion efficiency of new perovskite photovoltaic cells is nearly indistinguishable from that of cells recycled multiple times, Xun Xiao and colleagues evaluated the levelized cost of electricity (LCOE) — a measure of cost per produced electricity unit that incorporates materials acquisition costs as well as operating costs— for power plants utilizing each type of cell. With a modeled 15-year cell lifetime, the LCOE of plants using new cells was 4.99 cents per kilowatt hour, whereas that of plants using cells recycled three times was 4.05 cents per kilowatt hour. <u>Moreover, the LCOE differential grew from 18.8% to 31.3% when the modeled cell lifetime was reduced by two-thirds.</u>
+
+Based on the text, which choice, if true, best accounts for the observation presented in the underlined sentence?
+
+- A. Although less expensive than producing new cells, recycling cells does incur costs, and thus reducing cell lifetimes entails greater cumulative costs.
+- B. Securing new cell materials is more expensive than recycling cell materials, and thus more frequent cell replacement entails greater disparity in cumulative costs.
+- C. Cells can be recycled multiple times without a significant decrease in power conversion efficiency, and thus recycling cells more frequently does not change the LCOE for plants using recycled cells.
+- D. As the modeled cell lifetime decreases, plant operating costs increase, and thus the LCOE for plants using new cells diverges from that of plants using recycled cells.
+
+### Question 14 (question PDF page 38)
+
+From larks to buzzards, many birds fly in flocks. But starlings uniquely form murmurations, large flocks that swirl in changing shapes before the birds roost together overnight. The two leading explanations for this behavior are the “warmer together” hypothesis, which holds that the goal is to attract more starlings to increase body heat in cold roosts, and the “safer together” hypothesis, which centers on defenses like crowding to make it hard for peregrine falcons and other predators to target a single bird. A study of over 3,000 murmurations across a range of climates found that local temperature was not associated with size, but the presence of a predator correlated with increases in both size and duration. Thus, researchers suggest that _____.
+
+Which choice most logically completes the text?
+
+- A. starlings’ flocking behavior likely evolved as a response to predation from birds such as peregrine falcons rather than as a response to cold overnight temperatures.
+- B. starlings are unlikely to form murmurations in climates where overnight temperatures tend to be warm, regardless of the prevalence of local predators.
+- C. starlings’ movements are likely less predictable when a peregrine falcon poses an imminent threat to the flock than when other types of avian predators do.
+- D. starlings differ from both smaller birds like larks and larger birds like buzzards in that starlings engage in flocking behaviors primarily when predators are present.
+
+### Question 15 (question PDF page 39)
+
+Animal fossils from the Arabian Peninsula come primarily from two time periods and locations: a late Miocene (7.0-7.7 million years ago) site in the Baynunah Formation and a Pleistocene (12,000-500,000 years ago) site in the Nefud Desert. The 6.5-million-year gap between these fossil assemblages occurs in the context of considerable evidence of concurrent African-Eurasian faunal exchange. While limited exchange may have occurred via island hopping across the 5.3-million-year-old Mediterranean Sea, many of the species that moved between the continents were adapted to grasslands that could not have existed in sufficient size on Mediterranean islands, leaving only the Peninsula as a viable exchange route, a fact suggesting that _____.
+
+Which choice most logically completes the text?
+
+- A. the gap in the fossil record between 7.0 million years ago and 500,000 years ago could be reflective of poor preservation conditions in the Arabian Peninsula at that time, inadequate fossil recovery efforts, or both.
+- B. even though grasslands likely flourished on the Arabian Peninsula between 7.0 million years ago and 500,000 years ago, the Peninsula was not the only route by which grassland-adapted animals traveled between Africa and Eurasia.
+- C. conditions in the Arabian Peninsula were likely more conducive to fossilization before 7.7 million years ago and after 500,000 years ago than they were in the intervening period.
+- D. the absence of any evidence for African-Eurasian faunal exchange between 7.7 million years ago and 500,000 years ago should not be taken as evidence that the Arabian Peninsula formed a barrier to such exchange.
+
+### Question 16 (question PDF page 40)
+
+According to Roxana Silbert, former artistic director of Hampstead Theatre, the past five decades have seen UK theater companies—once operated as artist cooperatives like the Royal Exchange (with its five founding artistic directors)— evolving toward increasingly corporate structures, with executives rather than creatives _____ decision-making power over programming.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+
+- A. have been given
+- B. been given
+- C. being given
+- D. are being given
+
+### Question 17 (question PDF page 40)
+
+The scientific team using the Dark Energy Spectroscopic Instrument (DESI to conduct a cosmological survey, which has generated the largest 3D map of our universe to date, plans to observe roughly 50 million celestial objects. Mounted on a telescope in Arizona, _____.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+
+- A. the distribution of matter throughout our universe is tracked by researchers using this remarkable instrument that can measure 5,000 galaxies simultaneously.
+- B. researchers track how matter is distributed throughout our universe with this remarkable instrument that can measure 5,000 galaxies simultaneously.
+- C. 5,000 galaxies can be measured simultaneously by this remarkable instrument, tracking how matter is distributed throughout our universe.
+- D. this remarkable instrument can measure 5,000 galaxies simultaneously, tracking how matter is distributed throughout our universe.
+
+### Question 18 (question PDF page 41)
+
+Noise from human activity poses significant challenges to animal _____ ambient noise from automobile traffic, for example, may mask environmental signals that animals depend on for their survival.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+
+- A. populations and
+- B. populations,
+- C. populations
+- D. populations:
+
+### Question 19 (question PDF page 41)
+
+While calling the frogfish (family Antennariidae) a “walking fish” might suggest a creature that has fully transitioned to terrestrial life, the frogfish’s unique locomotion represents a specialized adaptation for movement along the ocean _____ the frogfish’s modified pectoral fins function similarly to legs, allowing this unusual marine predator to “walk” across the seafloor in the tropical and subtropical waters it inhabits.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+
+- A. floor,
+- B. floor:
+- C. floor and
+- D. floor
+
+### Question 20 (question PDF page 42)
+
+In recent years, the English writer Mary Robinson (1758-1800), whose poetry was widely read during her lifetime, has been rediscovered by contemporary audiences—a resurgence of interest that is largely due to literary scholars such as Anne Janowitz, whose work _____ the richness of Robinson’s poems and the poet’s historical importance to the Romantic literary movement encourages a broader rethinking of British Romanticism itself.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+
+- A. highlights
+- B. has highlighted
+- C. highlighting
+- D. is highlighting
+
+### Question 21 (question PDF page 42)
+
+In Danger Mouse’s <em>Grey Album</em>, each of the instrumental samples—isolated from the Beatles’ <em>White Album</em> and then reconstructed into entirely new arrangements — _____ raw material used in the instrumental collage that backs unaltered vocal tracks from Jay-Z’s <em>Black Album</em>, resulting in a remarkable integration of two disparate musical genres.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+
+- A. have become
+- B. becoming
+- C. becomes
+- D. become
+
+### Question 22 (question PDF page 43)
+
+Forrest Myers’s steel sculpture <em>Four Corners</em> is displayed at Storm King Art Center, an outdoor sculpture park in New York. _____ it endures rain, snow, heat, and humidity. Myers’s sculpture is particularly well suited to withstand these elements, though, because it is made of corrosion-resistant steel.
+
+Which choice completes the text with the most logical transition?
+
+- A. In addition,
+- B. Nevertheless,
+- C. There,
+- D. However,
+
+### Question 23 (question PDF page 43)
+
+Shards of ceramic husking trays have been recovered across northwestern Mesopotamia, dating back to the Late Neolithic Period. Taranto et al. wanted to determine whether the use-wear patterns on the husking tray shards were consistent with the baking of lipid-infused doughs. _____ they baked such doughs in replicas of the husking trays and compared the usewear patterns on the replicas with those on the shards.
+
+Which choice completes the text with the most logical transition?
+
+- A. Nevertheless,
+- B. In addition,
+- C. To that end,
+- D. In other words,
+
+### Question 24 (question PDF page 44)
+
+Quantum entanglement, in which two particles seem to influence each other instantly even when separated by vast distances, appears to contradict classical physics, which holds that nothing can travel faster than light and that causality is unidirectional — causes precedes effects. _____ physicist Emily Adlam has argued that retrocausality — though also seemingly at odds with classical ideas — may help account for quantum entanglement without violating classical physics by allowing future and past states to be correlated within a fixed space-time.
+
+Which choice completes the text with the most logical transition?
+
+- A. Paradoxically,
+- B. By extension,
+- C. Essentially,
+- D. Predictably,
+
+### Question 25 (question PDF page 44)
+
+In a 2003 study, Hall and Fransson identified a distinct time-pressure effect on avian molting behaviors in lesser whitethroats, with potential implications for migration fitness. _____ the researchers observed that birds exposed to shifted daylight patterns suggesting a more imminent departure molted quicker and grew shorter wing feathers than did the controls, likely resulting in decreased migration speeds.
+
+Which choice completes the text with the most logical transition?
+
+- A. That is,
+- B. In addition,
+- C. Granted,
+- D. Therefore,
+
+### Question 26 (question PDF page 45)
+
+While phenomenology and liberal political philosophy are both associated with philosophy’s contemporary period (early 1900s to the present day), these two schools of thought propose distinctly different answers to questions about the nature of knowledge, reality, and the human condition. _____ the term “contemporary period” describes a period of wide-ranging philosophical discourse rather than an era of homogeneity and agreement.
+
+Which choice completes the text with the most logical transition?
+
+- A. Similarly,
+- B. However,
+- C. Indeed,
+- D. For example,
+
+### Question 27 (question PDF page 46)
+
+While researching a topic, a student has taken the following notes:
+• Swimming was celebrated in ancient Rome but fell out of favor throughout Europe’s Dark Ages.
+• English theologian Everard Digby wrote the first modern swimming manual, <em>De Arte Natandi</em>, in 1587.
+• Digby’s manual described and illustrated a variety of aquatic stunts that he had developed (e.g., “ringing the bells,” “the leap of the goat”).
+• Historian Vicki Valosik claims, “In providing instructions for these aquatic
+• refinements,’ Digby hoped to revive swimming —a once revered skill that had all but died out during Europe’s Dark Ages—and elevate it from a crude, mechanical function of the hands and feet to an artful science.”
+
+The student wants to cite a historian to explain why Digby wrote <em>De Arte Natandi</em>. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+
+- A. In <em>De Arte Natandi</em>, Digby wrote that he “hoped to... elevate [swimming] from a crude, mechanical function of the hands and feet” by “providing instructions for... aquatic ‘refinements.’”
+- B. According to Valosik, Digby wrote <em>De Arte Natandi</em> to describe and illustrate “once revered” aquatic stunts from ancient Rome, such as “ringing the bells” and “the leap of the goat”
+- C. Valosik claims that, by writing <em>De Arte Natandi</em>, “Digby hoped to revive swimming... and elevate it from a crude, mechanical function... to an artful science.”
+- D. As Valosik claims, with <em>De Arte Natandi</em>, Digby developed the first modern swimming manual in order to illustrate why “a once revered skill... had all but died out during Europe’s Dark Ages.”

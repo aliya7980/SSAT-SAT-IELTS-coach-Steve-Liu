@@ -1,7 +1,7 @@
 const fs=require('fs'),path=require('path'),vm=require('vm'),assert=require('assert');
 const root=path.resolve(__dirname,'../pages/SAT');
-const ids=['august2026','september2026-practice1','october2026-practice1', 'november2026-practice1', 'december2026-practice1', 'december2026-practice2', 'december2026-practice3'];
-const configs={};for(const id of ids){const c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(root,'data',id+'.js'),'utf8'),c);configs[id]=c.window.SAT_TESTS[id];const test=configs[id];assert.equal(test.id,id);for(const m of Object.keys(test.questions)){assert.equal(test.questions[m].length,27);test.questions[m].forEach((q,i)=>{assert.equal(q.n,i+1);assert(q.passage&&q.prompt);assert.equal(q.choices.length,4);for(const img of q.images||[])assert(fs.existsSync(path.join(root,'august-2026',img.src)),img.src);});}for(const [k,a]of Object.entries(test.answerKey)){assert(/^m[12]q([1-9]|1[0-9]|2[0-7])$/.test(k));assert(/^[ABCD]$/.test(a));}}
+const ids=['august2026','september2026-practice1','october2026-practice1', 'november2026-practice1', 'december2026-practice1', 'december2026-practice2', 'december2026-practice3', 'june2026-practice1', 'june2026-practice2', 'june2026-practice3'];
+const configs={};for(const id of ids){const c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(root,'data',id+'.js'),'utf8'),c);configs[id]=c.window.SAT_TESTS[id];const test=configs[id];assert.equal(test.id,id);for(const m of Object.keys(test.questions)){assert.equal(test.questions[m].length,id==='june2026-practice3'?(m==='1'?23:14):27);test.questions[m].forEach((q,i)=>{assert.equal(q.n,i+1);assert(q.passage&&q.prompt);assert.equal(q.choices.length,4);for(const img of q.images||[])assert(fs.existsSync(path.join(root,'august-2026',img.src)),img.src);});}for(const [k,a]of Object.entries(test.answerKey)){assert(/^m[12]q([1-9]|1[0-9]|2[0-7])$/.test(k));assert(/^[ABCD]$/.test(a));}}
 assert.equal(Object.keys(configs.august2026.answerKey).length,54);assert.equal(Object.keys(configs['september2026-practice1'].answerKey).length,54);
 const manifest=JSON.parse(fs.readFileSync(path.join(root,'data/september2026-practice1/visual-manifest.json')));assert.equal(manifest.length,5);for(const row of manifest){const q=configs['september2026-practice1'].questions[row.module][row.questionNumber-1];assert(q.images.some(img=>img.src===row.imageFilename));assert.equal(q.source.pdfPageNumber,row.sourcePdfPageNumber);assert.equal(row.sourcePdfPageIndex,row.sourcePdfPageNumber-1);}
 const memory={hd_sat_key:JSON.stringify({'m1q1':'A'}),hd_sat_attempts:'[]'};
@@ -13,24 +13,28 @@ const engine=fs.readFileSync(path.join(root,'shared/test.js'),'utf8'),review=fs.
 for(const id of ids){
  const {c,elements}=context(id);vm.runInContext(engine,c);
  const modules=Object.keys(configs[id].questions);
- const total=modules.length*27;
- vm.runInContext(`state.name='Student';state.answers={1:{},2:{}};moduleNumbers.forEach(m=>QUESTIONS[m].forEach(q=>state.answers[m][q.n]=getKey()['m'+m+'q'+q.n]||'B'));state.answers[1][1]=getKey().m1q1==='A'?'B':'A';delete state.answers[moduleNumbers.at(-1)][27];renderQuestion();`,c);
+ const total=Object.keys(configs[id].answerKey).length;
+ const questionCount=modules.reduce((sum,m)=>sum+configs[id].questions[m].length,0);
+ const pendingCount=questionCount-total;
+ const lastModule=modules.at(-1),lastNumber=configs[id].questions[lastModule].at(-1).n;
+ vm.runInContext(`state.name='Student';state.answers={1:{},2:{}};moduleNumbers.forEach(m=>QUESTIONS[m].forEach(q=>state.answers[m][q.n]=getKey()['m'+m+'q'+q.n]||'B'));state.answers[1][1]=getKey().m1q1==='A'?'B':'A';delete state.answers[moduleNumbers.at(-1)][QUESTIONS[moduleNumbers.at(-1)].at(-1).n];renderQuestion();`,c);
  assert.equal(c.inkQuestion,`${id}:m1q1`);
  c.document.getElementById('teacherCode').value='wrong';elements.teacherLoginBtn.onclick();assert(!c.inkUnlocked);
  c.document.getElementById('teacherCode').value='1201';elements.teacherLoginBtn.onclick();assert(c.inkUnlocked);
  elements.exitTeacher.onclick();assert.equal(c.inkQuestion,`${id}:m1q1`);
  assert(memory[`hd_sat_${id}_progress`]);assert.equal(JSON.parse(memory[`hd_sat_${id}_progress`]).testId,id);
  for(const module of modules){
-  vm.runInContext('state.index=26;renderQuestion()',c);
+  vm.runInContext('state.index=QUESTIONS[state.module].length-1;renderQuestion()',c);
   elements.nextBtn.onclick();
   assert.equal(elements.submitModuleBtn.textContent,Number(module)<modules.length?'Submit Module 1 and Continue':'Submit Test');
   elements.submitModuleBtn.onclick();
  }
  assert(!memory[`hd_sat_${id}_progress`]);assert(c.destination.includes('test='+id));
  const attempt=JSON.parse(memory[`hd_sat_${id}_attempts`])[0];assert.equal(attempt.testId,id);assert.equal(attempt.totalKnown,total);assert.equal(attempt.correct,total-2);
- c.location.search=new URL(c.destination).search;vm.runInContext(review,c);assert(elements.questionReview.innerHTML.includes('Question 27'));
- assert(elements.resultSummary.innerHTML.includes(`${total-2} / ${total}`));assert.equal((elements.questionReview.innerHTML.match(/<details /g)||[]).length,2);
- elements.reviewFilter.value='all';elements.reviewFilter.onchange();assert.equal((elements.questionReview.innerHTML.match(/<details /g)||[]).length,total);
+ c.location.search=new URL(c.destination).search;vm.runInContext(review,c);assert(elements.questionReview.innerHTML.includes('Question '+lastNumber));
+ assert(elements.resultSummary.innerHTML.includes(`${total-2} / ${total}`));assert.equal((elements.questionReview.innerHTML.match(/<details /g)||[]).length,pendingCount?questionCount:2);
+ elements.reviewFilter.value='missed';elements.reviewFilter.onchange();assert.equal((elements.questionReview.innerHTML.match(/<details /g)||[]).length,2+pendingCount);
+ elements.reviewFilter.value='all';elements.reviewFilter.onchange();assert.equal((elements.questionReview.innerHTML.match(/<details /g)||[]).length,modules.reduce((sum,m)=>sum+configs[id].questions[m].length,0));
  console.log(id+': data, submit, results, pending keys, and filters passed');
 }
 assert.equal(JSON.parse(memory.hd_sat_august2026_attempts).length,1);assert.equal(JSON.parse(memory['hd_sat_september2026-practice1_attempts']).length,1);
@@ -159,3 +163,60 @@ legacyReview.elements.reviewFilter.onchange();
 assert(legacyReview.elements.questionReview.innerHTML.includes('Start. End.'));
 assert(!vendorContact.test(legacyReview.elements.questionReview.innerHTML));
 console.log('Vendor promotions absent from all mock tests and filtered from older results snapshots.');
+
+// June imports: preserve exact source counts, answer mappings, crops, and review flags.
+const juneExpected = {
+ 'june2026-practice1': [
+  'B C A A C A C C D C D B C B C B B B D D C C C C B D C',
+  'B C B C C A B A D D D B B A ? C D D B C C C C A A C C'
+ ],
+ 'june2026-practice2': [
+  'B B B B B B B B C B C B C A C B A B B B C B C C C C C',
+  'B B B B C C D B C C C C B C B A C C C D B B A B B B C'
+ ],
+ 'june2026-practice3': [
+  'B A A A C D C D A A D B B D C B D A A A C C D',
+  'C B A B A B D B A D A B B D'
+ ]
+};
+for (const [testId, modules] of Object.entries(juneExpected)) {
+ const test = configs[testId];
+ modules.forEach((expected, index) => {
+  assert.equal(test.questions[index + 1].map(q => test.answerKey[`m${index+1}q${q.n}`] || '?').join(' '), expected);
+ });
+ const visuals = JSON.parse(fs.readFileSync(path.join(root, 'data', testId, 'visual-manifest.json')));
+ assert.equal(visuals.length, testId.endsWith('1') ? 4 : 3);
+ for (const visual of visuals) {
+  const question = test.questions[visual.module][visual.questionNumber - 1];
+  assert(question.images.some(img => img.src === visual.imageFilename));
+  assert.equal(question.source.pdfPageNumber, visual.sourcePdfPageNumber);
+  assert.equal(visual.sourcePdfPageIndex, visual.sourcePdfPageNumber - 1);
+ }
+ for (const list of Object.values(test.questions)) for (const question of list) {
+  if (['Standard English Conventions', 'Transitions', 'Inferences'].includes(question.skill)) assert(question.passage.includes('_____'));
+  assert(!/wechat|sat_\d|hdfedu|HaoDeFen|Shishengshuo|contact vx:/i.test(JSON.stringify(question)));
+ }
+ for (const route of ['index', 'results', 'teacher']) {
+  const html = fs.readFileSync(path.join(root, `june-2026-suite-${testId.at(-1)}`, route+'.html'), 'utf8');
+  assert(html.includes(`data-default-test="${testId}"`));
+ }
+}
+assert(!configs['june2026-practice1'].answerKey.m2q15);
+assert(configs['june2026-practice1'].questions[2][14].source.reviewNote.includes('discrepancy'));
+assert(configs['june2026-practice3'].questions[1][10].source.reviewNote.includes('category labels'));
+console.log('June Suites 1–3: 145 questions, 144 scored keys, ten source crops, source review flags, and entry routes passed.');
+const catalog = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+for (const testId of Object.keys(juneExpected)) {
+ for (const route of ['index', 'results', 'teacher']) assert(catalog.includes(`june-2026-suite-${testId.at(-1)}/${route}.html?test=${testId}`));
+}
+for (const directory of fs.readdirSync(root, {withFileTypes:true}).filter(entry=>entry.isDirectory())) {
+ for (const name of ['index.html', 'teacher.html', 'authentic_sat_2026_august_asia_pacific_answers.html']) {
+  const file = path.join(root, directory.name, name);
+  if (!fs.existsSync(file)) continue;
+  const picker = fs.readFileSync(file, 'utf8').match(/<select id="testSelector">([\s\S]*?)<\/select>/);
+  if (!picker) continue;
+  const options = [...picker[1].matchAll(/<option value="([^"]+)"/g)].map(match=>match[1]);
+  assert.deepEqual(options, ids, file);
+ }
+}
+console.log('Catalog links and every student/teacher test selector contain all ten distinct sets.');

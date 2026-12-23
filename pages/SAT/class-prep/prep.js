@@ -114,7 +114,7 @@
   for (const id of window.SAT_TEST_IDS) {
     const label = id === 'august2026' ? 'August 2026 Asia-Pacific'
       : id.replace(/^([a-z])([a-z]+)(\d{4})-practice(\d+)$/, (_, initial, month, year, suite) =>
-        `${initial.toUpperCase()}${month} ${year} Practice ${suite}`);
+        `${initial.toUpperCase()}${month} ${year} ${initial + month === 'june' ? 'Suite' : 'Practice'} ${suite}`);
     testPicker.add(option(id, id === test.id ? test.name : label));
   }
   testPicker.value = test.id;
@@ -144,6 +144,7 @@
           <p><strong>${q.prompt}</strong></p><ol class="prep-choices" type="A">${choices}</ol>
         </section>
         <section aria-label="Teaching walkthrough">
+          ${q.source?.reviewNote ? `<div class="notice"><strong>Source review.</strong> ${escape(q.source.reviewNote)}</div>` : ''}
           <h3>${answer ? `Answer ${answer}` : 'Answer key pending'}</h3>
           ${correct ? `<p>${correct}</p>` : ''}
           <h4>Teaching map</h4>

@@ -137,3 +137,11 @@ Suite 3 Question 3 is labeled A in the answer PDF, but the written explanation s
 Reviewed the seven mock-test sets and their 24 chart and table images. Removed nine vendor inserts each from the September, October, and November question sources and three from the standalone August legacy bundle. The shared results page also filters these inserts from older saved question snapshots.
 
 Re-rendered ten source crops in place using pale-color suppression, so existing question and results links still work. The four August visuals, two September charts, one November chart, and three December Suite 1 visuals retain their original dimensions and geometry. Faint marks remain where the watermark overlaps chart bars or table shading.
+
+## June 2026 Suites 1–3
+
+Imported 145 Reading and Writing questions: Suite 1 has 27 + 27, Suite 2 has 27 + 27, and the shortened Suite 3 has 23 + 14. All 145 have worked explanations and short teaching notes in Class Prep. The ten source figures are cropped directly, with pale watermark suppression and recorded coordinates. Removed 31 inline vendor promotions and five advertising pages. No external URL-action annotations were found in the six supplied PDFs.
+
+See [the June review notes](data/JUNE-2026-REVIEW.md) for counts, source provenance, validation, and four visible review flags. Suite 1 M2 Q15 is unscored because its listed D contradicts the passage; A appears supported, but the supplied explanation repeats D. Other flags cover Suite 2 M2 Q15's wording, Suite 3 M1 Q11's missing chart labels, and Suite 3 M2 Q10's unclear habitat wording. Source wording and the other supplied keys are retained.
+
+`node tools/check-sat-class-prep.cjs` now checks all Class Prep cards, authored-note coverage, access gating, filtering, and saved prep notes alongside the existing SAT test and teacher-ink checks.
