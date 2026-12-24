@@ -1,0 +1,94 @@
+[
+  {
+    "testId": "may2026-practice2",
+    "module": 1,
+    "questionNumber": 11,
+    "sourcePdfPageIndex": 11,
+    "sourcePdfPageNumber": 12,
+    "printedPageNumber": 10,
+    "cropCoordinates": [
+      182,
+      279,
+      1330,
+      1084
+    ],
+    "cropCoordinateUnits": "pixels",
+    "renderWidth": 1488,
+    "renderHeight": 2104,
+    "renderScale": 2.5,
+    "imageFilename": "images/may2026-practice2/m1-q11-table.png",
+    "imageWidth": 1148,
+    "imageHeight": 805,
+    "verifiedQuestionMatch": true,
+    "method": "Direct source crop with pale-color watermark suppression; no data redrawn."
+  },
+  {
+    "testId": "may2026-practice2",
+    "module": 1,
+    "questionNumber": 12,
+    "sourcePdfPageIndex": 13,
+    "sourcePdfPageNumber": 14,
+    "printedPageNumber": 11,
+    "cropCoordinates": [
+      446,
+      296,
+      986,
+      802
+    ],
+    "cropCoordinateUnits": "pixels",
+    "renderWidth": 1488,
+    "renderHeight": 2104,
+    "renderScale": 2.5,
+    "imageFilename": "images/may2026-practice2/m1-q12-chart.png",
+    "imageWidth": 540,
+    "imageHeight": 506,
+    "verifiedQuestionMatch": true,
+    "method": "Direct source crop with pale-color watermark suppression; no data redrawn."
+  },
+  {
+    "testId": "may2026-practice2",
+    "module": 2,
+    "questionNumber": 12,
+    "sourcePdfPageIndex": 33,
+    "sourcePdfPageNumber": 34,
+    "printedPageNumber": 30,
+    "cropCoordinates": [
+      547,
+      288,
+      887,
+      655
+    ],
+    "cropCoordinateUnits": "pixels",
+    "renderWidth": 1488,
+    "renderHeight": 2104,
+    "renderScale": 2.5,
+    "imageFilename": "images/may2026-practice2/m2-q12-chart.png",
+    "imageWidth": 340,
+    "imageHeight": 367,
+    "verifiedQuestionMatch": true,
+    "method": "Direct source crop with pale-color watermark suppression; no data redrawn."
+  },
+  {
+    "testId": "may2026-practice2",
+    "module": 2,
+    "questionNumber": 14,
+    "sourcePdfPageIndex": 35,
+    "sourcePdfPageNumber": 36,
+    "printedPageNumber": 32,
+    "cropCoordinates": [
+      296,
+      311,
+      1200,
+      573
+    ],
+    "cropCoordinateUnits": "pixels",
+    "renderWidth": 1488,
+    "renderHeight": 2104,
+    "renderScale": 2.5,
+    "imageFilename": "images/may2026-practice2/m2-q14-table.png",
+    "imageWidth": 904,
+    "imageHeight": 262,
+    "verifiedQuestionMatch": true,
+    "method": "Direct source crop with pale-color watermark suppression; no data redrawn."
+  }
+]

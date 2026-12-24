@@ -1,0 +1,66 @@
+{
+  "testId": "may2026-practice1",
+  "sources": [
+    {
+      "role": "questions",
+      "sha256": "ec07c7f6709ca175530b7734845c4d88204b2415ab6352099d7878723d35b3ba",
+      "sizeBytes": 93257868,
+      "filename": "26年5月第1套-题目文本-分享版.pdf",
+      "libraryFileId": "libfile_1480b08a52e88191a29b9ed8a3732bf0"
+    },
+    {
+      "role": "answerKey",
+      "sha256": "9831668d0f174360bdf2c0c3f647d65d53e729a28c27b50622cbaaa5626787b1",
+      "sizeBytes": 43148277,
+      "filename": "26年5月第1套-答案解析-分享版.pdf",
+      "libraryFileId": "libfile_ab8bfe4a7f5c819187e8eaec714c6d76"
+    }
+  ],
+  "questionPdfReadingWritingRanges": [
+    [
+      6,
+      24
+    ],
+    [
+      25,
+      45
+    ]
+  ],
+  "excludedQuestionPdfPages": [
+    23,
+    39
+  ],
+  "moduleQuestionCounts": [
+    27,
+    27
+  ],
+  "answerKeyPdfPages": [
+    3,
+    4
+  ],
+  "externalUrlAnnotations": [],
+  "annotationAudit": "All pages of both PDFs checked with PDFKit; no external URL actions found.",
+  "removedPromotions": [],
+  "editorialCorrections": [
+    {
+      "question": "m1q12",
+      "kind": "passage-completion",
+      "questionPdfPage": 15,
+      "donorQuestion": "m2q16",
+      "donorPdfPage": 37,
+      "reason": "The source stops after “inexpensive and abundant core” immediately before its blank. Restored the missing continuation from the matching coral-restoration question M2 Q16 in the same supplied PDF; retained Alligator Reef as the location and the supplied key A."
+    },
+    {
+      "question": "m2q11",
+      "kind": "legend-caption",
+      "questionPdfPage": 32,
+      "reason": "The source image clips the bottom of the third legend entry. A text caption preserves the visible bar order and identifies the third series as Lake Mendota, as named in choice C. Bars and values are unchanged; the supplied key D is retained."
+    }
+  ],
+  "reviewIssues": [
+    {
+      "question": "m2q25",
+      "note": "Source option overlap: the supplied key and explanation select C. Choice A makes a closely parallel criticism of the model; C is retained as the source answer and is the more direct statement of the omitted mixotroph category."
+    }
+  ]
+}

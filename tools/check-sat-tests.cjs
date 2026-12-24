@@ -1,6 +1,6 @@
 const fs=require('fs'),path=require('path'),vm=require('vm'),assert=require('assert');
 const root=path.resolve(__dirname,'../pages/SAT');
-const ids=['august2026','september2026-practice1','october2026-practice1', 'november2026-practice1', 'december2026-practice1', 'december2026-practice2', 'december2026-practice3', 'june2026-practice1', 'june2026-practice2', 'june2026-practice3'];
+const ids=['august2026','september2026-practice1','october2026-practice1', 'november2026-practice1', 'december2026-practice1', 'december2026-practice2', 'december2026-practice3', 'june2026-practice1', 'june2026-practice2', 'june2026-practice3', 'may2026-practice1', 'may2026-practice2'];
 const configs={};for(const id of ids){const c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(root,'data',id+'.js'),'utf8'),c);configs[id]=c.window.SAT_TESTS[id];const test=configs[id];assert.equal(test.id,id);for(const m of Object.keys(test.questions)){assert.equal(test.questions[m].length,id==='june2026-practice3'?(m==='1'?23:14):27);test.questions[m].forEach((q,i)=>{assert.equal(q.n,i+1);assert(q.passage&&q.prompt);assert.equal(q.choices.length,4);for(const img of q.images||[])assert(fs.existsSync(path.join(root,'august-2026',img.src)),img.src);});}for(const [k,a]of Object.entries(test.answerKey)){assert(/^m[12]q([1-9]|1[0-9]|2[0-7])$/.test(k));assert(/^[ABCD]$/.test(a));}}
 assert.equal(Object.keys(configs.august2026.answerKey).length,54);assert.equal(Object.keys(configs['september2026-practice1'].answerKey).length,54);
 const manifest=JSON.parse(fs.readFileSync(path.join(root,'data/september2026-practice1/visual-manifest.json')));assert.equal(manifest.length,5);for(const row of manifest){const q=configs['september2026-practice1'].questions[row.module][row.questionNumber-1];assert(q.images.some(img=>img.src===row.imageFilename));assert.equal(q.source.pdfPageNumber,row.sourcePdfPageNumber);assert.equal(row.sourcePdfPageIndex,row.sourcePdfPageNumber-1);}
@@ -216,10 +216,10 @@ for (const directory of fs.readdirSync(root, {withFileTypes:true}).filter(entry=
   const picker = fs.readFileSync(file, 'utf8').match(/<select id="testSelector">([\s\S]*?)<\/select>/);
   if (!picker) continue;
   const options = [...picker[1].matchAll(/<option value="([^"]+)"/g)].map(match=>match[1]);
-  assert.deepEqual(options, ['june2026-practice1', 'june2026-practice2', 'june2026-practice3', ...ids.filter(id=>!id.startsWith('june'))], file);
+  assert.deepEqual(options, ['may2026-practice1', 'may2026-practice2', 'june2026-practice1', 'june2026-practice2', 'june2026-practice3', ...ids.filter(id=>!id.startsWith('june')&&!id.startsWith('may'))], file);
  }
 }
-console.log('Catalog links and every student/teacher test selector contain all ten distinct sets.');
+console.log('Catalog links and every student/teacher test selector contain all twelve distinct sets.');
 
 // Repairs appear in test, prep, and old completed reviews without rewriting saved answers.
 const chartQuestion = configs['june2026-practice3'].questions[1][10];
@@ -262,3 +262,41 @@ const keyReview = context('june2026-practice1');
 vm.runInContext(review, keyReview.c);
 assert(keyReview.elements.resultSummary.innerHTML.includes('52 / 54'));
 console.log('Restored chart captions, repaired older question snapshots, current-key rescoring, and unchanged saved responses passed.');
+
+const mayExpected = {
+ 'may2026-practice1': [
+  'D A D A D A C A D C C A D A B B B D B A C B C A B D A',
+  'C D B A C A B A C B D C B B B A B D D C D D B D C D B'
+ ],
+ 'may2026-practice2': [
+  'B B B B A A D B C D B D B D D C B B B B B A D B A A C',
+  'D D A B A C B A C A B B D A D B A A C A B A A B A C B'
+ ]
+};
+for (const [testId, keys] of Object.entries(mayExpected)) {
+ const test = configs[testId];
+ assert.equal(Object.keys(test.answerKey).length,54);
+ keys.forEach((key,m)=>assert.equal(test.questions[m+1].map(q=>test.answerKey[`m${m+1}q${q.n}`]).join(' '),key));
+ const visualRows=JSON.parse(fs.readFileSync(path.join(root,'data',testId,'visual-manifest.json')));
+ assert.equal(visualRows.length,testId.endsWith('1')?3:4);
+ for(const row of visualRows){
+  const q=test.questions[row.module][row.questionNumber-1];
+  assert(q.images.some(img=>img.src===row.imageFilename));
+  assert.equal(q.source.pdfPageNumber,row.sourcePdfPageNumber);
+ }
+ for(const list of Object.values(test.questions))for(const q of list){
+  if(['Standard English Conventions','Transitions','Inferences'].includes(q.skill))assert(q.passage.includes('_____'));
+  if(q.prompt.includes('underlined'))assert(q.passage.includes('<u>'));
+  assert(!/wechat|HDF institution|sat_\d|Shishengshuo/i.test(q.passage));
+ }
+ for(const route of ['index','results','teacher']){
+  const relative=`may-2026-suite-${testId.at(-1)}/${route}.html`;
+  assert(catalog.includes(`${relative}?test=${testId}`));
+  assert(fs.readFileSync(path.join(root,relative),'utf8').includes(`data-default-test="${testId}"`));
+ }
+}
+assert(configs['may2026-practice1'].questions[1][11].passage.includes('core components'));
+assert(configs['may2026-practice1'].questions[2][10].images[0].caption.includes('Lake Baikal'));
+assert.equal(configs['may2026-practice2'].answerKey.m1q25,'A');
+assert(catalog.indexOf('<h2>May 2026 Suite 1')<catalog.indexOf('<h2>June 2026 Suite 1'));
+console.log('May Suites 1–2: 108 source keys, seven direct crops, complete blanks/underlining, source repairs, and chronological routes passed.');

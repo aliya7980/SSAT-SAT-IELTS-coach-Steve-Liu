@@ -1,0 +1,60 @@
+{
+  "testId": "may2026-practice2",
+  "sources": [
+    {
+      "role": "questions",
+      "sha256": "b5e1101871a97ba02c6e9d3d1b13c699abb65caafea640297c034b0601e8595e",
+      "sizeBytes": 92742757,
+      "filename": "26年5月第2套-题目文本-分享版.pdf",
+      "libraryFileId": "libfile_e9f4f39428e48191bb598878bd91c256"
+    },
+    {
+      "role": "answerKey",
+      "sha256": "d986a5508ae43d50aedf30b1f5b694cf642bed701f6014a96d14b382cd310af9",
+      "sizeBytes": 36702369,
+      "filename": "26年5月第2套 - 答案解析-分享版.pdf",
+      "libraryFileId": "libfile_d2592216b260819180df28511f7ffc3a"
+    }
+  ],
+  "questionPdfReadingWritingRanges": [
+    [
+      6,
+      23
+    ],
+    [
+      24,
+      45
+    ]
+  ],
+  "excludedQuestionPdfPages": [
+    13,
+    26,
+    38
+  ],
+  "moduleQuestionCounts": [
+    27,
+    27
+  ],
+  "answerKeyPdfPages": [
+    3,
+    4
+  ],
+  "externalUrlAnnotations": [],
+  "annotationAudit": "All pages of both PDFs checked with PDFKit; no external URL actions found.",
+  "removedPromotions": [
+    "m1q8",
+    "m1q12",
+    "m1q26",
+    "m2q9",
+    "m2q13",
+    "m2q26"
+  ],
+  "editorialCorrections": [
+    {
+      "question": "m1q25",
+      "kind": "missing-contents-entry",
+      "answerPdfPage": 10,
+      "reason": "The contents listing omits Q25, but the numbered explanation on answer PDF page 10 explicitly gives A and describes lights warning off predators."
+    }
+  ]
+}

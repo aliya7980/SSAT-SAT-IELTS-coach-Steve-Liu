@@ -115,7 +115,7 @@
   for (const id of window.SAT_TEST_IDS) {
     const label = id === 'august2026' ? 'August 2026 Asia-Pacific'
       : id.replace(/^([a-z])([a-z]+)(\d{4})-practice(\d+)$/, (_, initial, month, year, suite) =>
-        `${initial.toUpperCase()}${month} ${year} ${initial + month === 'june' ? 'Suite' : 'Practice'} ${suite}`);
+        `${initial.toUpperCase()}${month} ${year} ${['may', 'june'].includes(initial + month) ? 'Suite' : 'Practice'} ${suite}`);
     testPicker.add(option(id, id === test.id ? test.name : label));
   }
   testPicker.value = test.id;

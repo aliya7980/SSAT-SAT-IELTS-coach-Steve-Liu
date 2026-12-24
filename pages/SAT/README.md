@@ -149,6 +149,13 @@ See [the June review notes](data/JUNE-2026-REVIEW.md) for source provenance and 
 
 ## Class Prep logic trims
 
-Every one of the 496 questions across the ten mock sets now has a short, question-specific logic chain in `class-prep/class-trims.js`. The chains use arrows, dashes, contrasts, and compact phrases, with at most 15 space-separated words in the current set. Reading questions show the argument or paragraph progression; grammar questions show the sentence structure or decisive rule; tables and charts show the relevant comparison. Source-key cautions remain visible where applicable.
+Every one of the 604 questions across the twelve mock sets now has a short, question-specific logic chain in `class-prep/class-trims.js`. The chains use arrows, dashes, contrasts, and compact phrases, with at most 22 space-separated words in the current set. Reading questions show the argument or paragraph progression; grammar questions show the sentence structure or decisive rule; tables and charts show the relevant comparison. Source-key cautions remain visible where applicable.
 
 Each card displays **Trim it for class.** above the shared teaching map. Existing worked explanations, skill practice, teacher access, and personal notes are preserved. When editing questions, update the matching trim by test ID and module/question ID. `node tools/check-sat-class-prep.cjs` verifies complete coverage, concise formatting, rendering, script order, and saved-note behavior.
+
+
+## May 2026 Suites 1–2
+
+Added 108 Reading and Writing questions, each with a worked explanation and short arrow/dash logic trim. Both suites have two 27-question, 32-minute modules, the existing shared styles, per-test saved responses, teacher tools, and Class Prep. May precedes June in the catalog and selectors.
+
+See [the May review notes](data/MAY-2026-REVIEW.md) for source scope, seven direct source figures, six removed inline promotions, a resolved missing key-list entry, a passage completion copied from its full duplicate in the same paper, a source-clipped legend, and one flagged option overlap. The supplied answer letters are retained.
