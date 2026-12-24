@@ -1,0 +1,72 @@
+{
+  "testId": "march2026-practice2",
+  "sources": [
+    {
+      "role": "questions",
+      "sha256": "f50156b2a3bbb2037c6af4749f2b5bdb2f59942182b012a2c82c36f34115b820",
+      "sizeBytes": 33628615,
+      "filename": "3月第2套SAT真题-分享版.pdf",
+      "libraryFileId": "libfile_280c25fde2a48191aa00441fde3a6867"
+    },
+    {
+      "role": "answerKey",
+      "sha256": "b78e471386a8c5dbce9a37346ee1a35d6e81c21529ba8694615c3ecb06ea25ba",
+      "sizeBytes": 19422384,
+      "filename": "3月第2套答案解析-分享版.pdf",
+      "libraryFileId": "libfile_f4b55f3777088191963308171dbbfce3"
+    }
+  ],
+  "questionPdfReadingWritingRanges": [
+    [
+      6,
+      22
+    ],
+    [
+      23,
+      42
+    ]
+  ],
+  "excludedAdvertisingPages": [
+    19
+  ],
+  "moduleQuestionCounts": [
+    27,
+    27
+  ],
+  "answerKeyPdfPages": [
+    3,
+    4
+  ],
+  "externalUrlAnnotations": {
+    "questions": {},
+    "answerKey": {}
+  },
+  "annotationAudit": "PDFKit audit covered every page of both PDFs. External URL actions were recorded without opening; no PDF annotations are imported.",
+  "removedPromotions": "Publisher header, footer, QR codes, standalone promotional pages and pale figure watermarks excluded. No in-body vendor messages found in the imported Reading and Writing text.",
+  "editorialCorrections": [
+    {
+      "question": "m2q13",
+      "reason": "The source cuts off the bottom of the year legend. The chart values are preserved; the three bar shades represent 2003, 2004, and 2005. The conclusion compares activities, not individual years."
+    },
+    {
+      "question": "m1q27",
+      "reason": "Historical source wording retained: these notes call Kazakhstan’s capital Nur-Sultan. The generalization about capital cities and population does not depend on the city’s current name."
+    }
+  ],
+  "answerKeyDiscrepancies": [],
+  "answerExplanationPdfPages": [
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "excludedAnswerAdvertisingPages": [
+    10
+  ],
+  "answerKeyVerification": "All 127 March answer letters across the three suites match both the contents listing and numbered explanations. No unresolved letter discrepancy found."
+}

@@ -1,0 +1,77 @@
+{
+  "testId": "march2026-practice1",
+  "sources": [
+    {
+      "role": "questions",
+      "sha256": "3d3d734b0dec58a98e60cbaadec379914647bce4e96ed1217b3e4820fedf28f8",
+      "sizeBytes": 83925266,
+      "filename": "2026年3月第1套SAT真题-分享版.pdf",
+      "libraryFileId": "libfile_3bd9184c03e481919db00ce53b363979"
+    },
+    {
+      "role": "answerKey",
+      "sha256": "90c0d7cd3a60e323de8d446b8ba4e228a92d097307b1344af28010f3d057ee9d",
+      "sizeBytes": 46475474,
+      "filename": "2026年3月第1套SAT真题-答案解析-分享版.pdf",
+      "libraryFileId": "libfile_d917436fdd588191a1027ea2872f364f"
+    }
+  ],
+  "questionPdfReadingWritingRanges": [
+    [
+      6,
+      24
+    ],
+    [
+      25,
+      44
+    ]
+  ],
+  "excludedAdvertisingPages": [
+    28
+  ],
+  "moduleQuestionCounts": [
+    27,
+    27
+  ],
+  "answerKeyPdfPages": [
+    3,
+    4
+  ],
+  "externalUrlAnnotations": {
+    "questions": {
+      "48": [
+        "mailto:whx111@163.com"
+      ]
+    },
+    "answerKey": {
+      "18": [
+        "mailto:whx111@163.com"
+      ]
+    }
+  },
+  "annotationAudit": "PDFKit audit covered every page of both PDFs. External URL actions were recorded without opening; no PDF annotations are imported.",
+  "removedPromotions": "Publisher header, footer, QR codes, standalone promotional pages and pale figure watermarks excluded. No in-body vendor messages found in the imported Reading and Writing text.",
+  "editorialCorrections": [
+    {
+      "question": "m1q11",
+      "reason": "Source wording calls Joe Gargery the narrator’s uncle. Retained as supplied; the quotation’s contrast of strength and gentleness determines D."
+    }
+  ],
+  "answerKeyDiscrepancies": [],
+  "answerExplanationPdfPages": [
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "excludedAnswerAdvertisingPages": [
+    10
+  ],
+  "answerKeyVerification": "All 127 March answer letters across the three suites match both the contents listing and numbered explanations. No unresolved letter discrepancy found."
+}

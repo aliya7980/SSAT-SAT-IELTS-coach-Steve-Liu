@@ -44,7 +44,7 @@ for (const id of ids) {
   const key = `m${module}q${q.n}`;
   assert(html.includes(`id="${key}"`));
   assert(html.includes(test.answerKey[key] ? `<h3>Answer ${test.answerKey[key]}</h3>` : '<h3>Answer key pending</h3>'));
-  if(/^(?:may|june)/.test(id)) {
+  if(/^(?:march|may|june)/.test(id)) {
    assert.equal(ctx.window.SAT_WORKED_NOTES[id][key]?.length,2);
    assert(ctx.window.SAT_WORKED_NOTES[id][key][0].length>45);
   }
@@ -74,8 +74,8 @@ for (const id of ids) {
  get('prep-questions').event.input({target:{dataset:{note:'m1q1'},value:'Teaching plan',nextElementSibling:{}}});
  assert.equal(JSON.parse(store[`hd_sat_${id}_prep_notes`]).m1q1,'Teaching plan');
 }
-assert.equal(questionTotal,604);
-assert.equal(noteTotal,313);
+assert.equal(questionTotal,731);
+assert.equal(noteTotal,440);
 const entry = fs.readFileSync(root+'/class-prep/index.html','utf8');
 assert(entry.indexOf('class-trims.js') < entry.indexOf('../shared/load-test.js'));
 const trimContext = vm.createContext({window:{}});
@@ -83,4 +83,4 @@ vm.runInContext(trimsCode, trimContext);
 const allTrims = Object.values(trimContext.window.SAT_CLASS_TRIMS).flatMap(items=>Object.values(items));
 assert.equal(allTrims.length, questionTotal);
 assert.equal(new Set(allTrims).size, questionTotal);
-console.log(`Class Prep: ${questionTotal} question cards, ${noteTotal} authored notes, 604 concise question-specific logic trims, sign-in route, worked filter, search, notes storage and image routes passed.`);
+console.log(`Class Prep: ${questionTotal} question cards, ${noteTotal} authored notes, 731 concise question-specific logic trims, sign-in route, worked filter, search, notes storage and image routes passed.`);

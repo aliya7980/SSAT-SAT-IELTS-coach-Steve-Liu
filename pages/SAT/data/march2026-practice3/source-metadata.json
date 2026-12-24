@@ -1,0 +1,66 @@
+{
+  "testId": "march2026-practice3",
+  "sources": [
+    {
+      "role": "questions",
+      "sha256": "99523e4b5402f0f3456fa3ba82c7f1fdf63904a3020070df71988a267a9ed0a0",
+      "sizeBytes": 49382859,
+      "filename": "26年3月亚太第3套（阅读语法只有19题）-题目文本-分享版.pdf",
+      "libraryFileId": "libfile_2918ded814408191b2fea48bc1092bd5"
+    },
+    {
+      "role": "answerKey",
+      "sha256": "50e0511f85c5a9170a71b1c6856bdf58b1c22b447856cfc43102123733bbde8f",
+      "sizeBytes": 27002043,
+      "filename": "26年3月亚太第3套（阅读语法只有19题）-答案解析-分享版.pdf",
+      "libraryFileId": "libfile_c354002c4f7481918a257a8c69b1045d"
+    }
+  ],
+  "questionPdfReadingWritingRanges": [
+    [
+      5,
+      16
+    ]
+  ],
+  "excludedAdvertisingPages": [
+    17
+  ],
+  "moduleQuestionCounts": [
+    19
+  ],
+  "answerKeyPdfPages": [
+    3
+  ],
+  "externalUrlAnnotations": {
+    "questions": {
+      "18": [
+        "mailto:whx111@163.com"
+      ],
+      "21": [
+        "mailto:whx111@163.com"
+      ],
+      "24": [
+        "mailto:whx111@163.com"
+      ]
+    },
+    "answerKey": {
+      "10": [
+        "mailto:whx111@163.com"
+      ]
+    }
+  },
+  "annotationAudit": "PDFKit audit covered every page of both PDFs. External URL actions were recorded without opening; no PDF annotations are imported.",
+  "removedPromotions": "Publisher header, footer, QR codes, standalone promotional pages and pale figure watermarks excluded. No in-body vendor messages found in the imported Reading and Writing text.",
+  "editorialCorrections": [],
+  "answerKeyDiscrepancies": [],
+  "answerExplanationPdfPages": [
+    5,
+    7,
+    8
+  ],
+  "excludedAnswerAdvertisingPages": [
+    6
+  ],
+  "answerKeyVerification": "All 127 March answer letters across the three suites match both the contents listing and numbered explanations. No unresolved letter discrepancy found.",
+  "scopeNote": "Only the 19 supplied Reading and Writing questions are imported as Module 1. Math begins on question PDF p18; no additional Reading and Writing module is supplied."
+}

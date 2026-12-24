@@ -1274,5 +1274,519 @@ window.SAT_WORKED_NOTES = {
       "B identifies the key difference: Barilla prints edible dough, while Kasko prints silicone molds used to make cakes. A incorrectly says Kasko prints cakes, and merely stating that the uses differ is too vague.",
       "Barilla prints pasta dough → Kasko prints silicone molds — food vs tool"
     ]
+  },
+  "march2026-practice1": {
+    "m1q1": [
+      "C: Domestication changed the squash’s rind and flavor, just as it changed lima beans. “Varies from” expresses difference from a wild ancestor; the other verbs do not describe that comparison.",
+      "Wild ancestor — hard, bitter → selective breeding → soft, mild; squash varies from ancestor."
+    ],
+    "m1q2": [
+      "D: The English context lets readers infer the Spanish expressions’ meanings. It therefore “suggests” those meanings, rather than losing, buying, or suspecting them.",
+      "Spanish phrases + surrounding English → suggested meaning → story remains accessible."
+    ],
+    "m1q3": [
+      "B: The family members showed an independent temperament through their behavior. “Exhibited” means displayed; “protested” would require opposition to a particular issue.",
+      "Family behavior → independence displayed → demonstrated = exhibited."
+    ],
+    "m1q4": [
+      "A: The algae reabsorb carbon dioxide already produced during calcification. That is reuse, which also restates “internal carbon recycling.” The surprise concerns its extent, not its existence.",
+      "Calcification releases CO₂ → algae reabsorb 40% → photosynthesis; recycling = reuse."
+    ],
+    "m1q5": [
+      "C: Consulting numerous sources to ensure accuracy shows thorough, careful research: rigor. Neither novelty nor obscurity follows from the evidence, and shallowness contradicts it.",
+      "Numerous sources + accuracy checks → rigorous research → credible dinosaur displays."
+    ],
+    "m1q6": [
+      "D: The passage introduces land art, names an ancient inspiration, and supplies Oppenheim’s outdoor artwork as an example. It makes no argument about galleries or the benefits of an artistic career.",
+      "Nazca lines inspire land art → outdoor works → Oppenheim’s ice rings illustrate movement."
+    ],
+    "m1q7": [
+      "D: Real events, local nonprofessional actors, and personal contributions strengthen Zhao’s themes of place and home. The text connects filmmaking decisions to thematic impact, without tracing career changes or calling the films documentaries.",
+      "Real events + local actors + personal experience → stronger themes of place, home, staying/leaving."
+    ],
+    "m1q8": [
+      "B: The text moves from reducing methane, to possible increased nitrous oxide production, to the need to consider microbial interactions. It identifies a drawback and its implication, without replacing methane mitigation with another strategy.",
+      "CH₄ reduction → possible N₂O increase → offset gains → consider microbial interactions."
+    ],
+    "m1q9": [
+      "A: Definition, example, and reader interest all concern debut novels. Literary critics and publishing are supporting details, not the passage’s organizing topic.",
+      "First published novel → Freak the Mighty example → interest in new literary voices."
+    ],
+    "m1q10": [
+      "A: Peeters’s choice of still-life subjects and the subsequent “circle of Peeters” show her influence on the genre. The text does not credit her with inventing its name or working across multiple genres.",
+      "Unfavored genre → Peeters paints still lifes → widespread influence → important developer."
+    ],
+    "m1q11": [
+      "D: The steam-hammer comparison explicitly combines the power to crush with the delicacy to touch an eggshell. The other quotations show appearance, movement, or strength without the required gentleness. The source’s “uncle” wording is retained for review.",
+      "Crush a man ↔ pat an eggshell → power + tenderness in one comparison."
+    ],
+    "m1q12": [
+      "B: The striated rockskipper’s dotted line with circle markers is at zero in January and April. The other choices identify a species-month combination whose plotted population is above zero.",
+      "Rockskipper dotted circles → January 0 + April 0 → absent in both months."
+    ],
+    "m1q13": [
+      "A: Visible food could let participants infer “food request” without understanding the gesture itself. This supports the concern about extra context. Muted, blurred videos with correct responses would instead weaken that concern.",
+      "Visible food + correct food-request answer → context cue; gesture understanding remains uncertain."
+    ],
+    "m1q14": [
+      "C: Evaporating water leaves spaces that oil fills. More moisture loss therefore permits greater oil uptake and higher final fat content. The passage gives no basis for a lower frying temperature.",
+      "Water evaporates → voids form → oil fills voids → moisture loss ↑, fat content ↑."
+    ],
+    "m1q15": [
+      "D: Native seed-dispersing birds are gone, while introduced birds now spread seeds. Native forest plants may consequently depend on introduced species for population maintenance; no claim about original establishment dates follows.",
+      "Native dispersers extinct → introduced birds spread seeds → kawau survival may depend on newcomers."
+    ],
+    "m1q16": [
+      "D: “Though” introduces a dependent clause, followed by the declarative statement that the towns “do have something in common.” Question inversion and a question mark are inappropriate because the sentence is not asking anything.",
+      "Though different countries → towns do have common feature. Declarative order + period."
+    ],
+    "m1q17": [
+      "C: The subject is the singular “transfer,” not plural “species” or “hemispheres.” It needs the finite singular verb “is”; “being” would leave the sentence without a main verb.",
+      "This transfer — singular subject → is now known as Columbian Exchange."
+    ],
+    "m1q18": [
+      "C: This is inverted word order: “the locative case” is the singular subject after the verb. Restore normal order—“the locative case is among several cases”—to select “is.”",
+      "Among several cases is the locative case → invert back → singular case is."
+    ],
+    "m1q19": [
+      "B: The complete clause announces a second ancestor; a colon introduces its identification, mexicana. The comma after mexicana begins the explanatory appositive “a highland subspecies,” which cannot stand as a separate sentence.",
+      "Complete claim: second ancestor → colon → mexicana, a highland subspecies…"
+    ],
+    "m1q20": [
+      "C: “Both host detection and transportation are electrically mediated” is complete. The following “when” clause and main clause explain that process, so a colon correctly introduces the explanation.",
+      "Complete mechanism claim → colon → when mites move, electrostatic force pulls them."
+    ],
+    "m1q21": [
+      "C: The 1930 tournament’s 13 teams from two regions illustrate the preceding statement that the event used to be smaller and geographically limited. “However” would incorrectly signal opposition to that statement.",
+      "Earlier World Cups smaller, less global → 1930: 13 teams, two regions → example."
+    ],
+    "m1q22": [
+      "B: The text first credits the play with introducing “robot,” then adds its contribution to a literary tradition. “Beyond the simple coining of a term” connects these two levels of influence.",
+      "R.U.R. coins robot → beyond vocabulary → artificial beings mirror humanity."
+    ],
+    "m1q23": [
+      "D: The goal is a definition of the category. D states that epistolary novels consist primarily of fictional documents and names possible document types. The other choices describe one particular novel.",
+      "Goal: define epistolary → fictional documents, e.g., letters/journals → category definition, not single example."
+    ],
+    "m1q24": [
+      "B: B directly compares the study results: ma-konbu had more intense umami than wakame. Shared brown-seaweed identity or the existence of umami does not emphasize a difference.",
+      "Wakame: moderate umami ↔ ma-konbu: high → ma-konbu more intense."
+    ],
+    "m1q25": [
+      "B: B explicitly identifies the Isthmus of Tehuantepec as an example of an isthmus. A and D omit the identifying category, while C gives only the general definition.",
+      "Goal: specific isthmus → name Tehuantepec + identify it as example."
+    ],
+    "m1q26": [
+      "C: C combines the requirement of negative-energy-density matter with the fact that such matter has not been shown to exist. That is the stated obstacle; destruction during travel is not in the notes.",
+      "Wormhole travel → negative-energy matter required → existence unshown → complication."
+    ],
+    "m1q27": [
+      "C: C connects Shanawdithit’s mapping of Beothuk experiences to the Indigenous emphasis on experienced place. B incorrectly assigns the Western, homogenized-space description to her maps; D adds an unsupported earliest-map claim.",
+      "Beothuk encounters mapped → human experience within place → Indigenous cartographic significance."
+    ],
+    "m2q1": [
+      "D: Stories “without any depth” are perfunctory—done with minimal care or substance. The richly contextualized Summer of Soul supplies the contrast. Inaccessibility and cryptic meaning concern comprehension, not depth.",
+      "Shallow documentaries ↔ Summer of Soul’s rich context → perfunctory = lacking depth/care."
+    ],
+    "m2q2": [
+      "B: Tropical species cluster around deep-bodied forms, whereas polar and temperate species spread across many forms. “Concentrated among” creates that contrast; authentication and contemporaneity do not concern shape distribution.",
+      "Tropical forms clustered ↔ temperate/polar forms dispersed → concentrated among deep-bodied shapes."
+    ],
+    "m2q3": [
+      "B: The woman withholds discussion of Ethan despite normally offering abundant anecdotes. “Constraint” captures restrained speech. The narrator explicitly rules out disapproval, so misgiving is not the intended meaning.",
+      "Talkative about others ↔ reluctant about Ethan → reserve = constraint/restraint."
+    ],
+    "m2q4": [
+      "C: Subjects imagine where a ball would go if the interfering ball did not exist. That alternative to the actual event is counterfactual, not merely retrospective or analogous.",
+      "Actual collision → imagine interfering ball absent → unreal alternative → counterfactual."
+    ],
+    "m2q5": [
+      "D: The text introduces the Army guide, summarizes its entertainment-based propaganda idea, then shows its continuing national influence. It does not describe a recent revival or establish a chronological development process.",
+      "Army guide introduced → entertaining propaganda principle → continuing national-policy influence."
+    ],
+    "m2q6": [
+      "A: Text 1 calls the barriers sufficient to exclude other pathways. Text 2 notes that liquid can still pass through, so it challenges the method’s claimed effectiveness rather than the study’s goal.",
+      "T1: barriers isolate CMN → T2: liquids still pass → isolation claim overstated."
+    ],
+    "m2q7": [
+      "C: Wade proposes copying from a traveling minstrel’s repertoire book. The adaptable place-name jokes support a performer operating near the named towns. Recollection of a performance and copying as a gift are not claimed.",
+      "Audience address + adaptable local jokes → minstrel repertoire book → Heege copied regional performer’s text."
+    ],
+    "m2q8": [
+      "A: Studying supplies knowledge of past thinkers; doing philosophy creatively uses that knowledge in dialogue to generate insights. The text does not require rejecting accepted ideas or abandoning scholarly standards.",
+      "Study past views → converse with past thinkers → generate new philosophical insights."
+    ],
+    "m2q9": [
+      "B: Migration could bring South Asian spices and tools to Southeast Asia without trade. It provides an alternative explanation for the findings. Trade through Malaysia would instead support an indirect connection.",
+      "Similar tools + spices → trade inferred; migration offers alternative transport → inference weakened."
+    ],
+    "m2q10": [
+      "D: MFS’s 0.709000 matches 5.86 Ma. PFBV’s 0.709028 falls between the 5.40 and 4.75 Ma rows, making it younger. Both dates remain within Hh4’s 6–4.75 Ma interval.",
+      "MFS 5.86 Ma; PFBV between 5.40–4.75 Ma → both Hh4 → PFBV younger."
+    ],
+    "m2q11": [
+      "C: Preference-emphasis estimates for US 2 and CI 2 are roughly 0.3–0.5, far below measured values near 0.8. Density-emphasis estimates are closer, supporting the claimed improvement. D misstates the US density estimate as an overestimate.",
+      "Measured two-stop cycles ≈0.8 → preference model too low → density model closer."
+    ],
+    "m2q12": [
+      "B: Growing parcel demand creates a bottleneck, and proposed innovations still have implementation problems. Continuing difficulty until workable solutions emerge follows directly; there is no evidence that the incentive to solve it disappears.",
+      "More parcels + next-day expectations → bottleneck; innovations immature → delivery struggles continue."
+    ],
+    "m2q13": [
+      "C: Mother–daughter similarity fades, supporting temporary social learning. Modest habitat correlations leave environmental effects possible, while nonmaternal relatives provide little genetic support. C preserves these limits; D makes social learning primary too confidently.",
+      "Mother similarity fades → temporary learning; modest habitat link → environmental role still possible; weak genetic evidence."
+    ],
+    "m2q14": [
+      "D: “Its” refers to the singular social media post and modifies “contents.” “It’s” means “it is,” while “their” would incorrectly replace that singular reference with a plural one.",
+      "A social media post → its contents; singular possessive, no apostrophe."
+    ],
+    "m2q15": [
+      "D: The launch statement and “the mission ended” are separate independent clauses. A period closes the first; “Lasting six days and twenty-three hours” then modifies the mission in the second sentence.",
+      "Discovery commenced mission. Lasting six days…, the mission ended → separate complete statements."
+    ],
+    "m2q16": [
+      "B: The plural subject “features” requires the finite plural verb “reveal.” The long patent description and dash pair interrupt subject–verb connection; “revealing” would supply no main verb.",
+      "Interactive features — patent examples — reveal early hypertext vision."
+    ],
+    "m2q17": [
+      "C: Two novels possess protagonists, and those protagonists possess experiences. Both plural nouns therefore take an apostrophe after s: “novels’ protagonists’ experiences.”",
+      "Two novels → novels’; their protagonists → protagonists’; both possess experiences."
+    ],
+    "m2q18": [
+      "B: The subject is “Roger Angell’s reputation” and the main verb is “has…overshadowed.” The comma after “time” begins the nonessential “bolstered by…” description, already closed by the later comma.",
+      "Reputation, bolstered by essays, has overshadowed editing career → paired commas; one main verb."
+    ],
+    "m2q19": [
+      "B: “For example” is parenthetical within the Wyoming illustration, and the existing “while” introduces the contrasting dependent clause. Commas accommodate both; a semicolon before a dependent while-clause does not.",
+      "Wyoming statehood in 1890, for example, while eastern states waited → parenthetical commas."
+    ],
+    "m2q20": [
+      "B: The instruction “Contrast Panama with the Netherlands…” is complete. A colon introduces the explanatory statement about the Netherlands’ weak linguistic connection. A comma alone would splice the clauses.",
+      "Contrast Panama with Netherlands → colon → Netherlands’ Spanish connection now weak."
+    ],
+    "m2q21": [
+      "D: Collecting samples and analyzing them lead to the eventual age estimate. “Ultimately” signals the outcome of that process, rather than a comparison with another method.",
+      "Excavate tools → sample sediments → OSL analysis → ultimately, age ≈400,000 years."
+    ],
+    "m2q22": [
+      "C: Orbiting in the planet’s rotational direction is why the orbit is called prograde. “Thus” signals that definitional consequence, before the text contrasts retrograde Mneme.",
+      "Same orbital/rotational direction → thus prograde; opposite direction → retrograde."
+    ],
+    "m2q23": [
+      "C: The JWST’s distance of almost a million miles contrasts with Hubble’s roughly 340-mile altitude. “By contrast” marks that difference; no causal relationship is stated.",
+      "JWST ≈1,000,000 miles beyond orbit ↔ Hubble ≈340 miles above Earth → contrast."
+    ],
+    "m2q24": [
+      "D: The Murray Hill group is the precise example supporting the general statement that Nauruan is spoken in New York City. “Specifically” introduces that narrower detail.",
+      "Nauruan spoken in NYC → specifically, Murray Hill group identified."
+    ],
+    "m2q25": [
+      "C: The concession says the building could not literally grow in a forest; nevertheless, it exhibits nature-inspired curves and ornament. “Still” returns from that concession to the architectural claim.",
+      "Granted: house cannot grow in forest → still: natural curves and flourishes evident."
+    ],
+    "m2q26": [
+      "B: B supplies both required facts: Alan Turing is the namesake and Barbara Liskov received the award in 2008. A omits the namesake, while C and D omit one or both requested elements.",
+      "Goal: namesake + recipient → Alan Turing + Barbara Liskov (2008)."
+    ],
+    "m2q27": [
+      "D: Titanium’s 430.5 nm falls within violet’s 380–450 nm interval, and D identifies its emission spectrum. B describes the wavelength but omits which element’s spectrum contains it; krypton’s 583.2 nm is outside the interval.",
+      "Violet 380–450 nm → titanium 430.5 inside → name spectrum + qualifying wavelength."
+    ]
+  },
+  "march2026-practice2": {
+    "m1q1": [
+      "B: Scientists continue using Apollo data decades after the missions. Their scientific value therefore “persists,” meaning continues over time; it does not arrive, respond, or agree.",
+      "Apollo instruments → data collected → Weber still uses data → scientific value persists."
+    ],
+    "m1q2": [
+      "A: Givers predicted less happiness than recipients experienced. Their estimates were wrong, so they “misjudge” the impact. The study does not say kindness removes or distracts from that impact.",
+      "Predicted happiness < actual happiness → impact underestimated → misjudge kindness."
+    ],
+    "m1q3": [
+      "B: The early songs draw their phrasing and subjects from Appalachian ballads. “Rooted in” describes that foundational influence; hostility or unawareness would contradict the example.",
+      "Appalachian phrasing + subjects → early Parton songs rooted in folk tradition."
+    ],
+    "m1q4": [
+      "C: Coastal, mountain, and San Juan versions differ according to place. “Localized” captures this regional variation. Seasonality, carefulness, and ownership are not established by the examples.",
+      "Coast: seafood; mountains: chicharrones; San Juan: innovations → preparation varies locally."
+    ],
+    "m1q5": [
+      "B: Bringing Hawaiian experiences to readers worldwide makes those experiences better understood: “illuminating” them. “Excising” would mean removing them, the opposite of the writers’ contribution.",
+      "Hawaiian storytelling tradition → contemporary writers → worldwide readers understand experiences → illuminating."
+    ],
+    "m1q6": [
+      "D: The underlined belief favors constant happiness. The finding that angry participants solved more puzzles challenges that belief by showing a benefit of negative emotion, rather than explaining why people hold the belief.",
+      "Constant happiness assumed ideal → anger group solves more puzzles → belief challenged."
+    ],
+    "m1q7": [
+      "D: Text 1 says quality of life includes factors beyond GDP. It would therefore accept that social and community activity may matter in France as in the UK, without claiming those factors measure economic output.",
+      "GDP insufficient → broader well-being factors → social/community life may matter in both countries."
+    ],
+    "m1q8": [
+      "A: Dantés digs, breaks the wall, cuts a tree, and uses it as a lever despite the rock’s weight. These repeated efforts show determination; the text gives no evidence of fear of entering.",
+      "Dig → pickaxe → tree lever → repeated efforts despite heavy rock → determination."
+    ],
+    "m1q9": [
+      "D: Mercedes’s trembling, accelerated heartbeat, and wish to shriek reveal distress at Clarence’s departure. The locomotive’s cries mirror her emotional pain, rather than a shared enthusiasm for trains.",
+      "Clarence departs → trembling + racing heart → train shrieks mirror heartbreak."
+    ],
+    "m1q10": [
+      "D: Robeyns criticizes transferring business losses to taxpayers and argues that stricter regulation could have avoided the bailout. The companies and dollar amount illustrate her reason for reconsidering economic policy.",
+      "Private profits + public losses → 2008 bailout example → argument for stricter regulation."
+    ],
+    "m1q11": [
+      "C: Read the single row labeled 137: male, 15 years, approximately 950 pounds. The other answers correctly combine values from different bears’ rows, making row selection the deciding step.",
+      "Find bear 137 → male → age 15 → weight ≈950 pounds; stay within row."
+    ],
+    "m1q12": [
+      "A: Remembering a sweater and carrying an umbrella “in case of rain” show Nana anticipating future needs. A kennel’s location or another character’s habits does not demonstrate Nana’s planning.",
+      "Soccer day → pack sweater; possible rain → carry umbrella → Nana anticipates needs."
+    ],
+    "m1q13": [
+      "A: Both invasive neighbors have negative values: −0.3312 and −2.2434. Since the passage defines negative as harmful, both rows support the conclusion that invasive species were detrimental.",
+      "Two invasive neighbors → both effects negative → fewer pollinator visits → harm supported."
+    ],
+    "m1q14": [
+      "D: Later historians studying artworks’ original reception would demonstrate the continuing influence of Baxandall’s period eye. Earlier scholarship predating his proposal cannot directly show its later impact.",
+      "Period eye: original context matters → later historians study original reception → influence demonstrated."
+    ],
+    "m1q15": [
+      "C: Models overestimate fish populations, so catches based on those estimates may be too large. Reducing catches is a supported implication. Merely adding more observations is not assured to fix the documented inaccuracy.",
+      "Models overestimate stocks → allowed catches may exceed sustainability → reduce catches."
+    ],
+    "m1q16": [
+      "C: Microplastics migrated into layers older than their invention. Their lowest observed position therefore cannot reliably date the Anthropocene’s beginning; old layers do not prove early manufacture.",
+      "Modern microplastics migrate downward → appear in older sediment → lowest presence unreliable as start date."
+    ],
+    "m1q17": [
+      "A: The singular subject “the word ‘mustang’” requires “derives.” The matching clause “stockade…derives” reinforces the parallel construction. Plural “terms” in the preceding sentence is not the subject here.",
+      "The word mustang — singular → derives; parallel: stockade derives."
+    ],
+    "m1q18": [
+      "D: The water-cycle description and “This process is called…” are complete declarative statements. A period separates them. A comma would splice clauses, while a question mark would misrepresent the first statement.",
+      "Water returns as rain or snow. This process… → two statements → period boundary."
+    ],
+    "m1q19": [
+      "C: “While analyzing…” specifies when the team discovered the shortcomings and attaches directly to “discovered.” No punctuation should split the verb from that integrated time clause.",
+      "Team discovered shortcomings while analyzing studies → keep verb + time clause connected."
+    ],
+    "m1q20": [
+      "B: Travelers “recommend” the city directly, so “city that many travelers recommend” forms an essential relative clause without commas. “In which” would require a different relationship to “recommend.”",
+      "Odessa is a city that travelers recommend → essential identifier → no comma."
+    ],
+    "m1q21": [
+      "D: The opening modifier describes an institution established in 1934 to protect investors: the SEC. D places that institution immediately after the modifier, avoiding the claim that the US government or “ways” was established then.",
+      "Established in 1934 to protect investors → modifier must attach directly to SEC."
+    ],
+    "m1q22": [
+      "B: Using artistic observation techniques leads students to develop stronger observational skills. “In doing so” refers back to that practice and introduces its result; the text does not contrast the two ideas.",
+      "Practice slow interpretation + multiple perspectives → in doing so, improve observation and diagnosis."
+    ],
+    "m1q23": [
+      "D: Raw acorns’ bitter tannins explain why preparation was necessary. “Therefore” signals that consequence. “Afterward” would impose a time sequence where the text instead gives a reason.",
+      "High tannins → bitter raw acorns → therefore grind/rinse/process before eating."
+    ],
+    "m1q24": [
+      "D: The first sentence states a tempting assumption that amusement is the sole purpose. “In reality” corrects it: Wee Pals also offers sociopolitical commentary. It is not a restatement or another example.",
+      "Assumption: both only amuse → reality: Wee Pals also challenges readers politically."
+    ],
+    "m1q25": [
+      "B: The requested measurement is March 2021 at Cloud Peak Reservoir: 31 inches. The February value of 46 inches is a date-based distractor; statewide station counts do not answer the question.",
+      "Target site + March 2021 → 31 inches; exclude February’s 46 inches."
+    ],
+    "m1q26": [
+      "C: An audience familiar with India Arie needs an introduction to the album, so C identifies Acoustic Soul as her first studio album and gives a featured song. A instead foregrounds the bass player.",
+      "Known artist → introduce album → Acoustic Soul = debut studio album + featured song."
+    ],
+    "m1q27": [
+      "A: Kazakhstan’s example shows a capital need not be the largest city, while Ethiopia shows that it can be. A states the supported generalization with the qualifier “not always.” The historical city name is retained as supplied.",
+      "Ethiopia: capital = largest; Kazakhstan: capital ≠ largest → capitals not always most populous."
+    ],
+    "m2q1": [
+      "A: “The morn rises” immediately explains that night is giving way to morning. “Worn” therefore means ending here, not that night literally resembles used clothing.",
+      "Night worn → morning rises → night ending; read adjacent lines, not literal clothing."
+    ],
+    "m2q2": [
+      "A: Robeyns allows some differences in pay because jobs vary in danger. “Disparity” means inequality or difference, matching that concession without permitting unlimited gaps.",
+      "Different job risks → some pay inequality tolerated → disparity, but not limitless wealth."
+    ],
+    "m2q3": [
+      "D: Drawing inspiration from earlier work makes art derivative in the sense of originating from existing material. The sentence challenges the uniqueness of the criticism of AI art, not whether art is obsolete.",
+      "AI reuses prior art → all art draws from predecessors → derivative to some degree."
+    ],
+    "m2q4": [
+      "A: The recital combines performance, a lecture, and a historical slideshow. “Multifaceted” means having several aspects. “Circumscribed” would emphasize limits rather than the variety explicitly described.",
+      "Piano performance + composer lecture + historical slideshow → several facets → multifaceted."
+    ],
+    "m2q5": [
+      "A: Immediate sharing is one behavior whose psychological effects the study investigates against keeping news private. The finding favors secrecy for energy, so it does not validate the opening instinct as beneficial.",
+      "Instinct: share good news → study compares sharing/secrecy → secrecy linked to greater energy."
+    ],
+    "m2q6": [
+      "A: The Industrial Revolution and moon-landing questions illustrate imagined departures from real history. The text does not establish that these particular questions originated with novelists or were neglected by scholars.",
+      "What if India industrialized first? Soviet moon landing first? → examples of alternative-history scenarios."
+    ],
+    "m2q7": [
+      "C: The report treats self-rated happiness as well-being, although some cultures prioritize harmony or balance. Its weakness is insufficient attention to cultural meanings, not a demonstrated sampling imbalance.",
+      "Report: happiness = well-being → cultures value harmony differently → cross-cultural measure may mislead."
+    ],
+    "m2q8": [
+      "C: Politicians try to follow constituents, but direct communicators may be unrepresentative. C combines that aim with the resulting risk of skewed beliefs; A captures only the narrower selection-effect premise.",
+      "Representatives seek public preferences → vocal subset contacts them → perceived preferences may be skewed."
+    ],
+    "m2q9": [
+      "A: Perry finds serious romanticism even in early writing, challenging a sharp split between early satire and later seriousness. His view emphasizes continuity across periods rather than denying all differences.",
+      "Supposed early satire/later seriousness split → early romanticism counterexample → continuity across Waugh’s career."
+    ],
+    "m2q10": [
+      "D: Disagreeing listeners received lower ratings even when their summaries displayed attentive listening. Participants therefore discounted evidence of attentiveness. The text does not isolate personal investment as a tested moderator.",
+      "Disagreement → low listening rating despite detailed summary → attentiveness evidence disregarded."
+    ],
+    "m2q11": [
+      "C: Placing curtains to reduce reverberation demonstrates intentional material choice for acoustic effects. A quiet room or a high ceiling alone does not establish that users deliberately manipulated materials.",
+      "Curtains intentionally installed → reduced reverberation + localized sound → acoustic knowledge applied."
+    ],
+    "m2q12": [
+      "D: Otherwise identical simulated buildings differ in lower-floor material. Greater shortening in the concrete version indicates poorer resistance to long-term loads, supporting steel’s suitability. Greater bending or slower vibration decay would not directly favor steel.",
+      "Identical buildings; material differs → concrete compresses more → steel lower floors better retain height."
+    ],
+    "m2q13": [
+      "D: Undistributed income accounts for nearly 90% of the plotted filings in each year, far more than other activities. This supports failure to meet distribution requirements as the dominant reason. The graph supplies no penalty amounts or public-charity comparison.",
+      "Undistributed income ≈90% yearly → minimum-distribution failure dominates Form 4720 reasons."
+    ],
+    "m2q14": [
+      "B: The evidence is weak because studies are short, small, and confined to individual institutions. Larger samples, multiple institutions, and longer tracking directly address those limitations; more testimonials remain anecdotal.",
+      "Weak evidence: short + small + single school → longer + larger + multiple schools."
+    ],
+    "m2q15": [
+      "D: Combined diversification practices can improve both biodiversity and yields, so an inevitable environment–income trade-off is unsupported. Limiting efforts to crop variety may forgo those joint benefits; cost estimates are not supplied.",
+      "Multiple practices → biodiversity ↑ + yields ↑ → trade-off avoidable; crop variety alone less promising."
+    ],
+    "m2q16": [
+      "B: The sentence lists three works, each followed by a descriptive clause containing commas. Semicolons separate these complex list items. A period would strand the remaining list, while a comma would blur the item boundaries.",
+      "Three titles + comma-rich descriptions → semicolons divide major list items."
+    ],
+    "m2q17": [
+      "C: “Flew” is the drone’s main verb. “Photographing the landscape” is a participial phrase modifying “drone”; another finite verb would create an unconnected predicate.",
+      "The drone photographing terrain…flew → photographing modifies noun; flew supplies main verb."
+    ],
+    "m2q18": [
+      "C: The gerund phrase “Distinguishing…commodities” is one singular activity and needs the finite verb “was.” Plural “commodities” is inside the subject phrase and does not control agreement.",
+      "Distinguishing commodities — one activity → was among aims; ignore plural objects."
+    ],
+    "m2q19": [
+      "D: “Not only in India but also around the world” is a continuous parallel pair. The opening dash after “empowerment” begins an aside that continues to the sentence’s end; a second dash after India would split the pair.",
+      "Women’s empowerment — not only in India but also worldwide → keep parallel pair continuous."
+    ],
+    "m2q20": [
+      "A: The earlier dash opens the list of five extinction events. A closing dash after the final date restores the main clause “the five prior such events…all predate us.” Parentheses separately enclose the date.",
+      "Five prior events — list with parenthesized dates — all predate humans → close dash pair."
+    ],
+    "m2q21": [
+      "A: Cone geysers have narrow vents and silica mounds, whereas fountain geysers erupt from larger pooled openings. “In comparison” introduces the second type’s contrasting features, not a causal outcome.",
+      "Rocket: narrow vent + mound ↔ Jewel: broad pool opening → compare geyser types."
+    ],
+    "m2q22": [
+      "A: The example records drums first, guitars next, and vocals last. “Next” continues this ordered process; “First” would restart it and “Instead” would suggest replacing the drums.",
+      "First drums → next guitars → last vocals → ordered multitrack process."
+    ],
+    "m2q23": [
+      "A: The assumption that Bowditch’s views were secret is directly rejected by their being well known. “On the contrary” signals that correction, rather than an additional supporting fact.",
+      "Underground label → secrecy assumed → on the contrary, views publicly known."
+    ],
+    "m2q24": [
+      "C: The tower moved from early criticism to later acceptance and adoration. “Ultimately” indicates the eventual outcome of that change; acceptance is not an example of criticism.",
+      "Initial protest → time passes → ultimately iconic tower accepted and adored."
+    ],
+    "m2q25": [
+      "C: The broad category “North American ungulates” is narrowed to Wyoming elk, so the second clause qualifies the scope of the first. “However” marks that limitation; “in other words” would incorrectly equate subset and whole.",
+      "Study described broadly: ungulates → however, sample only Wyoming elk → scope limitation."
+    ],
+    "m2q26": [
+      "B: B defines the challenge as reaching the highest point in all fifty states and explains who qualifies as a 50 Completer. A names only two peaks; C promotes membership without explicitly defining the title.",
+      "New audience → all 50 state high points required → then qualify as 50 Completer."
+    ],
+    "m2q27": [
+      "C: One non-echolocating bat refutes “all,” whereas refuting “some” would require excluding every bat. C preserves that quantifier contrast. The other answers omit or reverse an essential condition.",
+      "All → one counterexample refutes; some → must exclude every bat → exhaustive observation impossible."
+    ]
+  },
+  "march2026-practice3": {
+    "m1q1": [
+      "D: The underlined 70% statistic supports the general claim that bioluminescence is especially associated with marine environments. It does not compare two types of luminous species or specifically prove the Humboldt squid’s evolutionary history.",
+      "70% luminous species live in oceans → supports marine-environment association."
+    ],
+    "m1q2": [
+      "B: Text 2 describes two-way influence between vernacular and mainstream artists. It would therefore question Text 1’s portrayal of vernacular artists as separate from the mainstream, rather than dispute museums’ suitability.",
+      "T1: folk artists outside mainstream → T2: mutual influence → separation overstated."
+    ],
+    "m1q3": [
+      "B: The passage stresses uncertainty over the meaning of culture and argues that sociology needs a standardized definition. Neither particular components alone nor a specialist–nonspecialist disagreement captures both points.",
+      "Culture widely used but hazy → casual usage tolerates ambiguity → sociology needs standard definition."
+    ],
+    "m1q4": [
+      "D: Both the original study and later methodological review concern ocean acidification’s effects on fish behavior. Small samples and possible bias explain how that topic was studied, rather than changing the research topic.",
+      "Topic: acidification → fish behavior; small samples → possible inflated effects."
+    ],
+    "m1q5": [
+      "D: Oz announces himself as “Great and Terrible,” yet is a little man speaking with a trembling voice. That single quotation directly juxtaposes grand self-presentation and vulnerable reality.",
+      "“Great and Terrible” claim ↔ little man trembling → self-presentation contradicts reality."
+    ],
+    "m1q6": [
+      "C: Gold was rarer than bronze, so a hoard without gold is unsurprising. Tisbury is the supplied example of bronze tools, weapons, and jewelry, whereas the alternatives do not explain gold’s scarcity.",
+      "Bronze common + gold rare → some hoards contain no gold → Tisbury example."
+    ],
+    "m1q7": [
+      "B: Treating every event as autobiography overlooks the novel’s invented content. Readers may consequently fail to appreciate Céline’s creativity; the passage does not dispute all real-life parallels.",
+      "Autobiographical parallels + substantial invention → overfocus on biography → creativity overlooked."
+    ],
+    "m1q8": [
+      "C: The ballet conveys rhythm, cadence, symmetry, and emotional force through movement. This supports preserving essential qualities through a freer medium, not claiming every adaptation is inferior or every literal translation successful.",
+      "Verse resists literal translation → dance conveys rhythm/emotion → freer adaptation preserves essentials."
+    ],
+    "m1q9": [
+      "A: “Greenhouses scrambled to cultivate pineapples” completes one clause. “For the small group… the fruits had become a status symbol” begins another, with “For” introducing a prepositional phrase. A period separates them.",
+      "Greenhouses cultivated pineapples. For wealthy consumers, fruits were status symbols → separate clauses."
+    ],
+    "m1q10": [
+      "C: “How a folktale begins depends…on the language in which it originates” is complete. “Many folktales…” starts a new independent statement; a period prevents a comma splice.",
+      "Opening depends on language. Many Czech folktales… → independent statements need boundary."
+    ],
+    "m1q11": [
+      "B: Plural “emulsifiers” requires “are,” and “to this day” calls for present use. The historical clause describes how long they have been employed but does not change the main verb’s time frame.",
+      "Emulsifiers — employed for millennia — are used to this day → plural present agreement."
+    ],
+    "m1q12": [
+      "C: In “a pattern…that results,” the relative pronoun refers to singular “pattern.” A finite singular verb is required inside that clause; “resulting” and “to result” would leave it incomplete.",
+      "A pattern that results in prisms → singular antecedent + finite relative-clause verb."
+    ],
+    "m1q13": [
+      "D: The underlined nerves extending into body parts are evidence of the nervous system identified in the fossils. The phrase names an anatomical finding, rather than the species or discovery method.",
+      "Fossils studied → nerves found extending into body → identified nervous-system component."
+    ],
+    "m1q14": [
+      "B: “There” introduces an existential construction whose actual subject is plural “forests.” “Were” supplies the required past-tense finite verb; the other options are nonfinite forms.",
+      "Warm Cretaceous → there were forests near poles → plural subject + past finite verb."
+    ],
+    "m1q15": [
+      "C: “Seeks” is followed by a to-infinitive describing the agency’s goal: “to expand understanding.” The other options would introduce a second finite verb without a connector.",
+      "NOAA seeks to expand understanding → seeks + to-infinitive goal."
+    ],
+    "m1q16": [
+      "C: The first sentence directly asks why children resemble parents in some respects but not others. A question mark ends it, followed by the declarative explanation “The answer requires…”",
+      "Why do children resemble parents…? The answer… → direct question then statement."
+    ],
+    "m1q17": [
+      "B: B states the shared achievement: both writers published poems in The Crisis. Individual dates or a description of the magazine do not explicitly establish the requested similarity.",
+      "Newsome poem + Johnson poem → both published in The Crisis → shared feature."
+    ],
+    "m1q18": [
+      "C: The question asks what pp stands for, so the answer must connect pp with pianissimo. C also explains the very quiet volume; mf and general notation descriptions miss the target.",
+      "pp → pianissimo → very quiet; identify requested symbol, not mf."
+    ],
+    "m1q19": [
+      "D: D provides the requested year, 1974, for identification of a living Chacoan peccary. A omits the date, while B and C refer to the jellyfish tree’s 1978 rediscovery.",
+      "Target: peccary identification date → 1974; jellyfish tree’s 1978 is distractor."
+    ]
   }
 };

@@ -1,0 +1,71 @@
+[
+  {
+    "testId": "march2026-practice2",
+    "module": 1,
+    "questionNumber": 11,
+    "sourcePdfPageIndex": 11,
+    "sourcePdfPageNumber": 12,
+    "cropCoordinates": [
+      199,
+      292,
+      1287,
+      822
+    ],
+    "cropCoordinateUnits": "pixels",
+    "renderWidth": 1488,
+    "renderHeight": 2104,
+    "renderScale": 2.5,
+    "imageFilename": "images/march2026-practice2/m1-q11-table.png",
+    "imageWidth": 1088,
+    "imageHeight": 530,
+    "verifiedQuestionMatch": true,
+    "method": "Direct source crop with pale-color watermark suppression; no data redrawn.",
+    "printedPageNumber": 10
+  },
+  {
+    "testId": "march2026-practice2",
+    "module": 1,
+    "questionNumber": 13,
+    "sourcePdfPageIndex": 12,
+    "sourcePdfPageNumber": 13,
+    "cropCoordinates": [
+      197,
+      296,
+      1289,
+      902
+    ],
+    "cropCoordinateUnits": "pixels",
+    "renderWidth": 1488,
+    "renderHeight": 2104,
+    "renderScale": 2.5,
+    "imageFilename": "images/march2026-practice2/m1-q13-table.png",
+    "imageWidth": 1092,
+    "imageHeight": 606,
+    "verifiedQuestionMatch": true,
+    "method": "Direct source crop with pale-color watermark suppression; no data redrawn.",
+    "printedPageNumber": 11
+  },
+  {
+    "testId": "march2026-practice2",
+    "module": 2,
+    "questionNumber": 13,
+    "sourcePdfPageIndex": 32,
+    "sourcePdfPageNumber": 33,
+    "cropCoordinates": [
+      465,
+      316,
+      1060,
+      882
+    ],
+    "cropCoordinateUnits": "pixels",
+    "renderWidth": 1488,
+    "renderHeight": 2104,
+    "renderScale": 2.5,
+    "imageFilename": "images/march2026-practice2/m2-q13-chart.png",
+    "imageWidth": 595,
+    "imageHeight": 566,
+    "verifiedQuestionMatch": true,
+    "method": "Direct source crop with pale-color watermark suppression; no data redrawn.",
+    "printedPageNumber": 30
+  }
+]

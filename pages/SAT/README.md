@@ -7,7 +7,7 @@ Open `index.html` to choose a mock test. August and September use the existing A
 Each test has its own directory in `data/`:
 
 - `metadata.json`: stable ID, display name and timing.
-- `questions.json`: modules `1` and `2`, each containing 27 questions. `n`, `skill`, `passage`, `prompt` and `choices` follow the existing format. Optional `images` supports multiple visuals in source order.
+- `questions.json`: source modules keyed as `1` and, when supplied, `2`, preserving each source’s actual question count. `n`, `skill`, `passage`, `prompt` and `choices` follow the existing format. Optional `images` supports multiple visuals in source order.
 - `answer-key.json`: `answers` maps `m1q1` through `m2q27` to `A`, `B`, `C` or `D`. Missing keys are pending, never guessed.
 
 After changing JSON, run:
@@ -17,7 +17,7 @@ python3 tools/build-sat-data.py
 node tools/check-sat-tests.cjs
 ```
 
-The first command regenerates `data/august2026.js` and `data/september2026-practice1.js`, which are browser-ready data bundles. There is no package manager or separate application build. Serve the repository with VS Code Live Server or another local HTTP server to preview it.
+The first command regenerates the browser-ready data bundle for every set with a `metadata.json`. There is no package manager or separate application build. Serve the repository with VS Code Live Server or another local HTTP server to preview it.
 
 ## September extraction documents
 
@@ -149,7 +149,7 @@ See [the June review notes](data/JUNE-2026-REVIEW.md) for source provenance and 
 
 ## Class Prep logic trims
 
-Every one of the 604 questions across the twelve mock sets now has a short, question-specific logic chain in `class-prep/class-trims.js`. The chains use arrows, dashes, contrasts, and compact phrases, with at most 22 space-separated words in the current set. Reading questions show the argument or paragraph progression; grammar questions show the sentence structure or decisive rule; tables and charts show the relevant comparison. Source-key cautions remain visible where applicable.
+Every one of the 731 questions across the fifteen mock sets now has a short, question-specific logic chain in `class-prep/class-trims.js`. The chains use arrows, dashes, contrasts, and compact phrases, with at most 22 space-separated words in the current set. Reading questions show the argument or paragraph progression; grammar questions show the sentence structure or decisive rule; tables and charts show the relevant comparison. Source-key cautions remain visible where applicable.
 
 Each card displays **Trim it for class.** above the shared teaching map. Existing worked explanations, skill practice, teacher access, and personal notes are preserved. When editing questions, update the matching trim by test ID and module/question ID. `node tools/check-sat-class-prep.cjs` verifies complete coverage, concise formatting, rendering, script order, and saved-note behavior.
 
@@ -159,3 +159,9 @@ Each card displays **Trim it for class.** above the shared teaching map. Existin
 Added 108 Reading and Writing questions, each with a worked explanation and short arrow/dash logic trim. Both suites have two 27-question, 32-minute modules, the existing shared styles, per-test saved responses, teacher tools, and Class Prep. May precedes June in the catalog and selectors.
 
 See [the May review notes](data/MAY-2026-REVIEW.md) for source scope, seven direct source figures, six removed inline promotions, a resolved missing key-list entry, a passage completion copied from its full duplicate in the same paper, a source-clipped legend, and one flagged option overlap. The supplied answer letters are retained.
+
+## March 2026 Suites 1–3
+
+Added 127 Reading and Writing questions: Suites 1 and 2 have 27 + 27 each, while the supplied shortened Suite 3 has a single 19-question module. Every March question includes a scored answer, worked explanation and concise arrow/dash logic trim in Class Prep. The existing shared styles, teacher workflow, saved responses and results are reused. March precedes May throughout the catalog and selectors.
+
+See [the March review notes](data/MARCH-2026-REVIEW.md) for the six source figures, excluded advertisements and URL-action audit, source caveats, and validation. All 127 supplied answer letters agree with the numbered explanations and remain unchanged. Class Prep now covers 731 questions with individual trims and 440 authored worked explanations across fifteen sets.
