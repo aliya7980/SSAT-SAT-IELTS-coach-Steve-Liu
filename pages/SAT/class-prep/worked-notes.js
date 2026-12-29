@@ -19,6 +19,10 @@ window.SAT_WORKED_NOTES = {
     "m2q12": [
       "High-pressure precipitation predicts lower Ge/Si ratios for cements than grains from the same sandstone. The distributions do not show the expected separation, weakening the high-pressure story and lending indirect support to rapid preservation.",
       "High-pressure model predicts ratio separation → missing separation weakens model → indirect alternative support"
+    ],
+    "m1q13": [
+      "D tracks the oval itself drifting away from the auroral heating region over several hours. That is the directional behavior expected if the patch had been ejected from that region toward the equator. It supports the hypothesis without proving its origin or eliminating every alternative.",
+      "Detached hot oval → ejection proposed → predict outward motion → D tracks oval; B tracks only temperature gap."
     ]
   },
   "september2026-practice1": {
@@ -1421,8 +1425,8 @@ window.SAT_WORKED_NOTES = {
       "Similar tools + spices → trade inferred; migration offers alternative transport → inference weakened."
     ],
     "m2q10": [
-      "D: MFS’s 0.709000 matches 5.86 Ma. PFBV’s 0.709028 falls between the 5.40 and 4.75 Ma rows, making it younger. Both dates remain within Hh4’s 6–4.75 Ma interval.",
-      "MFS 5.86 Ma; PFBV between 5.40–4.75 Ma → both Hh4 → PFBV younger."
+      "D satisfies both requirements. MFS’s 5.86 Ma lies within Hh4, and PFBV’s ratio is between the rows for 5.40 and 4.75 Ma, also within Hh4. That makes PFBV younger than MFS while confirming, rather than contradicting, the previous broad interval.",
+      "MFS 5.86 Ma; PFBV 5.40–4.75 Ma → both Hh4 → PFBV younger; MFS nearer 6 Ma boundary."
     ],
     "m2q11": [
       "C: Preference-emphasis estimates for US 2 and CI 2 are roughly 0.3–0.5, far below measured values near 0.8. Density-emphasis estimates are closer, supporting the claimed improvement. D misstates the US density estimate as an overestimate.",
@@ -1587,8 +1591,8 @@ window.SAT_WORKED_NOTES = {
       "High tannins → bitter raw acorns → therefore grind/rinse/process before eating."
     ],
     "m1q24": [
-      "D: The first sentence states a tempting assumption that amusement is the sole purpose. “In reality” corrects it: Wee Pals also offers sociopolitical commentary. It is not a restatement or another example.",
-      "Assumption: both only amuse → reality: Wee Pals also challenges readers politically."
+      "D’s ‘In reality’ moves from a tempting impression to the fuller account. The second sentence keeps humor but adds sociopolitical challenge as equally important. It corrects the first sentence’s assumption without claiming that Wee Pals is not amusing.",
+      "Both humorous → assume same purpose → Wee Pals equally challenges + amuses → In reality; shared humor ≠ identical purpose."
     ],
     "m1q25": [
       "B: The requested measurement is March 2021 at Cloud Peak Reservoir: 31 inches. The February value of 46 inches is a date-based distractor; statewide station counts do not answer the question.",
@@ -1667,8 +1671,8 @@ window.SAT_WORKED_NOTES = {
       "Three titles + comma-rich descriptions → semicolons divide major list items."
     ],
     "m2q17": [
-      "C: “Flew” is the drone’s main verb. “Photographing the landscape” is a participial phrase modifying “drone”; another finite verb would create an unconnected predicate.",
-      "The drone photographing terrain…flew → photographing modifies noun; flew supplies main verb."
+      "C produces ‘The drone photographing the landscape … flew in a pattern.’ ‘Photographing’ heads a participial modifier; ‘flew’ remains the main verb. The other options introduce a finite verb without the conjunction or relative pronoun needed to connect it to the existing structure.",
+      "The drone [photographing landscape] [, which included sites,] flew → modifier + complete main clause; no second unjoined finite verb."
     ],
     "m2q18": [
       "C: The gerund phrase “Distinguishing…commodities” is one singular activity and needs the finite verb “was.” Plural “commodities” is inside the subject phrase and does not control agreement.",
@@ -1717,8 +1721,8 @@ window.SAT_WORKED_NOTES = {
       "70% luminous species live in oceans → supports marine-environment association."
     ],
     "m1q2": [
-      "B: Text 2 describes two-way influence between vernacular and mainstream artists. It would therefore question Text 1’s portrayal of vernacular artists as separate from the mainstream, rather than dispute museums’ suitability.",
-      "T1: folk artists outside mainstream → T2: mutual influence → separation overstated."
+      "B targets the disputed relationship. Mutual influence in Text 2 gives a specific reason to question how detached the two groups are in Text 1. ‘May be overstating’ also matches a qualification better than an absolute claim that the categories or institutions have no value.",
+      "T1: artists outside mainstream → T2: mutual influence ↔ → detachment overstated; C gives T2’s criticism to T1."
     ],
     "m1q3": [
       "B: The passage stresses uncertainty over the meaning of culture and argues that sociology needs a standardized definition. Neither particular components alone nor a specialist–nonspecialist disagreement captures both points.",

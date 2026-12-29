@@ -102,8 +102,9 @@
     const clue = marked ? plain(marked) : excerpt.length > 1
       ? `${plain(excerpt[0]).split(' ').slice(-13).join(' ')} _____ ${plain(excerpt[1]).split(' ').slice(0,13).join(' ')}`.trim()
       : ((['details', 'main', 'evidence', 'inference'].includes(type) && readingCue(q.passage, correct)) || plain(q.prompt));
-    return { q, module, id, type, answer, correct, clue, worked: notes[id], trim: trims[id] || notes[id]?.[1],
-      search: `${id} question ${q.n} module ${module} ${q.skill} ${patterns[type][0]} ${plain(q.passage)} ${plain(q.prompt)} ${notes[id]?.join(' ') || ''} ${trims[id] || ''}`.toLowerCase() };
+    const lesson = window.SAT_PREP_QUALITY?.get(test.id, id);
+    return { q, module, id, type, answer, correct, clue, worked: notes[id], trim: trims[id] || notes[id]?.[1], lesson,
+      search: `${id} question ${q.n} module ${module} ${q.skill} ${patterns[type][0]} ${plain(q.passage)} ${plain(q.prompt)} ${notes[id]?.join(' ') || ''} ${trims[id] || ''} ${lesson ? JSON.stringify(lesson) : ''}`.toLowerCase() };
   }));
 
   const noteKey = `hd_sat_${test.id}_prep_notes`;
@@ -124,7 +125,7 @@
   for (const type of new Set(questions.map(item => item.type))) $('prep-skill').add(option(type, patterns[type][0]));
 
   function questionCard(item) {
-    const { q, module, id, answer, correct, clue, type, worked, trim } = item;
+    const { q, module, id, answer, correct, clue, type, worked, trim, lesson } = item;
     const [label, approach, verify, tip, practice] = patterns[type];
     const focus = answerFocus(type, correct, clue);
     const related = questions.filter(other => other.id !== id && other.type === type).slice(0,2);
@@ -138,6 +139,17 @@
       const keyed = 'ABCD'[index] === answer;
       return `<li${keyed ? ' class="prep-key"' : ''}>${choice}${keyed ? ' <strong>✓</strong>' : ''}</li>`;
     }).join('');
+    if (lesson) return `<details class="card prep-question" id="${id}"><summary>Module ${module} · Q${q.n} <small>· ${escape(lesson.pattern)} · Teaching pilot</small></summary>
+      <div class="prep-body">
+        ${window.SAT_PREP_QUALITY.renderSource(q, window.SAT_ASSET_BASE, `${test.id}-${id}`)}
+        <div>
+          ${q.source?.reviewNote ? `<div class="notice"><strong>Source review.</strong> ${escape(q.source.reviewNote)}</div>` : ''}
+          ${window.SAT_PREP_QUALITY.renderLesson(lesson, q, answer, `${test.id}-${id}`)}
+          <div class="prep-note-entry"><label for="note-${id}"><strong>My prep notes</strong></label>
+            <textarea id="note-${id}" rows="3" data-note="${id}">${escape(personalNotes[id] || '')}</textarea>
+            <p class="prep-note-status" aria-live="polite"></p></div>
+        </div>
+      </div></details>`;
     return `<details class="card prep-question" id="${id}"><summary>Module ${module} · Q${q.n} <small>· ${label}${worked ? ' · Worked note' : ''}</small></summary>
       <div class="prep-body">
         <section aria-label="Question">
@@ -214,7 +226,7 @@
     } catch { event.target.nextElementSibling.textContent = 'Browser storage is unavailable. Copy your notes before leaving.'; }
   });
   $('prep-expand').onclick = () => {
-    const cards = [...$('prep-questions').querySelectorAll('details')];
+    const cards = [...$('prep-questions').querySelectorAll('details.prep-question')];
     const expand = cards.some(card => !card.open);
     cards.forEach(card => { card.open = expand; });
     $('prep-expand').textContent = expand ? 'Collapse all' : 'Expand all';

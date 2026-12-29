@@ -7,6 +7,8 @@ const ids = fs.readdirSync(root+'/data', {withFileTypes:true}).filter(f=>f.isDir
 const code = fs.readFileSync(root+'/class-prep/prep.js','utf8');
 const notesCode = fs.readFileSync(root+'/class-prep/worked-notes.js','utf8');
 const trimsCode = fs.readFileSync(root+'/class-prep/class-trims.js','utf8');
+const qualityData = fs.readFileSync(root+'/class-prep/quality-lessons.js','utf8');
+const qualityCode = fs.readFileSync(root+'/class-prep/quality.js','utf8');
 const assets = new URL('https://example.test/pages/SAT/');
 function run(id, open) {
  const nodes = new Map();
@@ -25,6 +27,8 @@ function run(id, open) {
  vm.runInContext(fs.readFileSync(`${root}/data/${id}.js`,'utf8'),ctx);
  vm.runInContext(notesCode,ctx);
  vm.runInContext(trimsCode,ctx);
+ vm.runInContext(qualityData,ctx);
+ vm.runInContext(qualityCode,ctx);
  ctx.window.SAT_ACTIVE_TEST = ctx.window.SAT_TESTS[id];
  vm.runInContext(code,ctx);
  return {get,store,ctx,test:ctx.window.SAT_ACTIVE_TEST};
@@ -75,7 +79,7 @@ for (const id of ids) {
  assert.equal(JSON.parse(store[`hd_sat_${id}_prep_notes`]).m1q1,'Teaching plan');
 }
 assert.equal(questionTotal,731);
-assert.equal(noteTotal,440);
+assert.equal(noteTotal,441);
 const entry = fs.readFileSync(root+'/class-prep/index.html','utf8');
 assert(entry.indexOf('class-trims.js') < entry.indexOf('../shared/load-test.js'));
 const trimContext = vm.createContext({window:{}});

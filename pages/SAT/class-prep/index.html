@@ -7,6 +7,7 @@
   <link rel="stylesheet" href="../august-2026/css/sat.css">
   <link rel="stylesheet" href="../shared/mock-tests.css">
   <link rel="stylesheet" href="prep.css">
+  <link rel="stylesheet" href="quality.css">
 </head>
 <body>
   <nav class="navbar">
@@ -24,6 +25,10 @@
       <a class="btn" id="sign-in-link" href="../august-2026/teacher.html">Open Teacher Dashboard</a>
     </section>
     <div id="prep-content" hidden>
+      <aside class="quality-intro" aria-label="Explanation quality pilot">
+        <p><strong>Five new teaching walkthroughs are ready to review.</strong> Prediction, reasoning maps, individual distractors and classroom prompts.</p>
+        <p><a href="quality-pilot.html">Review all five examples together →</a> The rest of the bank keeps its existing notes while this standard is reviewed.</p>
+      </aside>
       <div class="card prep-set"><label for="prep-set">Mock test</label> <select id="prep-set"></select></div>
       <form class="card prep-filters" id="prep-filters">
         <label>Module<select id="prep-module"><option value="">All modules</option></select></label>
@@ -42,6 +47,8 @@
   <footer>© HuskyDaddy | SAT Class Prep</footer>
   <script src="worked-notes.js" defer></script>
   <script src="class-trims.js" defer></script>
+  <script src="quality-lessons.js" defer></script>
+  <script src="quality.js" defer></script>
   <script src="../shared/load-test.js" data-mode="prep" defer></script>
 </body>
 </html>

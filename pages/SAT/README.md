@@ -165,3 +165,9 @@ See [the May review notes](data/MAY-2026-REVIEW.md) for source scope, seven dire
 Added 127 Reading and Writing questions: Suites 1 and 2 have 27 + 27 each, while the supplied shortened Suite 3 has a single 19-question module. Every March question includes a scored answer, worked explanation and concise arrow/dash logic trim in Class Prep. The existing shared styles, teacher workflow, saved responses and results are reused. March precedes May throughout the catalog and selectors.
 
 See [the March review notes](data/MARCH-2026-REVIEW.md) for the six source figures, excluded advertisements and URL-action audit, source caveats, and validation. All 127 supplied answer letters agree with the numbered explanations and remain unchanged. Class Prep now covers 731 questions with individual trims and 440 authored worked explanations across fifteen sets.
+
+## Five-question explanation-quality pilot
+
+Class Prep now includes five structured teaching walkthroughs, accessible from **Review all five examples together** or in their original sets. They cover August M1 Q13 and March Suite 1 M2 Q10, Suite 2 M2 Q17 / M1 Q24, and Suite 3 M1 Q2. Each includes prediction, passage roles, a specific reasoning map, every distractor, transfer practice, an ultra-short trim and teacher prompts. All five independent answers match the supplied keys. The other 726 questions await approval of this standard; their current notes remain available.
+
+See [the pilot review](class-prep/QUALITY-PILOT-REVIEW.md) and run `node tools/check-sat-quality.cjs` alongside the existing SAT checks. Personal notes and all test functionality are preserved. Current totals: 731 Class Prep cards/trims and 441 authored worked notes.
