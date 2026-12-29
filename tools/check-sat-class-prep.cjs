@@ -52,7 +52,7 @@ for (const id of ids) {
   assert(html.includes(`id="${key}"`));
   const lesson = ctx.window.SAT_PREP_LESSONS?.[id]?.[key];
   const overlap = lesson && Object.values(lesson.distractors).some(choice=>choice.status==='disputed');
-  const label = lesson && lesson.independentAnswer !== test.answerKey[key] ? `Independent answer ${lesson.independentAnswer}` : overlap ? `Keyed answer ${test.answerKey[key]}` : `Answer ${test.answerKey[key]}`;
+  const label = lesson?.independentAnswer === null ? 'No valid stored option — teacher review' : lesson && lesson.independentAnswer !== test.answerKey[key] ? `Independent answer ${lesson.independentAnswer}` : overlap ? `Keyed answer ${test.answerKey[key]}` : `Answer ${test.answerKey[key]}`;
   assert(html.includes(test.answerKey[key] ? `<h3>${label}</h3>` : '<h3>Answer key pending</h3>'));
   if(/^(?:march|may|june)/.test(id)) {
    assert.equal(ctx.window.SAT_WORKED_NOTES[id][key]?.length,2);

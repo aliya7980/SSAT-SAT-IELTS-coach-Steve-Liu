@@ -4,7 +4,7 @@ const root=path.resolve(__dirname,'../pages/SAT'),prep=path.join(root,'class-pre
 const coverage=JSON.parse(fs.readFileSync(path.join(prep,'quality-coverage.json')));
 const c=vm.createContext({window:{SAT_ROOT:new URL('https://example.test/pages/SAT/')},URL});
 for(const name of ['quality-lessons.js','quality.js','worked-notes.js','class-trims.js'])vm.runInContext(fs.readFileSync(path.join(prep,name),'utf8'),c);
-let total=0,reviewed=0,complete=0;
+let total=0,reviewed=0,complete=0,choiceAnalyses=0;
 for(const [testId,entry] of Object.entries(coverage.sets)){
  const questions=JSON.parse(fs.readFileSync(path.join(root,'data',testId,'questions.json')));
  const keys=JSON.parse(fs.readFileSync(path.join(root,'data',testId,'answer-key.json'))).answers;
@@ -21,9 +21,11 @@ for(const [testId,entry] of Object.entries(coverage.sets)){
    const hash=crypto.createHash('sha256').update(JSON.stringify([q.passage,q.prompt,q.choices,q.images||[]])).digest('hex');
    assert.equal(lesson.sourceSnapshotHash,hash,`${testId} ${qid}: source changed`);
    assert.equal(lesson.keyAtReview,keys[qid]);
-   assert('ABCD'.includes(lesson.independentAnswer));
+   const unresolved=lesson.independentAnswer===null;
+   choiceAnalyses+=Object.keys(lesson.distractors).length;
+   assert(unresolved ? lesson.sourceIssue && lesson.reviewNote : 'ABCD'.includes(lesson.independentAnswer));
    if(lesson.independentAnswer!==keys[qid])assert(lesson.reviewNote);
-   assert.equal(Object.keys(lesson.distractors).sort().join(''),'ABCD'.replace(lesson.independentAnswer,''));
+   assert.equal(Object.keys(lesson.distractors).sort().join(''),unresolved?'ABCD':'ABCD'.replace(lesson.independentAnswer,''));
    assert(lesson.distractors[lesson.tempting]);
    for(const v of Object.values(lesson.distractors))for(const f of ['appeal','error','tag'])assert(v[f]?.trim());
    for(const f of ['domain','skill','title','pattern','prediction','reason','trim','sourceSnapshotHash'])assert(lesson[f]?.trim());
@@ -37,7 +39,8 @@ for(const [testId,entry] of Object.entries(coverage.sets)){
    assert.equal(c.window.SAT_CLASS_TRIMS[testId][qid],lesson.trim);
    const html=c.window.SAT_PREP_QUALITY.renderLesson(lesson,q,keys[qid],`${testId}-${qid}`);
    const disputed=Object.values(lesson.distractors).filter(v=>v.status==='disputed').length;
-   assert.equal((html.match(/Where it fails\./g)||[]).length,3-disputed);
+   assert.equal((html.match(/Where it fails\./g)||[]).length,(unresolved?4:3)-disputed);
+   if(unresolved)assert(html.includes('Source repair required.') && !html.includes('Independent answer null') && !html.includes('quality-correct'));
    assert.equal((html.match(/Also defensible — source ambiguity/g)||[]).length,disputed);
    if(disputed)assert(html.includes('Source answer overlap.')&&html.includes('Keyed answer'));
    assert.equal((html.match(/class="quality-choice /g)||[]).length,4);
@@ -72,4 +75,4 @@ for(const fail of [false,true]){
  assert.equal(appended.length,3);assert(appended[2].src.endsWith('class-prep/prep.js'));
  assert.equal(alerts.length,fail?1:0);
 }
-console.log(`Quality bank: ${reviewed}/${total} reviewed questions, ${complete}/15 complete sets, ${reviewed*3} non-keyed choice analyses; source integrity, rendering, coverage accounting and per-set loading/fallback passed.`);
+console.log(`Quality bank: ${reviewed}/${total} reviewed questions, ${complete}/15 complete sets, ${choiceAnalyses} individual choice analyses; source integrity, rendering, coverage accounting and per-set loading/fallback passed.`);

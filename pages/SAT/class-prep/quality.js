@@ -45,13 +45,16 @@
 
   function renderLesson(lesson, q, suppliedAnswer, instanceId) {
     const independent = lesson.independentAnswer;
+    const unresolved = independent === null;
     const matches = independent === suppliedAnswer;
     const changedKey = suppliedAnswer !== lesson.keyAtReview;
     const disputed = Object.entries(lesson.distractors).filter(([, entry]) => entry.status === 'disputed').map(([letter]) => letter);
     const related = lesson.related;
     const prepRoot = window.SAT_ROOT || new URL('../', document.currentScript.src);
     const relatedUrl = related ? new URL(`class-prep/index.html?test=${encodeURIComponent(related.testId)}#${related.questionId}`, prepRoot).href : '';
-    const discrepancies = !matches || changedKey
+    const discrepancies = unresolved
+      ? `<p class="quality-warning" role="note"><strong>Source repair required.</strong> No valid answer can be established from the stored question. Supplied scoring key: ${escape(suppliedAnswer || 'pending')}. All four completions are reviewed below. The original question and scoring key remain unchanged.</p>`
+      : !matches || changedKey
       ? `<p class="quality-warning" role="note"><strong>Answer-key review required.</strong> Independently solved: ${escape(independent)}. Current supplied key: ${escape(suppliedAnswer || 'pending')}. Key when reviewed: ${escape(lesson.keyAtReview)}. The analysis below explains ${escape(independent)}; it has not been rewritten to justify a conflicting key.</p>`
       : disputed.length ? `<p class="quality-warning quality-uncertain" role="note"><strong>Source answer overlap.</strong> Supplied key: ${escape(suppliedAnswer)}. Also defensible: ${escape(disputed.join(', '))}. Agreement with the supplied key does not establish a unique correct option; the scoring key remains unchanged.</p>`
       : `<p class="quality-verification">✓ Independently solved: ${escape(independent)} · supplied key: ${escape(suppliedAnswer)} · agreement</p>`;
@@ -73,7 +76,7 @@
       <details class="quality-detail" id="${escape(instanceId)}-breakdown"><summary>Passage breakdown · what each part does</summary><dl class="quality-breakdown">${lesson.breakdown.map(part => `<div><dt><span class="quality-role">${escape(part.role)}</span> ${escape(part.anchor)}</dt><dd>${escape(part.meaning)}</dd></div>`).join('')}</dl></details>
       ${lesson.visual ? `<h4>Map the reasoning</h4>${visualMap(lesson.visual)}` : ''}
       <h4>Predict before choosing</h4><p>${escape(lesson.prediction)}</p>
-      <div class="quality-answer"><h3>${disputed.length && matches ? `Keyed answer ${escape(independent)}` : matches ? `Answer ${escape(independent)}` : `Independent answer ${escape(independent)}`}</h3><p>${escape(lesson.reason)}</p></div>
+      <div class="${unresolved ? 'quality-warning' : 'quality-answer'}"><h3>${unresolved ? 'No valid stored option — teacher review' : disputed.length && matches ? `Keyed answer ${escape(independent)}` : matches ? `Answer ${escape(independent)}` : `Independent answer ${escape(independent)}`}</h3><p>${escape(lesson.reason)}</p></div>
       ${discrepancies}
       <details class="quality-detail" id="${escape(instanceId)}-analysis"><summary>Compare all four choices · why ${escape(lesson.tempting)} is tempting</summary><ol class="quality-choice-list">${choices}</ol></details>
       <h4>Transferable strategy · ${escape(lesson.strategy.name)}</h4>${list(lesson.strategy.steps)}<p class="quality-transfer"><strong>Next time:</strong> ${escape(lesson.strategy.transfer)}</p>

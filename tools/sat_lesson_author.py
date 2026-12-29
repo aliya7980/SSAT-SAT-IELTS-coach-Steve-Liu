@@ -36,7 +36,7 @@ class Author:
   if p.exists():self.lessons=json.loads(p.read_text())
  def add(self,qid,answer,kind,title,pattern,units,prediction,wrong,tempting,ask,*,reason=None,trim=None,related=None,caution=None,strategy=None,teacher=None,visual=None):
   m,n=qid[1:].split('q');q=self.questions[m][int(n)-1]
-  assert answer in 'ABCD' and set(wrong)==set('ABCD')-{answer},qid
+  assert (answer is None or answer in 'ABCD') and set(wrong)==set('ABCD')-{answer},qid
   if reason is None:reason=self.notes[qid][0]
   trim=trim or self.trims[qid];assert len(trim.split())<=22,(qid,trim)
   breakdown=[dict(role=r,anchor=a,meaning=t) for r,a,t in units];assert len(breakdown)>=2
@@ -44,9 +44,13 @@ class Author:
   for letter,(tag,appeal,error) in wrong.items():
    assert all([tag,appeal,error]);distractors[letter]=dict(tag=tag,appeal=appeal,error=error)
   name,steps,transfer=STRATEGIES[kind];domain,skill=DOMAINS[kind]
-  lesson=dict(title=title,domain=domain,skill=skill,pattern=pattern,task=prediction,independentAnswer=answer,keyAtReview=self.keys[qid],breakdown=breakdown,prediction=prediction,reason=reason,visual=visual or dict(kind='logic',caption='Conceptual teaching map — summarizes the supplied reasoning; no source data are redrawn.',nodes=[dict(label=u['role'],text=u['anchor']) for u in breakdown],contrast=trim),distractors=distractors,tempting=tempting,strategy=strategy or dict(name=name,steps=steps,transfer=transfer),trim=trim,teacher=teacher or dict(method='Build the labeled chain: '+' → '.join(x[1] for x in units)+'. Then ask students to predict the required relationship before revealing choices.',misconception=wrong[tempting][1]+' '+wrong[tempting][2],prompt=ask,check='Ask students to reject '+tempting+' by identifying its exact failed condition, then explain the deciding evidence for '+answer+'.'),correctEvidence=units[-1][1]+' — '+units[-1][2],reviewStatus='reviewed')
+  lesson=dict(title=title,domain=domain,skill=skill,pattern=pattern,task=prediction,independentAnswer=answer,keyAtReview=self.keys[qid],breakdown=breakdown,prediction=prediction,reason=reason,visual=visual or dict(kind='logic',caption='Conceptual teaching map — summarizes the supplied reasoning; no source data are redrawn.',nodes=[dict(label=u['role'],text=u['anchor']) for u in breakdown],contrast=trim),distractors=distractors,tempting=tempting,strategy=strategy or dict(name=name,steps=steps,transfer=transfer),trim=trim,teacher=teacher or dict(method='Build the labeled chain: '+' → '.join(x[1] for x in units)+'. Then ask students to predict the required relationship before revealing choices.',misconception=wrong[tempting][1]+' '+wrong[tempting][2],prompt=ask,check='Ask students to reject '+tempting+' by identifying its exact failed condition, then explain the deciding evidence for '+str(answer or 'source review')+'.'),correctEvidence=units[-1][1]+' — '+units[-1][2],reviewStatus='reviewed')
   if related:lesson['related']=related
   if caution:lesson['reviewNote']=caution
+  if answer is None:
+   assert caution and reason,qid
+   lesson['sourceIssue']='No valid option in stored question'
+   lesson['teacher']['check']='Ask students to identify the defect in each supplied completion. Do not present the scoring key as a valid grammatical solution.'
   payload=[q['passage'],q['prompt'],q['choices'],q.get('images',[])];lesson['sourceSnapshotHash']=hashlib.sha256(json.dumps(payload,ensure_ascii=False,separators=(',',':')).encode()).hexdigest()
   if visual is None:
    if kind in ['vocabulary','synthesis','main']:lesson['visual']=None

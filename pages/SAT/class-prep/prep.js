@@ -113,7 +113,9 @@
   const questionById = new Map(questions.map(item => [item.id, item]));
   const reviewedCount = questions.filter(item => item.lesson).length;
   const coverage = window.SAT_PREP_COVERAGE;
+  const sourceIssueCount = questions.filter(item => item.lesson?.sourceIssue).length;
   $('quality-coverage').textContent = `${reviewedCount} of ${questions.length} questions in this set have reviewed detailed walkthroughs.${coverage ? ` Bank progress: ${coverage.reviewed} of ${coverage.total}.` : ''} ${reviewedCount === questions.length ? 'This set is complete.' : 'Other questions retain their earlier notes while review continues.'}`;
+  if (sourceIssueCount) $('quality-coverage').textContent += ` ${sourceIssueCount} reviewed question(s) require source repair; see their warnings before teaching.`;
   const option = (value, label) => new Option(label, value);
   const testPicker = $('prep-set');
   for (const id of window.SAT_TEST_IDS) {

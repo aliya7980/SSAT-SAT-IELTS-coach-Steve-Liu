@@ -13,7 +13,7 @@ for p in sorted(sources.glob('*.json')):
   trims.setdefault(p.stem,{})[qid]=lesson['trim']
  for name,value,var in [('worked-notes.js',notes,'SAT_WORKED_NOTES'),('class-trims.js',trims,'SAT_CLASS_TRIMS')]:
   (PREP/name).write_text('window.'+var+' = '+json.dumps(value,ensure_ascii=False,indent=2)+';\n')
- coverage={};conflicts=[];ambiguities=[]
+ coverage={};conflicts=[];ambiguities=[];source_issues=[]
 for folder in sorted((ROOT/'data').glob('*/metadata.json')):
  tid=folder.parent.name;qs=json.loads((folder.parent/'questions.json').read_text());key=json.loads((folder.parent/'answer-key.json').read_text())['answers']
  expected={f'm{m}q{q["n"]}':q for m,items in qs.items() for q in items};data=lessons.get(tid,{})
@@ -22,7 +22,10 @@ for folder in sorted((ROOT/'data').glob('*/metadata.json')):
   assert lesson['sourceSnapshotHash']==digest,(tid,qid,'original question changed; re-review required')
   assert len(lesson['trim'].split())<=22,(tid,qid,'trim too long')
   assert set(lesson['distractors'])==set('ABCD')-{lesson['independentAnswer']},(tid,qid)
-  if lesson['independentAnswer']!=key[qid]:
+  if lesson['independentAnswer'] is None:
+   assert lesson.get('sourceIssue') and lesson.get('reviewNote'),(tid,qid,'unresolved source requires explanation')
+   source_issues.append(dict(testId=tid,questionId=qid,supplied=key[qid],note=lesson['reviewNote']))
+  elif lesson['independentAnswer']!=key[qid]:
    assert lesson.get('reviewNote'),(tid,qid,'key discrepancy requires editorial explanation')
    conflicts.append(dict(testId=tid,questionId=qid,independent=lesson['independentAnswer'],supplied=key[qid],note=lesson['reviewNote']))
  disputed=[dict(questionId=qid,letters=[letter for letter,v in lesson['distractors'].items() if v.get('status')=='disputed'],key=key[qid],note=lesson.get('reviewNote','')) for qid,lesson in data.items() if any(v.get('status')=='disputed' for v in lesson['distractors'].values())]
@@ -30,7 +33,7 @@ for folder in sorted((ROOT/'data').glob('*/metadata.json')):
  coverage[tid]=dict(reviewed=len(data),total=len(expected),complete=len(data)==len(expected),questionIds=list(data))
  if data:
   (bundles/(tid+'.js')).write_text('window.SAT_PREP_LESSONS = window.SAT_PREP_LESSONS || {};\nwindow.SAT_PREP_LESSONS['+json.dumps(tid)+'] = '+json.dumps(data,ensure_ascii=False,indent=2)+';\n')
-manifest=dict(reviewed=sum(v['reviewed'] for v in coverage.values()),total=sum(v['total'] for v in coverage.values()),sets=coverage,answerKeyConflicts=conflicts,answerChoiceAmbiguities=ambiguities)
+manifest=dict(reviewed=sum(v['reviewed'] for v in coverage.values()),total=sum(v['total'] for v in coverage.values()),sets=coverage,answerKeyConflicts=conflicts,answerChoiceAmbiguities=ambiguities,unresolvedSourceIssues=source_issues)
 (PREP/'quality-coverage.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')
 (PREP/'quality-coverage.js').write_text('window.SAT_PREP_COVERAGE = '+json.dumps(manifest,ensure_ascii=False,separators=(',',':'))+';\n')
 print(f"Reviewed {manifest['reviewed']} / {manifest['total']} questions; {sum(v['complete'] for v in coverage.values())} complete sets; {len(conflicts)} key conflicts; {len(ambiguities)} choice overlaps.")
