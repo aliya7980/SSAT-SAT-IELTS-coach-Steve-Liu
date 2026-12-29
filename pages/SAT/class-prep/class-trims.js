@@ -619,7 +619,7 @@ window.SAT_CLASS_TRIMS = {
     "m2q18": "Announcement in late 2023 → corporate shift already ongoing — was becoming",
     "m2q19": "Khefa, length; khar, volume; sa, area — semicolons separate complex items",
     "m2q20": "Rational narratives displaced → in their place — plural possessive",
-    "m2q21": "One European city that travelers recommend → restrictive clause, no comma",
+    "m2q21": "Odessa is a city that travelers recommend → essential identifier → no comma.",
     "m2q22": "Tiny movements cannot be measured → simulations bypass limitation",
     "m2q23": "Several painting techniques → chiaroscuro singled out — In particular",
     "m2q24": "Self-portraits exist → most subjects differ from painters — examples are exceptions",

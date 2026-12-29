@@ -1,5 +1,7 @@
 # Class Prep explanation-quality pilot
 
+**Update, December 29:** The user approved bank-wide expansion. See [the active rollout ledger](QUALITY-ROLLOUT.md) and `quality-coverage.json` for current completed/pending work. The five-example account below records the original pilot.
+
 This change implements five complete examples for review. It does not roll out the new framework to the other 726 questions, change any original question wording or answer key, or commit/push/deploy the site.
 
 ## Open the results
@@ -81,4 +83,4 @@ A local HTTP server could not bind in this session, and the connected browser di
 
 ## Approval boundary
 
-Review these five first. Approval to apply the teaching standard to the remaining questions is separate from approval to commit, push or deploy. None of those actions has been performed.
+The user has approved applying the standard to the remaining bank. That approval does not authorize committing, pushing or deploying; none of those actions has been performed.

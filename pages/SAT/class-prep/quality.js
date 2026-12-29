@@ -6,7 +6,11 @@
 
   function visualMap(visual) {
     let content;
-    if (visual.kind === 'calibration') {
+    if (visual.kind === 'evidence-table') {
+      content = `<table><caption>Read-off checklist</caption><thead><tr><th scope="col">Check</th><th scope="col">Relevant source information</th></tr></thead><tbody>${visual.nodes.map(node => `<tr><th scope="row">${escape(node.label)}</th><td>${escape(node.text)}</td></tr>`).join('')}</tbody></table><p class="quality-map-foot">${escape(visual.contrast)}</p>`;
+    } else if (visual.kind === 'syntax') {
+      content = `<dl class="quality-syntax">${visual.nodes.map(node => `<div><dt>${escape(node.label)}</dt><dd>${escape(node.text)}</dd></div>`).join('')}</dl><p class="quality-map-foot">${escape(visual.contrast)}</p>`;
+    } else if (visual.kind === 'calibration') {
       content = `<div class="quality-table-scroll" tabindex="0" role="region" aria-label="Site age comparison"><table>
         <caption>Two checks: within Hh4? Which site is younger?</caption>
         <thead><tr>${visual.headers.map(h => `<th scope="col">${escape(h)}</th>`).join('')}</tr></thead>
@@ -43,33 +47,37 @@
     const independent = lesson.independentAnswer;
     const matches = independent === suppliedAnswer;
     const changedKey = suppliedAnswer !== lesson.keyAtReview;
+    const disputed = Object.entries(lesson.distractors).filter(([, entry]) => entry.status === 'disputed').map(([letter]) => letter);
     const related = lesson.related;
     const prepRoot = window.SAT_ROOT || new URL('../', document.currentScript.src);
-    const relatedUrl = new URL(`class-prep/index.html?test=${encodeURIComponent(related.testId)}#${related.questionId}`, prepRoot).href;
+    const relatedUrl = related ? new URL(`class-prep/index.html?test=${encodeURIComponent(related.testId)}#${related.questionId}`, prepRoot).href : '';
     const discrepancies = !matches || changedKey
       ? `<p class="quality-warning" role="note"><strong>Answer-key review required.</strong> Independently solved: ${escape(independent)}. Current supplied key: ${escape(suppliedAnswer || 'pending')}. Key when reviewed: ${escape(lesson.keyAtReview)}. The analysis below explains ${escape(independent)}; it has not been rewritten to justify a conflicting key.</p>`
+      : disputed.length ? `<p class="quality-warning quality-uncertain" role="note"><strong>Source answer overlap.</strong> Supplied key: ${escape(suppliedAnswer)}. Also defensible: ${escape(disputed.join(', '))}. Agreement with the supplied key does not establish a unique correct option; the scoring key remains unchanged.</p>`
       : `<p class="quality-verification">✓ Independently solved: ${escape(independent)} · supplied key: ${escape(suppliedAnswer)} · agreement</p>`;
     const choices = 'ABCD'.split('').map(letter => {
-      if (letter === independent) return `<li class="quality-choice quality-correct"><h5>${letter} · Correct — matches the prediction</h5><p class="quality-choice-wording">${q.choices['ABCD'.indexOf(letter)]}</p><p>${escape(lesson.correctEvidence)}</p></li>`;
+      if (letter === independent) return `<li class="quality-choice quality-correct"><h5>${letter} · ${disputed.length ? 'Keyed answer — see source overlap' : 'Correct — matches the prediction'}</h5><p class="quality-choice-wording">${q.choices['ABCD'.indexOf(letter)]}</p><p>${escape(lesson.correctEvidence)}</p></li>`;
       const entry = lesson.distractors[letter];
+      if (entry.status === 'disputed') return `<li class="quality-choice quality-uncertain"><h5>${letter} · Also defensible — source ambiguity</h5><p class="quality-choice-wording">${q.choices['ABCD'.indexOf(letter)]}</p><p><strong>Why it also fits.</strong> ${escape(entry.appeal)}</p><p><strong>Review caution.</strong> ${escape(entry.error)}</p></li>`;
       return `<li class="quality-choice quality-error"><h5>${letter} · ${escape(entry.tag)}${letter === lesson.tempting ? ' · Most tempting' : ''}</h5>
         <p class="quality-choice-wording">${q.choices['ABCD'.indexOf(letter)]}</p>
-        <p><strong>Why it attracts.</strong> ${escape(entry.appeal)} ${escape(entry.connection)}</p>
-        <p><strong>Where it fails.</strong> ${escape(entry.error)} ${escape(entry.test)}</p></li>`;
+        <p><strong>Why it attracts.</strong> ${escape(entry.appeal)}${entry.connection ? ` ${escape(entry.connection)}` : ''}</p>
+        <p><strong>Where it fails.</strong> ${escape(entry.error)}${entry.test ? ` ${escape(entry.test)}` : ''}</p></li>`;
     }).join('');
     return `<section class="quality-lesson" aria-label="Teaching walkthrough">
-      <p class="quality-eyebrow">Five-question teaching pilot</p><h3>${escape(lesson.title)}</h3>
+      <p class="quality-eyebrow">Question-specific teaching walkthrough</p><h3>${escape(lesson.title)}</h3>
+      ${lesson.reviewNote ? `<p class="quality-warning" role="note"><strong>Text review.</strong> ${escape(lesson.reviewNote)}</p>` : ''}
       <p class="quality-classification"><strong>${escape(lesson.domain)}</strong> · ${escape(lesson.skill)}</p>
-      <p><strong>Pattern:</strong> ${escape(lesson.pattern)}<br><strong>Reasoning task:</strong> ${escape(lesson.task)}</p>
+      <p><strong>Pattern:</strong> ${escape(lesson.pattern)}${lesson.task !== lesson.prediction ? `<br><strong>Reasoning task:</strong> ${escape(lesson.task)}` : ''}</p>
       <div class="prep-trim quality-trim"><h4>Trim it for class.</h4><p class="prep-logic">${escape(lesson.trim)}</p></div>
       <details class="quality-detail" id="${escape(instanceId)}-breakdown"><summary>Passage breakdown · what each part does</summary><dl class="quality-breakdown">${lesson.breakdown.map(part => `<div><dt><span class="quality-role">${escape(part.role)}</span> ${escape(part.anchor)}</dt><dd>${escape(part.meaning)}</dd></div>`).join('')}</dl></details>
-      <h4>Map the reasoning</h4>${visualMap(lesson.visual)}
+      ${lesson.visual ? `<h4>Map the reasoning</h4>${visualMap(lesson.visual)}` : ''}
       <h4>Predict before choosing</h4><p>${escape(lesson.prediction)}</p>
-      <div class="quality-answer"><h3>${matches ? `Answer ${escape(independent)}` : `Independent answer ${escape(independent)}`}</h3><p>${escape(lesson.reason)}</p></div>
+      <div class="quality-answer"><h3>${disputed.length && matches ? `Keyed answer ${escape(independent)}` : matches ? `Answer ${escape(independent)}` : `Independent answer ${escape(independent)}`}</h3><p>${escape(lesson.reason)}</p></div>
       ${discrepancies}
       <details class="quality-detail" id="${escape(instanceId)}-analysis"><summary>Compare all four choices · why ${escape(lesson.tempting)} is tempting</summary><ol class="quality-choice-list">${choices}</ol></details>
       <h4>Transferable strategy · ${escape(lesson.strategy.name)}</h4>${list(lesson.strategy.steps)}<p class="quality-transfer"><strong>Next time:</strong> ${escape(lesson.strategy.transfer)}</p>
-      <p class="quality-transfer"><a class="quality-practice" href="${escape(relatedUrl)}">${escape(related.label)} →</a><br>${escape(related.why)}</p>
+      ${related ? `<p class="quality-transfer"><a class="quality-practice" href="${escape(relatedUrl)}">${escape(related.label)} →</a><br>${escape(related.why)}</p>` : ''}
       <details class="quality-detail" id="${escape(instanceId)}-teacher"><summary>Teacher delivery · prompts and misconceptions</summary><dl class="quality-teacher">
         <div><dt>Efficient route</dt><dd>${escape(lesson.teacher.method)}</dd></div>
         <div><dt>Likely misconception</dt><dd>${escape(lesson.teacher.misconception)}</dd></div>

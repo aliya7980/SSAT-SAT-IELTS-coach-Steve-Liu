@@ -1049,7 +1049,7 @@ window.SAT_WORKED_NOTES = {
       "Trucks express drivers’ values → owners prize creative canvases → invest in decoration"
     ],
     "m2q25": [
-      "C targets the model’s omission of mixotrophs: dividing organisms into only photosynthetic producers and consuming zooplankton misses those combining both functions. The supplied explanation selects C for this direct criticism; A is closely parallel but adds a broader attribution to Stoecker.",
+      "C directly identifies the model’s exclusion of mixotrophs, which combine phototrophic and phagotrophic nutrition. However, A makes a closely parallel criticism grounded in the same distinction. The supplied key chooses C, but the wording does not support confidently declaring A uniquely incorrect.",
       "NPZ separates producers/consumers → mixotrophs combine roles → model omits important organisms"
     ],
     "m2q26": [
@@ -1123,7 +1123,7 @@ window.SAT_WORKED_NOTES = {
       "Javanese puppetry exchanges with India/Persia → contemporary performance blends cultures"
     ],
     "m1q16": [
-      "C follows from overlapping natural response ranges: activating M cones with ordinary light also activates L and S cones, making exclusive M-cone study difficult. The passage does not assign nonoverlapping colors to the three cone types.",
+      "C is the intended consequence of the stated overlapping natural response ranges: ordinary light does not cleanly isolate M-cone activity, complicating study of its separate role. The other choices reverse overlap or invent processing advantages. The option’s wording about activating both L and S should not be expanded into an unsupported general claim about every wavelength.",
       "M response range overlaps L/S → natural light cannot isolate M-cone role"
     ],
     "m1q17": [
@@ -1131,7 +1131,7 @@ window.SAT_WORKED_NOTES = {
       "Hopes to harness antioxidants → to prevent + treat — parallel verbs"
     ],
     "m1q18": [
-      "B, Both are, refers to the two tapestries just named. All normally refers to three or more in this comparison, while It and This are singular and cannot represent the pair.",
+      "B explicitly resumes the two named tapestries: Both are featured alongside the forty-six others. It is and This is cannot refer to the pair. All are is less precise than the dual form, but it can be interpreted as referring to all of the named works; a claim that A is categorically ungrammatical would overstate the rule.",
       "Two tapestries named → Both are featured"
     ],
     "m1q19": [
@@ -1223,7 +1223,7 @@ window.SAT_WORKED_NOTES = {
       "Expansion begins 4,000–5,000 years ago → clear crop evidence much later → farming-driver claim weakened"
     ],
     "m2q14": [
-      "A follows the experiment’s reported species pattern: greater fungal growth mainly increased A. sydowii, so the faster-growing 100% RH/24-hour sample should have more of that species proportionally than the slower 85% RH/12-hour sample. The table does not compare total fungal and bacterial amounts.",
+      "A is the intended, best-supported inference if proportion is understood within the fungal community: the high-humidity, full-day condition has greater fungal growth, and the text attributes most added fungal growth to A. sydowii. The data do not establish fungal-versus-bacterial proportions. A literal whole-sample denominator would require additional information.",
       "Higher humidity/exposure → faster fungal growth → mainly A. sydowii increases"
     ],
     "m2q15": [
@@ -1251,8 +1251,8 @@ window.SAT_WORKED_NOTES = {
       "Rational narratives displaced → in their place — plural possessive"
     ],
     "m2q21": [
-      "B creates the restrictive clause city that many travelers recommend. The clause identifies the recommended city without a comma, and recommend takes city directly rather than the prepositional phrase in which.",
-      "One European city that travelers recommend → restrictive clause, no comma"
+      "B: Travelers “recommend” the city directly, so “city that many travelers recommend” forms an essential relative clause without commas. “In which” would require a different relationship to “recommend.”",
+      "Odessa is a city that travelers recommend → essential identifier → no comma."
     ],
     "m2q22": [
       "A connects the measurement limitation to a workaround: computer simulations allow researchers to track movements they cannot measure directly. The passage identifies a practical constraint, not a mistaken theory to be corrected.",
@@ -1703,7 +1703,7 @@ window.SAT_WORKED_NOTES = {
       "Initial protest → time passes → ultimately iconic tower accepted and adored."
     ],
     "m2q25": [
-      "C: The broad category “North American ungulates” is narrowed to Wyoming elk, so the second clause qualifies the scope of the first. “However” marks that limitation; “in other words” would incorrectly equate subset and whole.",
+      "C qualifies the first sentence’s broad description of ungulate diets. The phrase “not…all such ungulates, however” narrows that apparent scope; the clause after the semicolon identifies the actual sample, Wyoming elk. The two clauses within the second sentence are consistent—the contrast is with the earlier broad characterization.",
       "Study described broadly: ungulates → however, sample only Wyoming elk → scope limitation."
     ],
     "m2q26": [

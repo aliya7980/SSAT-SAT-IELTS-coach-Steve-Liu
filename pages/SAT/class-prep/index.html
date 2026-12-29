@@ -25,9 +25,10 @@
       <a class="btn" id="sign-in-link" href="../august-2026/teacher.html">Open Teacher Dashboard</a>
     </section>
     <div id="prep-content" hidden>
-      <aside class="quality-intro" aria-label="Explanation quality pilot">
-        <p><strong>Five new teaching walkthroughs are ready to review.</strong> Prediction, reasoning maps, individual distractors and classroom prompts.</p>
-        <p><a href="quality-pilot.html">Review all five examples together →</a> The rest of the bank keeps its existing notes while this standard is reviewed.</p>
+      <aside class="quality-intro" aria-label="Teaching walkthrough review progress">
+        <p><strong>Detailed teaching walkthroughs</strong> · prediction, reasoning maps, individual distractors and classroom prompts.</p>
+        <p id="quality-coverage" role="status"></p>
+        <p><a href="quality-pilot.html">Compare the five original examples →</a></p>
       </aside>
       <div class="card prep-set"><label for="prep-set">Mock test</label> <select id="prep-set"></select></div>
       <form class="card prep-filters" id="prep-filters">
@@ -48,6 +49,7 @@
   <script src="worked-notes.js" defer></script>
   <script src="class-trims.js" defer></script>
   <script src="quality-lessons.js" defer></script>
+  <script src="quality-coverage.js" defer></script>
   <script src="quality.js" defer></script>
   <script src="../shared/load-test.js" data-mode="prep" defer></script>
 </body>

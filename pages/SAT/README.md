@@ -168,6 +168,11 @@ See [the March review notes](data/MARCH-2026-REVIEW.md) for the six source figur
 
 ## Five-question explanation-quality pilot
 
-Class Prep now includes five structured teaching walkthroughs, accessible from **Review all five examples together** or in their original sets. They cover August M1 Q13 and March Suite 1 M2 Q10, Suite 2 M2 Q17 / M1 Q24, and Suite 3 M1 Q2. Each includes prediction, passage roles, a specific reasoning map, every distractor, transfer practice, an ultra-short trim and teacher prompts. All five independent answers match the supplied keys. The other 726 questions await approval of this standard; their current notes remain available.
+Class Prep now includes five structured teaching walkthroughs, accessible from **Review all five examples together** or in their original sets. They cover August M1 Q13 and March Suite 1 M2 Q10, Suite 2 M2 Q17 / M1 Q24, and Suite 3 M1 Q2. Each includes prediction, passage roles, a specific reasoning map, every distractor, transfer practice, an ultra-short trim and teacher prompts. All five independent answers match the supplied keys. The user has approved bank-wide expansion; pending questions retain their current notes until individually reviewed. The live coverage ledger is `class-prep/quality-coverage.json`.
 
 See [the pilot review](class-prep/QUALITY-PILOT-REVIEW.md) and run `node tools/check-sat-quality.cjs` alongside the existing SAT checks. Personal notes and all test functionality are preserved. Current totals: 731 Class Prep cards/trims and 441 authored worked notes.
+
+
+## Approved teaching-quality rollout
+
+The full-bank upgrade is active. See [the rollout checkpoint](class-prep/QUALITY-ROLLOUT.md). Detailed lessons load one set at a time and show exact reviewed coverage; generic fallback text is not counted as completed work. `python3 tools/build-sat-quality.py` packages the individually authored records. `node tools/check-sat-quality-bank.cjs --require-complete` must pass for all 731 questions and fifteen complete sets before the rollout is called finished. Original questions and scoring keys remain unchanged.

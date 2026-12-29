@@ -41,6 +41,9 @@
 .quality-sentence dl > div { padding: .45rem .7rem; border-left: 3px dashed #627d98; margin-top: .35rem; }
 .quality-sentence dt { font-size: .78rem; color: #52606d; }
 .quality-sentence dd { margin: 0; }
+.quality-syntax > div { display: grid; grid-template-columns: minmax(5rem, .5fr) minmax(0, 1fr); gap: .7rem; padding: .55rem 0; border-bottom: 1px solid #d9e2ec; }
+.quality-syntax dt { font-size: .82rem; font-weight: 700; color: #52606d; }
+.quality-syntax dd { margin: 0; }
 .quality-comparison { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
 .quality-comparison > div { padding-left: .7rem; border-left: 3px solid #627d98; }
 .quality-comparison h5 { font-size: .9rem; }
@@ -50,6 +53,8 @@
 .quality-answer p { margin-bottom: .3rem; }
 .quality-verification { font-size: .78rem; color: #276445; }
 .quality-warning { padding: .75rem; border: 2px solid #9c342f; background: #fff4f1; }
+.quality-uncertain { border-color: #906b19; background: #fff9eb; }
+.quality-uncertain h5 { color: #70500a; }
 .quality-choice-list { list-style: none; padding: 0; }
 .quality-choice { padding: .75rem 0 .75rem .8rem; margin: 1rem 0; border-left: 3px solid; }
 .quality-choice h5 { font-size: .94rem; }

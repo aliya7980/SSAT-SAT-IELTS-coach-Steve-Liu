@@ -111,6 +111,9 @@
   let personalNotes = {};
   try { personalNotes = JSON.parse(localStorage.getItem(noteKey) || '{}') || {}; } catch { /* Start with an empty draft. */ }
   const questionById = new Map(questions.map(item => [item.id, item]));
+  const reviewedCount = questions.filter(item => item.lesson).length;
+  const coverage = window.SAT_PREP_COVERAGE;
+  $('quality-coverage').textContent = `${reviewedCount} of ${questions.length} questions in this set have reviewed detailed walkthroughs.${coverage ? ` Bank progress: ${coverage.reviewed} of ${coverage.total}.` : ''} ${reviewedCount === questions.length ? 'This set is complete.' : 'Other questions retain their earlier notes while review continues.'}`;
   const option = (value, label) => new Option(label, value);
   const testPicker = $('prep-set');
   for (const id of window.SAT_TEST_IDS) {
@@ -139,7 +142,7 @@
       const keyed = 'ABCD'[index] === answer;
       return `<li${keyed ? ' class="prep-key"' : ''}>${choice}${keyed ? ' <strong>✓</strong>' : ''}</li>`;
     }).join('');
-    if (lesson) return `<details class="card prep-question" id="${id}"><summary>Module ${module} · Q${q.n} <small>· ${escape(lesson.pattern)} · Teaching pilot</small></summary>
+    if (lesson) return `<details class="card prep-question" id="${id}"><summary>Module ${module} · Q${q.n} <small>· ${escape(lesson.pattern)} · Detailed walkthrough</small></summary>
       <div class="prep-body">
         ${window.SAT_PREP_QUALITY.renderSource(q, window.SAT_ASSET_BASE, `${test.id}-${id}`)}
         <div>

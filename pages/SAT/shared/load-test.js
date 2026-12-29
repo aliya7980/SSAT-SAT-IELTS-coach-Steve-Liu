@@ -31,7 +31,16 @@
     engine.src = new URL(entry, root).href;
     engine.onerror = () => showError('The test could not start. Please reload this page.');
     if (mode === 'results' || mode === 'prep') {
-      document.head.appendChild(engine);
+      if (mode === 'prep' && window.SAT_PREP_COVERAGE?.sets[id]?.reviewed) {
+        const lessons = document.createElement('script');
+        lessons.src = new URL(`class-prep/lessons/${id}.js`, root).href;
+        lessons.onload = () => document.head.appendChild(engine);
+        lessons.onerror = () => {
+          showError('The detailed teaching notes could not be loaded. Earlier notes remain available; reload to retry.');
+          document.head.appendChild(engine);
+        };
+        document.head.appendChild(lessons);
+      } else document.head.appendChild(engine);
     } else {
       const ink = document.createElement('script');
       ink.src = new URL('shared/teacher-ink.js', root).href;
