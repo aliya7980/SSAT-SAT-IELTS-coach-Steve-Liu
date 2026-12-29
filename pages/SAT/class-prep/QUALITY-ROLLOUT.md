@@ -1,81 +1,79 @@
-# Approved bank-wide teaching-quality upgrade
+# SAT teaching-quality upgrade — revised scope completed
 
-The user approved expanding the five-example standard to the entire bank on December 29, 2026. The goal remains active until every question has been individually reviewed; no further approval is required to continue authoring. Commit, push and deployment remain unauthorized.
+The user approved the original bank-wide expansion, then narrowed the remaining work on December 29, 2026 to harder questions, especially evidence-based reasoning. Completed walkthroughs were retained. The revised pass is finished; commit, push and deployment remain unauthorized.
 
-## Current verified checkpoint
+## Verified coverage
 
-`quality-coverage.json` is the generated, authoritative coverage ledger. Current coverage is **596 / 731 questions**, with twelve completely reviewed sets (one question needs source repair):
+`quality-coverage.json` is authoritative: **656 / 731 questions have individually reviewed detailed walkthroughs**. This includes one reviewed question whose stored source has no valid option; it is explicitly marked unresolved rather than represented as independently solved. Twelve sets have detailed walkthroughs for every question. The last three sets follow the user's revised selection:
 
-| Set | Reviewed / total | Status |
+| Set | Detailed walkthroughs / questions | Review scope |
 |---|---:|---|
-| March 2026 Suite 1 | 54 / 54 | Complete |
-| March 2026 Suite 2 | 54 / 54 | Complete |
-| March 2026 Suite 3 | 19 / 19 | Complete |
-| May 2026 Suite 1 | 54 / 54 | Complete |
-| May 2026 Suite 2 | 54 / 54 | Complete |
-| June 2026 Suite 1 | 54 / 54 | Complete |
-| June 2026 Suite 2 | 54 / 54 | Complete |
-| June 2026 Suite 3 | 37 / 37 | Complete |
-| August 2026 | 54 / 54 | Reviewed; M1 Q20 needs source repair |
-| September 2026 | 54 / 54 | Complete |
-| October 2026 | 54 / 54 | Complete |
-| November 2026 | 54 / 54 | Complete; M2 Q12 key conflict flagged |
-| December Suites 1–3 | 0 / 135 | Pending individual authoring |
+| March Suite 1 | 54 / 54 | All questions |
+| March Suite 2 | 54 / 54 | All questions |
+| March Suite 3 | 19 / 19 | All questions |
+| May Suite 1 | 54 / 54 | All questions |
+| May Suite 2 | 54 / 54 | All questions |
+| June Suite 1 | 54 / 54 | All questions |
+| June Suite 2 | 54 / 54 | All questions |
+| June Suite 3 | 37 / 37 | All questions |
+| August | 54 / 54 | All reviewed; M1 Q20 requires source repair |
+| September | 54 / 54 | All questions |
+| October | 54 / 54 | All questions |
+| November | 54 / 54 | All questions; M2 Q12 key discrepancy |
+| December Suite 1 | 34 / 54 | M1 retained; seven selected M2 questions |
+| December Suite 2 | 20 / 54 | Twenty selected harder questions |
+| December Suite 3 | 6 / 27 | Six selected harder questions |
 
-Next: December Suites 1–3. Preserve the chronological catalog order.
+The revised scope is stored in `quality-scope.json`: 623 already completed walkthroughs plus **33 / 33 selected remaining questions**. The other **75 simpler questions retain their earlier notes by design**, rather than being counted as upgraded. All 731 question cards retain concise logic trims; 677 have authored legacy worked notes. The five approved pilot records remain intact.
 
-Fallback notes remain readable for pending questions, but are never counted as upgraded explanations. The Class Prep header displays the exact set and bank counts. No statement should call the entire upgrade complete at this checkpoint.
+Selection emphasizes evidence selection/evaluation, inferences, cross-text arguments, quantitative reasoning and demanding synthesis involving mechanisms, comparative efficiency, hypothesis tests or historical context. It omits routine vocabulary, grammar, direct-detail and straightforward synthesis from the remaining pass. The teacher header reports both bank coverage and completion of this targeted pass.
 
-## Source and accuracy findings
+## Accuracy findings requiring editorial attention
 
-- November M2 Q12 is independently C versus supplied A: C compares model resolutions within the same season; A compares seasons under both resolutions. The discrepancy is visible in the lesson and recorded in `answerKeyConflicts`. No key has been edited. August M1 Q20 has no valid stored option: `independentAnswer: null`, an explicit source-repair warning, and analysis of all four defective options. It is reviewed but is not represented as solved. The ledger records it under `unresolvedSourceIssues`.
-- August M2 Q19 has a grammatical alternative D (a nominative absolute before a finite main clause). M2 Q20 also permits simple past B alongside keyed future-in-the-past A. These are explicit option-overlap warnings, not invented grammar errors.
-- May Suite 1 M2 Q25 has a substantive A/C option overlap. C is the supplied answer; A also makes a defensible criticism of the NPZ model. The lesson labels A **also defensible**, not as an invented logical error. This is recorded separately under `answerChoiceAmbiguities` in the ledger.
-- June Suite 2 M2 Q27: C explicitly contrasts ability, but B also gives an accurate morphological contrast under the broad stem. B is flagged as also defensible; the C scoring key is unchanged.
-- June Suite 1 M2 Q15 retains the existing editorial A correction of publisher D. The lesson explains why D contradicts the explicitly stated considerable evidence of exchange.
-- May Suite 2 M1 Q18: supplied Both are is the clearest reference to the named pair. All are is flagged as less precise but not categorically ungrammatical; a false universal rule about all requiring three is not taught.
-- May Suite 2 M1 Q16 and M2 Q14 carry explicit scope/denominator cautions, avoiding unsupported physiological or fungal-to-bacterial percentage claims.
-- Stored spacing artifacts `C isneros` (March Suite 1 M1 Q2), `D iscovery` (March Suite 1 M2 Q15), and `D istinguishing` (March Suite 2 M2 Q18) are flagged in lesson review notes. Original question data are unchanged.
-- May Suite 1 M1 Q7's stored prompt repeats several verse lines before the actual stem. The lesson flags the duplication without rewriting the question.
-- March Suite 2 M2 Q25's explanation now accurately attaches **however** to the restriction on the previous sentence's broad ungulate description; it does not pretend that “not all” and “exclusively elk” contradict one another.
-- The displayed source charts/tables were inspected for the three March Suite 1 figures, three March Suite 2 figures, and three May Suite 1 figures, four May Suite 2 figures, all ten June figures, all four August figures, all five September figures, all five October figures, and all three November figures. No scientific or numerical data have been redrawn or guessed.
+No original question wording or scoring key was changed by this upgrade.
 
-## Authoring and packaging
+- **November M2 Q12:** independent answer C versus supplied A. C compares model resolution within the same season; A compares summer with winter under both resolutions. The detailed lesson explains C, visibly flags A, and preserves existing grading. Recorded in `answerKeyConflicts`.
+- **August M1 Q20:** no stored choice produces a grammatical completion. All options insert `race` after `others`; A–C also leave problematic `while` structures. The lesson uses `independentAnswer: null`, analyzes all four options and says **Source repair required**. It never marks the stored A as independently correct. Recorded in `unresolvedSourceIssues`.
+- **May Suite 1 M2 Q25:** A and keyed C both make a defensible criticism of the NPZ model's omission of mixotrophs.
+- **May Suite 2 M1 Q18:** keyed Both are clearly identifies the pair, but All are is not categorically ungrammatical. No invented rule that all always requires three is taught.
+- **June Suite 2 M2 Q27:** C explicitly contrasts ability; B also accurately contrasts ear morphology under the broad stem.
+- **August M2 Q19:** D also forms grammatical sentences using a nominative absolute before a finite main clause; keyed A is retained.
+- **August M2 Q20:** simple past B is defensible alongside keyed future-in-the-past A. The stored context does not require A uniquely.
 
-- Canonical full lesson records: `lesson-source/<test-id>.json`. These contain the individually authored reasoning, each non-keyed option's attraction and failure, prediction, passage roles, class trim and teacher prompt. Do not create them by copying a key into generic filler.
-- `tools/sat_lesson_author.py` is a formatting helper. The author supplies the independent letter, precise pattern, logical units, prediction, three individual choice analyses and a guiding question. It can reuse an already authored correct-answer explanation/trim when explicitly reviewed against the current question. Older sets without a worked note require a new `reason` argument. Shared transferable strategies describe actual operations; question-specific claims and option errors must always be authored.
-- `tools/build-sat-quality.py` packages canonical records into `lessons/<test-id>.js`, synchronizes the reviewed legacy note/trim entries, checks question fingerprints and compiles `quality-coverage.json` / `.js`. It never generates reasoning or infers an independent answer from the supplied key.
-- `quality-lessons.js` keeps the original five pilot records, which remain comparison examples. Full per-test records supersede those entries in normal Class Prep. When a set contains a pilot, retain that pilot's complete authored lesson rather than replacing it with a shorter fallback.
-- `shared/load-test.js` loads only the current set's detailed bundle in prep mode, before `prep.js`. A failed detailed-bundle request shows an alert and preserves earlier notes; test/results modes are unchanged.
-- `quality.js` supports optional related practice and optional extra distractor fields. An entry with `status: "disputed"` gets an explicit amber source-ambiguity treatment, not a red incorrect-answer label. Independent/key conflicts still require a visible explanation and do not alter grading.
+These five option overlaps appear under `answerChoiceAmbiguities` and receive an amber **also defensible** treatment rather than fabricated rejection. Source-formatting cautions are also visible in affected lessons, including November M1 Q27's truncated option and December Suite 1 M1 Q26's Sato/Soto inconsistency. June Suite 1 M2 Q15 retains and explains the existing editorial correction of the publisher's D to the site's A.
 
-Current authored legacy-note count is 633; newly reviewed March/May/June questions already had short notes, whereas most August questions required new notes; the quality upgrade expands those into fully structured lessons. Do not confuse that note count with the reviewed detailed-lesson count.
+All source charts/tables used in the new detailed lessons were inspected directly. Maps are conceptual reasoning aids or labeled read-off tables; no original scientific/numerical data were redrawn. Statistical lessons distinguish correlation from rating level, t-statistics from seconds, percentage shares from absolute counts and average amounts, observed field results from experimental treatments, and associations from proven causes.
+
+## Implementation
+
+- Canonical authored records: `lesson-source/<test-id>.json`.
+- Generated per-set bundles: `lessons/<test-id>.js`, loaded only in Class Prep before `prep.js`.
+- `quality.js` renders classification, prediction, passage roles, optional maps, all choices, transfer strategy, short class trim and progressive teacher notes.
+- `tools/sat_lesson_author.py` formats editorial input. It does not infer correct letters or manufacture distractors from the key.
+- `tools/build-sat-quality.py` packages records, validates immutable source fingerprints, synchronizes reviewed note/trim entries and builds the coverage ledger and scope summary.
+- Current-set bundle failures alert the teacher and retain the earlier notes. Student tests/results, timers, attempts, personal notes, grading, selection and annotation storage retain their existing behavior.
 
 ## Validation
 
-Run:
+Passed after the targeted scope was complete:
 
 ```sh
 python3 tools/build-sat-quality.py
-node tools/check-sat-quality-bank.cjs
+node tools/check-sat-quality-bank.cjs --require-scope
 node tools/check-sat-quality.cjs
 node tools/check-sat-class-prep.cjs
 node tools/check-sat-tests.cjs
 node tools/check-sat-teacher-ink.cjs
 ```
 
-Node is available on this Mac through:
+The scope check verifies all 33 selections, retention of all 623 prior walkthroughs, source fingerprints, four-choice rendering, current-set bundle order/fallback, the key discrepancy and unresolved-source warning. Class Prep checks all 731 cards, concise trims, search/filter, teacher routes and personal-note storage. Test checks cover all fifteen sets, scoring, resume, old snapshots and cross-test isolation; annotation checks cover mouse/pen/touch and per-question lifecycle.
+
+On this Mac, Node runs through:
 
 ```sh
-ELECTRON_RUN_AS_NODE=1 '/Applications/GitHub Desktop 2.app/Contents/MacOS/GitHub Desktop' tools/check-sat-quality-bank.cjs
+ELECTRON_RUN_AS_NODE=1 '/Applications/GitHub Desktop 2.app/Contents/MacOS/GitHub Desktop' tools/check-sat-quality-bank.cjs --require-scope
 ```
 
-Quality-bank checks validate only explicitly reviewed records and report exact incomplete coverage. To establish the final completion condition, run:
+`--require-complete` remains the separate stricter full-bank check and is intentionally not the completion criterion after the user's scope reduction. It should still fail while fewer than 731 detailed walkthroughs exist.
 
-```sh
-node tools/check-sat-quality-bank.cjs --require-complete
-```
-
-It must fail while any question/set is pending. Only mark the goal complete when that strict check and the regression checks pass for 731 questions and 15 complete sets.
-
-The earlier session could not bind a local preview server, and browser policy blocked file URLs. Do not work around the browser block. Browser visual QA remains unverified; the user can inspect with VS Code Live Server. Existing session storage, personal notes, student attempts, timers, grading and red pen must stay intact.
+Browser visual QA remains unverified: the environment could not bind a preview server, and browser policy blocked file URLs. No bypass was attempted. Review the unchanged local site workflow in VS Code/Live Server before approving publication.

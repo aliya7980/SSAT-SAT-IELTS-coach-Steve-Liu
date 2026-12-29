@@ -885,8 +885,128 @@ window.SAT_WORKED_NOTES = {
       "TFA: four price drops → tariff removal: milk only — broader reduction"
     ],
     "m2q10": [
-      "The group’s share of penalties is large relative to its share of filings for self-dealing, while the opposite pattern holds for insufficient charitable distributions. Dividing penalty share by filing share compares relative penalties per filing.",
+      "D follows by comparing penalty share relative to filing share. Self-dealing accounts for roughly 40% of penalties but only 9% of forms, while missed distributions account for about 55% of penalties across 88% of forms. Since both ratios share the same overall totals, the much higher self-dealing ratio means a larger average penalty per filing.",
       "Self-dealing: penalty share disproportionately high → higher average penalty per filing"
+    ],
+    "m1q1": [
+      "C is restated by unique local conditions. The exchange’s local focus reflects circumstances characteristic of Zambia even as those circumstances change quickly.",
+      "Local exchange → tracks Zambia’s unique conditions — distinctive to Zambia"
+    ],
+    "m1q2": [
+      "B matches the contrast between enthusiasts’ focus and the editor’s view of most audiences. She contends that those who dwell on errors exaggerate how noticeable the small inconsistencies are.",
+      "Viewers rarely notice continuity slips → critics overestimate visibility"
+    ],
+    "m1q3": [
+      "B captures the contrast: realism emphasizes ordinary experience without the staged idealization described for romantic paintings. The passage positions that approach as rejecting those conventions, not reproducing them.",
+      "Realist ordinary detail → rejects romantic idealization"
+    ],
+    "m1q4": [
+      "B supplies the exact opposite of variable rates. Precision agriculture tailors applications to local information rather than treating every part of a field uniformly.",
+      "Precision data → variable application rates — not uniform treatment"
+    ],
+    "m1q5": [
+      "C identifies the shift from origins to sustained impact. The sentence shows NEC continuing to give Black playwrights a forum, fulfilling the founders’ vision over time.",
+      "NEC founded to support Black theater → continuing forum shows lasting importance"
+    ],
+    "m1q6": [
+      "A keeps the attribution and scope accurate. The clause explains what some critics dislike about the endings; the following sentence supplies an opposing way to interpret the series, so the criticism is not an uncontested authorial verdict.",
+      "Abrupt novel endings → critics see arbitrary stops — negative assessment"
+    ],
+    "m1q8": [
+      "A preserves the explicit species, treatment and time pairing: 53% of yellow clover in simulated Martian soil remained alive at fifty days. The Earth-soil comparison is 43%, and neither group had universal survival.",
+      "Martian soil + water → yellow-clover survival after 50 days: 53%"
+    ],
+    "m1q10": [
+      "A directly states the adjustment problem: the professor misses the library, lectures and colleagues and resents being plunged into the estate’s wilderness. The complaint is explicitly about the changed living situation.",
+      "Professor misses library + colleagues → resents estate life — poor adjustment"
+    ],
+    "m1q12": [
+      "A precisely matches the claim’s logic: an illustrious name or high rank is not essential to a biography’s value. The other relevant quotations concern prestige’s distortion or a particular humble subject rather than state that requirement directly.",
+      "Memoir-worthy life → fame/high rank not required"
+    ],
+    "m1q13": [
+      "C combines the studies without adding direction: chasing differences are especially genetically associated across breeds, and these two breeds differ in chasing, implying different genetic underpinnings for that behavior. It does not establish which breed is higher.",
+      "Breed behavior linked to genes → bulldog/terrier chasing difference suggests genetic difference"
+    ],
+    "m1q14": [
+      "D follows the stated conditional for small forests. Tombigbee belongs to that category, so the relevant known error is overestimation of small-mammal population sizes; the large-mammal rule applies to a different forest class.",
+      "Small forest → model overestimates small mammals — apply matching bias"
+    ],
+    "m1q15": [
+      "D is the supported expectation: the greater availability of non-native plants yields more bird-mediated seed dispersal, which can reinforce their population increase relative to vulnerable natives. The text does not measure every factor in growth, so this remains a mechanism-based inference rather than proof of a universal rate law.",
+      "Abundant nonnative fruit → more dispersed seeds → faster population growth"
+    ],
+    "m1q16": [
+      "C provides the singular finite verb for analysis. The large numbers and plural musical categories in the following phrases do not change the subject’s number.",
+      "Zangerle’s analysis → singular subject — shows"
+    ],
+    "m1q17": [
+      "B joins the two independent clauses with a semicolon and punctuates the introductory adverb. Specifically explains the relation but cannot itself license a comma-only clause boundary.",
+      "Timing matters → early reform improves growth — specifically supplies detail"
+    ],
+    "m1q18": [
+      "A supplies a valid boundary between the effectiveness claim and the complete explanation. The long opening prepositional phrase of the second clause does not make it dependent.",
+      "Frogfish effective predators; camouflage explanation follows — full clauses"
+    ],
+    "m1q19": [
+      "A keeps the identifying title attached directly to photograph. The predicate offers follows the complete subject phrase; inserting a semicolon, colon or unmatched comma breaks that structure.",
+      "Lola Alvarez Bravo’s photograph “The Freeloaders” → title identifies photograph"
+    ],
+    "m1q20": [
+      "D ends the first clause, then attaches the introductory Used phrase to this break in the second sentence. A comma before Used cannot separate the two complete main clauses.",
+      "Caesura features in verse. Used to control pace → new sentence"
+    ],
+    "m1q21": [
+      "B creates two complete sentences. The second begins with coordinated participles that correctly describe these sea snails before the finite predicate were nearly driven. The alternatives do not validly separate that new main clause.",
+      "Dye from mollusk family. Harvested snails → new sentence + matching modifier"
+    ],
+    "m1q22": [
+      "A matches the sequence: fill the balloon first, then launch it. The passage explains a recurring process, not a dated event or contrast.",
+      "Prepare balloon → launch → monitor readings — First"
+    ],
+    "m1q23": [
+      "D makes the retrospective time shift explicit. The text first states the eventual unification, then describes the separate-tribe arrangement that existed before it.",
+      "Persians unite under Cyrus → before that, independent tribes — Previously"
+    ],
+    "m1q24": [
+      "B correctly pairs each animal with its duration and explicitly contrasts them. The shared need to surface is accurate but does not fulfill the requested comparison of how long they can remain underwater.",
+      "Underwater duration — harbor seal: 30 minutes; fin whale: 20"
+    ],
+    "m1q25": [
+      "D states the requested result directly: 34.7% chose an altered image. A reports the other group; a true percentage still fails when it belongs to the wrong outcome.",
+      "Three Bic versions → 34.7% chose altered image — requested finding"
+    ],
+    "m1q26": [
+      "C combines the study purpose with the discriminating result: survival occurred only in the design that added groundwater. It does not say every ES2 plant survived, merely that the only survivors belonged to ES2.",
+      "Sealed ecosystems — no groundwater: none survive; groundwater: some survive"
+    ],
+    "m1q27": [
+      "B names the requested company and describes its actual use of FDM. The other answers either exemplify a different category or falsely change the sold product from pasta to printers.",
+      "3D-food-printing example → Barilla’s uniquely shaped pasta"
+    ],
+    "m2q8": [
+      "B follows from the removal test. The difference between fruiting and nonfruiting mycelial sites remains after detaching the fruit bodies, so variation is not simply dependent on whether a body is presently attached. No cause of that variation is established.",
+      "Fruiting-site cooling persists after detachment → regulation independent of fruit presence"
+    ],
+    "m2q9": [
+      "A captures both the changed procedure and its measured benefit. Candidate vetting raises the pass rate. The text does not report the absolute number tested, establish a majority pass rate, or measure application-level progress already achieved.",
+      "Generate promising stable crystals first → higher verification pass rate"
+    ],
+    "m2q11": [
+      "D links a local empirical drawback to the mechanism the passage ranks most effective. Dense tree cover can obstruct ventilation along busy streets, weakening or reversing the overall benefit. That makes direct emission reduction a more dependable primary strategy without denying all value from green space.",
+      "Trees absorb pollution but obstruct ventilation → emissions cuts remain priority"
+    ],
+    "m2q12": [
+      "C follows the direction of the warning: overlooking invention encourages claims that fictional details map to real people and events without support. It does not eliminate genuine parallels, only the assumption that more can always be found.",
+      "Autobiographical parallels + invention → more real-life matches risk overinterpretation"
+    ],
+    "m2q13": [
+      "C is the measured inference: synthesis continues increasing even at the highest local UVB, so the local environment appears not to exhaust the animals’ physiological capacity. This does not determine treatment benefits or demonstrate evolutionary adaptation.",
+      "UVB rises → vitamin D keeps rising → local levels below inherent capacity"
+    ],
+    "m2q26": [
+      "C explains why the findings mattered: daily rhythms in certain prokaryotes challenged the earlier claim that circadian clocks occurred only in eukaryotes. The evidence expands the plausible group; it does not change cell definitions or show universal prokaryotic clocks.",
+      "Only eukaryotes expected to have clocks → cyanobacterial rhythms overturn hypothesis"
     ]
   },
   "december2026-practice2": {
@@ -907,12 +1027,68 @@ window.SAT_WORKED_NOTES = {
       "Fungal-transfer claim → first exclude direct root contact — shared requirement"
     ],
     "m2q11": [
-      "The supplied key is A. The table compares correlations, which describe agreement patterns rather than individual predicted scores. Treat the proposed score difference as the item’s intended inference, not one established by the coefficients alone.",
+      "A is supported when the stem’s equal-ratings assumption is read as equal reported patterns across the impressionist set. Different correlations with that same reported pattern mean the model’s prediction patterns cannot be identical. The table cannot say that P3 likes impressionism more than cubism, nor identify the higher predicted mean or a particular painting’s predicted score.",
       "Correlation differs → supplied A infers ratings differ — coefficients alone cannot prove individual scores"
     ],
     "m2q13": [
-      "As intake airflow rises, the two efficiency measures improve while both cooling-effectiveness measures decline. That is the trade-off described by the student.",
+      "C follows all four series: as airflow increases, both normalized efficiency measures rise and both normalized cooling-effectiveness measures fall. That opposing movement is the claimed trade-off. Efficiency and raw energy consumption are different quantities, so the chart does not license a direct electricity-use ranking.",
       "More intake airflow → efficiency rises; cooling effectiveness falls — trade-off"
+    ],
+    "m1q8": [
+      "C preserves the separation between mechanism, intermediate outcome and final outcome. Better nitrogen uptake occurred without a significant yield increase, so uptake cannot automatically be treated as productivity under these conditions. The trial does not establish superiority in another crop or climate.",
+      "NBPT coating → nitrogen absorption rises → rice yield does not significantly rise"
+    ],
+    "m1q10": [
+      "A supports each part of the two-bacterium conclusion by reporting the relevant colony-forming response under each exposure. The link is suggestive of a role in multicellular development, not proof that either bacterium caused all historical multicellularity.",
+      "Two bacterial exposures → S. rosetta colonies form → possible multicellular origins"
+    ],
+    "m1q12": [
+      "B directly compares the named methods on successful eligible recruitment. A uses the wrong baseline, while C and D change the outcome rather than measure the stated recruitment objective.",
+      "Rural recruitment difficult → snowball method yields more suitable participants"
+    ],
+    "m1q13": [
+      "A directly supports the access claim: a work can belong to the permanent collection without being on view at every visit. The other facts concern online timing or collection composition rather than onsite availability.",
+      "Online images always accessible → museum cannot display every original continually"
+    ],
+    "m1q14": [
+      "D follows the supplied causal chain. Roadside exposure makes nests easier for egg-eating ravens to locate, so those nests are expected to lose more eggs. The text does not show a change in the number laid.",
+      "Road exposes nests → ravens detect them → higher egg losses nearby"
+    ],
+    "m1q26": [
+      "D gives the comparative advantage with matched units: 3/14 is about 0.214, below one quarter, so RO requires much less energy for the same cubic meter of water. The note’s method descriptions alone do not quantify that benefit.",
+      "RO uses far less energy than MSFD → efficiency advantage"
+    ],
+    "m1q27": [
+      "A tests each result against the actual prediction. Pollock’s faster-growth advantage matches GSP; wrasse’s slower-growth advantage contradicts its direction. Opposite association is neither confirmation nor absence of association.",
+      "GSP predicts faster growth helps → Kano agrees; Sponaugle’s slower survivors disagree"
+    ],
+    "m2q10": [
+      "C matches the contrast in visibility of the method. Deren’s impossible sequence makes viewers infer filmmaking intervention; Vertov explicitly shows the camera’s setup. Both direct attention to construction without sharing an evaluative stance on it.",
+      "Deren exposes technique implicitly → Vertov shows camera setup explicitly"
+    ],
+    "m2q12": [
+      "A supplies that connection: heavy tree cover can hinder ventilation, weakening the dispersion mechanism where busy streets generate pollution. This explains keeping direct emission reduction primary while preserving a role for beneficial green space.",
+      "Trees aid dispersion overall → dense roadside canopy blocks airflow → benefit weakens/reverses — emission reduction stays primary"
+    ],
+    "m2q14": [
+      "A best matches the different lifespan results: spatial memory has a positive association with lifespan while reversal learning does not, despite the two task scores correlating. The conclusion is comparative and suggestive; the data do not prove that experimentally improving memory will cause longer life.",
+      "Spatial memory tracks lifespan → reversal learning does not — memory offers greater survival benefit"
+    ],
+    "m2q15": [
+      "A keeps the inference proportional to the intervention: a genetic variant can increase vocal complexity in mice without altering vocal anatomy, suggesting it may have contributed to human speech capacity through a nonanatomical route. It does not demonstrate human language in mice or rank genetics against anatomy.",
+      "Gene variant → same vocal anatomy + richer vocal patterns → genetic contribution"
+    ],
+    "m2q16": [
+      "C disentangles two policy dimensions. The southwest’s transition to high-intensity development aligns with densification, but the positive distance relationship means transformation occurs more away from hubs, hence negatively with proximity. The result does not identify a threshold or planners’ motives.",
+      "Southwest densifies → stronger farther from planned hubs — goal achieved away from hubs"
+    ],
+    "m2q25": [
+      "B connects all three requested elements: humidity below saturation permits sweat evaporation, which cools the skin. A confuses the below-saturation wet-bulb endpoint with the equality that applies at 100% humidity.",
+      "Humidity <100% → sweat evaporates → skin cools"
+    ],
+    "m2q27": [
+      "C matches date, medium and display arrangement to the historical trend. A room-sized arrangement of sculpted plates on a table is an example of sculpture leaving the traditional pedestal, not an exception to the decade’s sculptural turn.",
+      "1970s sculpture leaves pedestals → room-sized Dinner Party fits historical trend"
     ]
   },
   "december2026-practice3": {
@@ -933,7 +1109,7 @@ window.SAT_WORKED_NOTES = {
       "Many language influences → unusually varied even among creoles"
     ],
     "m1q5": [
-      "The marked sentence questions the strength of a prior result by pointing to its small sample. It prepares the reader for the later discussion of bias.",
+      "D identifies the underlined sentence’s qualifying function. The small sample is introduced with However and followed by an explanation of bias and exaggeration risks. This criticizes the result’s evidentiary strength without establishing that acidification has no effect.",
       "14-fish sample → weak evidence → criticism prepares bias discussion"
     ],
     "m1q6": [
@@ -945,7 +1121,7 @@ window.SAT_WORKED_NOTES = {
       "South Carolina lineage pattern → matches other states — broader trend"
     ],
     "m1q8": [
-      "Text 2 values the study’s general contribution but notes that there is no direct evidence that mosasaurs preyed on the specific ammonite species. The response is qualified rather than dismissive.",
+      "A preserves the concession and the limitation. The author values the broader research but questions whether the specific predator-prey link supports the proposed size-selection mechanism. Missing direct evidence does not prove the mechanism false, so might be unfounded is appropriately qualified.",
       "Study useful overall → specific predation claim lacks direct evidence — qualified support"
     ],
     "m1q9": [
@@ -965,11 +1141,11 @@ window.SAT_WORKED_NOTES = {
       "Adult fossil egg clusters → one left leg"
     ],
     "m1q13": [
-      "Both missions were planned, but the CONTOUR probe failed to reach its targets. A well-planned success paired with a well-planned failure shows that planning alone cannot guarantee success.",
+      "B is the valid logical limitation. A well-planned mission can fail, so planning alone does not guarantee completion. That is compatible with planning being essential in Vega 1’s success; the passage does not diagnose CONTOUR’s failure mechanism.",
       "Both missions planned → one fails — planning cannot guarantee success"
     ],
     "m1q14": [
-      "Differences between lab and field measurements support the possibility that lab conditions affected the sparrows’ hormone levels. The comparison does not prove exactly which feature of the lab did it.",
+      "A restricts the inference to the evidence: captive sparrows show higher baseline corticosterone than wild sparrows, suggesting a laboratory influence. The text does not report a rat result or rank methodological suitability. The proposed setting effect remains a likely interpretation, not proof from a randomized intervention.",
       "Lab and field hormone results differ → laboratory may interfere"
     ],
     "m1q15": [
@@ -1017,11 +1193,11 @@ window.SAT_WORKED_NOTES = {
       "Railroad banks + urban deltas → both urban natural areas"
     ],
     "m1q26": [
-      "If the compact takes effect, the state’s ten electoral votes follow the national popular vote winner rather than Colorado’s own popular vote winner.",
+      "B applies the two rules to Colorado: the ten-vote total stays constant, while the recipient changes from the state popular-vote winner to the national popular-vote winner if the compact activates. It preserves the condition rather than claiming adoption already implemented the change.",
       "Compact activates → all ten Colorado votes follow national winner"
     ],
     "m1q27": [
-      "Bochdansky’s result contradicts the growth-survival paradigm, and the review includes several studies that reveal limitations. The answer connects the individual result to the wider review.",
+      "A connects the individual study to the review’s distribution. The slower-growth survival advantage contradicts the GSP, placing it among the meaningful minority of counterexamples that reveal the paradigm’s limits. That does not erase the review’s majority support or convert a reversed relationship into no relationship.",
       "Bochdansky contradicts GSP → one of several findings exposing paradigm limits"
     ]
   },

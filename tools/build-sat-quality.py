@@ -34,6 +34,15 @@ for folder in sorted((ROOT/'data').glob('*/metadata.json')):
  if data:
   (bundles/(tid+'.js')).write_text('window.SAT_PREP_LESSONS = window.SAT_PREP_LESSONS || {};\nwindow.SAT_PREP_LESSONS['+json.dumps(tid)+'] = '+json.dumps(data,ensure_ascii=False,indent=2)+';\n')
 manifest=dict(reviewed=sum(v['reviewed'] for v in coverage.values()),total=sum(v['total'] for v in coverage.values()),sets=coverage,answerKeyConflicts=conflicts,answerChoiceAmbiguities=ambiguities,unresolvedSourceIssues=source_issues)
+scope_path=PREP/'quality-scope.json'
+if scope_path.exists():
+ scope=json.loads(scope_path.read_text())
+ for tid,ids in scope['baselineQuestionIds'].items():
+  assert set(ids)<=set(coverage[tid]['questionIds']),(tid,'previously reviewed lessons removed')
+ selected=scope['selectedQuestionIds'];pending={tid:[qid for qid in ids if qid not in coverage[tid]['questionIds']] for tid,ids in selected.items()}
+ count=sum(map(len,selected.values()));remaining=sum(map(len,pending.values()))
+ assert count==scope['selectedTotal']
+ manifest['reviewScope']=dict(mode='harder-remaining-questions',baselineReviewed=scope['baselineReviewed'],selectedTotal=count,selectedReviewed=count-remaining,complete=remaining==0,pendingQuestionIds=pending,retainedEarlierNotes=manifest['total']-manifest['reviewed'])
 (PREP/'quality-coverage.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')
 (PREP/'quality-coverage.js').write_text('window.SAT_PREP_COVERAGE = '+json.dumps(manifest,ensure_ascii=False,separators=(',',':'))+';\n')
 print(f"Reviewed {manifest['reviewed']} / {manifest['total']} questions; {sum(v['complete'] for v in coverage.values())} complete sets; {len(conflicts)} key conflicts; {len(ambiguities)} choice overlaps.")

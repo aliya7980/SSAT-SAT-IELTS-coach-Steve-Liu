@@ -67,7 +67,7 @@ window.SAT_CLASS_TRIMS = {
     "m2q9": "Old needles photosynthesize less → stored nitrogen still supports new shoots",
     "m2q10": "Deren exposes technique implicitly → Vertov shows camera setup explicitly",
     "m2q11": "Correlation differs → supplied A infers ratings differ — coefficients alone cannot prove individual scores",
-    "m2q12": "Trees capture pollutants → dense cover blocks ventilation — prioritize emissions reduction",
+    "m2q12": "Trees aid dispersion overall → dense roadside canopy blocks airflow → benefit weakens/reverses — emission reduction stays primary",
     "m2q13": "More intake airflow → efficiency rises; cooling effectiveness falls — trade-off",
     "m2q14": "Spatial memory tracks lifespan → reversal learning does not — memory offers greater survival benefit",
     "m2q15": "Gene variant → same vocal anatomy + richer vocal patterns → genetic contribution",

@@ -53,6 +53,22 @@ for(const [testId,entry] of Object.entries(coverage.sets)){
  if(entry.complete)complete++;
 }
 assert.equal(total,731);assert.equal(coverage.total,total);assert.equal(coverage.reviewed,reviewed);
+if(process.argv.includes('--require-scope')){
+ const scope=JSON.parse(fs.readFileSync(path.join(prep,'quality-scope.json')));
+ assert.equal(coverage.reviewScope.selectedTotal,scope.selectedTotal);
+ let selectedCount=0;
+ for(const [tid,ids] of Object.entries(scope.selectedQuestionIds)){
+  for(const qid of ids){assert(coverage.sets[tid].questionIds.includes(qid),`${tid} ${qid}: selected harder question pending`);selectedCount++;}
+ }
+ for(const [tid,ids] of Object.entries(scope.baselineQuestionIds))for(const qid of ids)assert(coverage.sets[tid].questionIds.includes(qid),'Completed work must be retained');
+ assert.equal(selectedCount,33);assert.equal(coverage.reviewScope.selectedReviewed,selectedCount);assert(coverage.reviewScope.complete);
+ assert.equal(coverage.reviewScope.retainedEarlierNotes,total-reviewed);
+ assert.equal(reviewed,scope.baselineReviewed+selectedCount);
+ assert.equal(coverage.answerKeyConflicts.length,1);
+ const conflict=coverage.answerKeyConflicts[0];assert.equal(conflict.testId,'november2026-practice1');assert.equal(conflict.questionId,'m2q12');assert.equal(conflict.independent,'C');assert.equal(conflict.supplied,'A');
+ assert.equal(coverage.unresolvedSourceIssues.length,1);assert.equal(coverage.unresolvedSourceIssues[0].questionId,'m1q20');
+ console.log(`Revised scope complete: ${selectedCount}/${selectedCount} selected harder questions; ${total-reviewed} simpler questions retain earlier notes.`);
+}
 if(process.argv.includes('--require-complete')){
  assert.equal(reviewed,731,'The approved bank-wide upgrade is not complete yet.');
  assert.equal(complete,15,'Every test must be fully reviewed before completion.');

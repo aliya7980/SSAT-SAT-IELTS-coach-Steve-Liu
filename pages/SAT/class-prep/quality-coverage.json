@@ -1,5 +1,5 @@
 {
-  "reviewed": 596,
+  "reviewed": 656,
   "total": 731,
   "sets": {
     "august2026": {
@@ -64,22 +64,85 @@
       ]
     },
     "december2026-practice1": {
-      "reviewed": 0,
+      "reviewed": 34,
       "total": 54,
       "complete": false,
-      "questionIds": []
+      "questionIds": [
+        "m1q1",
+        "m1q2",
+        "m1q3",
+        "m1q4",
+        "m1q5",
+        "m1q6",
+        "m1q7",
+        "m1q8",
+        "m1q9",
+        "m1q10",
+        "m1q11",
+        "m1q12",
+        "m1q13",
+        "m1q14",
+        "m1q15",
+        "m1q16",
+        "m1q17",
+        "m1q18",
+        "m1q19",
+        "m1q20",
+        "m1q21",
+        "m1q22",
+        "m1q23",
+        "m1q24",
+        "m1q25",
+        "m1q26",
+        "m1q27",
+        "m2q8",
+        "m2q9",
+        "m2q10",
+        "m2q11",
+        "m2q12",
+        "m2q13",
+        "m2q26"
+      ]
     },
     "december2026-practice2": {
-      "reviewed": 0,
+      "reviewed": 20,
       "total": 54,
       "complete": false,
-      "questionIds": []
+      "questionIds": [
+        "m1q7",
+        "m1q8",
+        "m1q9",
+        "m1q10",
+        "m1q11",
+        "m1q12",
+        "m1q13",
+        "m1q14",
+        "m1q26",
+        "m1q27",
+        "m2q8",
+        "m2q10",
+        "m2q11",
+        "m2q12",
+        "m2q13",
+        "m2q14",
+        "m2q15",
+        "m2q16",
+        "m2q25",
+        "m2q27"
+      ]
     },
     "december2026-practice3": {
-      "reviewed": 0,
+      "reviewed": 6,
       "total": 27,
       "complete": false,
-      "questionIds": []
+      "questionIds": [
+        "m1q5",
+        "m1q8",
+        "m1q13",
+        "m1q14",
+        "m1q26",
+        "m1q27"
+      ]
     },
     "june2026-practice1": {
       "reviewed": 54,
@@ -764,5 +827,18 @@
       "supplied": "A",
       "note": "Unresolved source defect: none of the four options fits the stored passage. Scoring key A is retained administratively, but no independent correct letter can be established. Do not teach the existing trim’s while claim as a valid solution."
     }
-  ]
+  ],
+  "reviewScope": {
+    "mode": "harder-remaining-questions",
+    "baselineReviewed": 623,
+    "selectedTotal": 33,
+    "selectedReviewed": 33,
+    "complete": true,
+    "pendingQuestionIds": {
+      "december2026-practice1": [],
+      "december2026-practice2": [],
+      "december2026-practice3": []
+    },
+    "retainedEarlierNotes": 75
+  }
 }
