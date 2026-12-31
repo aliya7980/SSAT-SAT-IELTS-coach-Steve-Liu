@@ -1,5 +1,5 @@
 {
-  "reviewed": 658,
+  "reviewed": 660,
   "total": 731,
   "sets": {
     "august2026": {
@@ -64,7 +64,7 @@
       ]
     },
     "december2026-practice1": {
-      "reviewed": 34,
+      "reviewed": 36,
       "total": 54,
       "complete": false,
       "questionIds": [
@@ -101,7 +101,9 @@
         "m2q11",
         "m2q12",
         "m2q13",
-        "m2q26"
+        "m2q26",
+        "m2q4",
+        "m2q5"
       ]
     },
     "december2026-practice2": {
@@ -841,6 +843,6 @@
       "december2026-practice2": [],
       "december2026-practice3": []
     },
-    "retainedEarlierNotes": 73
+    "retainedEarlierNotes": 71
   }
 }

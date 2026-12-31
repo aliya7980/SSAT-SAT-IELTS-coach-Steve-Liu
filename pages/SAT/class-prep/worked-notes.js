@@ -1007,7 +1007,15 @@ window.SAT_WORKED_NOTES = {
     "m2q26": [
       "C explains why the findings mattered: daily rhythms in certain prokaryotes challenged the earlier claim that circadian clocks occurred only in eukaryotes. The evidence expands the plausible group; it does not change cell definitions or show universal prokaryotic clocks.",
       "Only eukaryotes expected to have clocks → cyanobacterial rhythms overturn hypothesis"
-    ]
+    ],
+  "m2q4": [
+    "D follows the extended local-growth metaphor: pine from one’s yard is material from the surrounding culture, anchored by American and growth of his locality. B borrows the true idea of originality from nearby sentences but attaches it to the wrong element. Williams distinguishes familiar local ingredients from the unprecedented creation made with them.",
+    "Own-yard pine → local cultural material; new creation ≠ wholly new ingredients → recognition gap"
+  ],
+  "m2q5": [
+    "C captures the paragraph’s explanatory center: ice flow piracy transfers ice between catchment basins and can change glacier mass without a climatic cause. The final model limitation supports the mechanism’s relevance but does not establish inaccurate predictions. Nor does naming two contributors establish equal importance.",
+    "Mass change mismatches climate → topography redirects ice between basins → nonclimatic mechanism; models may omit it"
+  ]
   },
   "december2026-practice2": {
     "m1q7": [

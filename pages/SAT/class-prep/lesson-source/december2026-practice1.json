@@ -2529,5 +2529,153 @@
     "correctEvidence": "Challenges the eukaryote-only hypothesis — Does not redefine prokaryotes as nucleated organisms or establish all species have clocks.",
     "reviewStatus": "reviewed",
     "sourceSnapshotHash": "fe8778da29c7dc15468513fa28b65e1b59ac50cd1124d20486f9675967ea7e6b"
+  },
+  "m2q4": {
+    "title": "Local materials symbolize the surrounding culture",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "pattern": "Original invention can still draw on a familiar cultural environment",
+    "task": "Predict elements from the culture around the creator; distinguish the metaphor’s materials from the work’s novelty.",
+    "independentAnswer": "D",
+    "keyAtReview": "D",
+    "breakdown": [
+      {
+        "role": "Metaphor",
+        "anchor": "Pine from your own yard",
+        "meaning": "Raw material taken from the creator’s immediate surroundings."
+      },
+      {
+        "role": "Interpretive anchor",
+        "anchor": "Poe was American and a growth of his locality",
+        "meaning": "Identifies those surroundings as cultural and local, not simply private."
+      },
+      {
+        "role": "Paradox",
+        "anchor": "A new creation can be unrecognized despite familiar ingredients",
+        "meaning": "Originality concerns the finished work, not whether all its materials are unprecedented."
+      }
+    ],
+    "prediction": "Predict elements from the culture around the creator; distinguish the metaphor’s materials from the work’s novelty.",
+    "reason": "D follows the extended local-growth metaphor: pine from one’s yard is material from the surrounding culture, anchored by American and growth of his locality. B borrows the true idea of originality from nearby sentences but attaches it to the wrong element. Williams distinguishes familiar local ingredients from the unprecedented creation made with them.",
+    "visual": null,
+    "distractors": {
+      "A": {
+        "tag": "Reading can supply a writer’s material",
+        "appeal": "Literary influence would be plausible.",
+        "error": "No reading source is specified; the concluding references to America and locality supply the decisive frame."
+      },
+      "B": {
+        "tag": "The surrounding sentences emphasize originality and inventing something new",
+        "appeal": "That makes never-expressed ideas attractive.",
+        "error": "Those words describe the new creation, while pine from your yard describes what it is made of. New arrangement or expression can use familiar cultural material."
+      },
+      "C": {
+        "tag": "Your own yard sounds personal, and the work is hard for readers to recognize",
+        "appeal": "Both features appear near the phrase.",
+        "error": "The text does not say private experiences themselves are incomprehensible. It attributes failed recognition to unfamiliar originality, while the materials come from the local culture."
+      }
+    },
+    "tempting": "B",
+    "strategy": {
+      "name": "Separate a metaphor’s parts before substituting meanings",
+      "steps": [
+        "Identify what each image represents: raw material, finished creation and audience response.",
+        "Use the later interpretive anchor to map the target phrase; do not transfer a nearby true idea to the wrong part."
+      ],
+      "transfer": "A tempting answer may fit the passage’s theme but misidentify the specific phrase’s role."
+    },
+    "trim": "Own-yard pine → local cultural material; new creation ≠ wholly new ingredients → recognition gap",
+    "teacher": {
+      "method": "Build the labeled chain: Pine from your own yard → Poe was American and a growth of his locality → A new creation can be unrecognized despite familiar ingredients. Then ask students to predict the required relationship before revealing choices.",
+      "misconception": "That makes never-expressed ideas attractive. Those words describe the new creation, while pine from your yard describes what it is made of. New arrangement or expression can use familiar cultural material.",
+      "prompt": "What is new: the pine itself, or what the inventor makes from it?",
+      "check": "Ask students to reject B by identifying its exact failed condition, then explain the deciding evidence for D."
+    },
+    "correctEvidence": "A new creation can be unrecognized despite familiar ingredients — Originality concerns the finished work, not whether all its materials are unprecedented.",
+    "reviewStatus": "reviewed",
+    "sourceSnapshotHash": "201de3ef5bf02b4bfd35c6f2422ba07199d1c4623c915af60fee18af384a238b"
+  },
+  "m2q5": {
+    "title": "The mechanism is central; model limitations are its implication",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "pattern": "Climate mismatch → topographic transfer → omitted process",
+    "task": "Predict explanation of a nonclimatic contributor to glacier mass change, rather than a proven modeling failure or ranking against climate.",
+    "independentAnswer": "C",
+    "keyAtReview": "C",
+    "breakdown": [
+      {
+        "role": "Problem",
+        "anchor": "Some mass changes do not match prevailing climate",
+        "meaning": "Creates a need for an additional mechanism."
+      },
+      {
+        "role": "Explanation",
+        "anchor": "Topography diverts ice from one glacier’s basin into another",
+        "meaning": "Redistributes supply independently of climate."
+      },
+      {
+        "role": "Implication",
+        "anchor": "Models often underrepresent this slow process",
+        "meaning": "A modeling limitation follows; no failed numerical prediction or equal causal weighting is demonstrated."
+      }
+    ],
+    "prediction": "Predict explanation of a nonclimatic contributor to glacier mass change, rather than a proven modeling failure or ranking against climate.",
+    "reason": "C captures the paragraph’s explanatory center: ice flow piracy transfers ice between catchment basins and can change glacier mass without a climatic cause. The final model limitation supports the mechanism’s relevance but does not establish inaccurate predictions. Nor does naming two contributors establish equal importance.",
+    "visual": {
+      "kind": "logic",
+      "caption": "Conceptual teaching map — summarizes the supplied reasoning; no source data are redrawn.",
+      "nodes": [
+        {
+          "label": "Problem",
+          "text": "Some mass changes do not match prevailing climate"
+        },
+        {
+          "label": "Explanation",
+          "text": "Topography diverts ice from one glacier’s basin into another"
+        },
+        {
+          "label": "Implication",
+          "text": "Models often underrepresent this slow process"
+        }
+      ],
+      "contrast": "Mass change mismatches climate → topography redirects ice between basins → nonclimatic mechanism; models may omit it"
+    },
+    "distractors": {
+      "A": {
+        "tag": "Midgaard is the named case",
+        "appeal": "The passage introduces a real study.",
+        "error": "It never specifies less mass change for that glacier; the mechanism can alter mass in either direction as ice is redirected."
+      },
+      "B": {
+        "tag": "The final sentence criticizes model representation",
+        "appeal": "This is the strongest competing purpose.",
+        "error": "The text does not report a model generating an inaccurate prediction, and glacier-change models are not simply models of climate change. The detailed explanation concerns an omitted ice-flow mechanism."
+      },
+      "D": {
+        "tag": "Climate and topography are both important",
+        "appeal": "The text gives topography a substantive role.",
+        "error": "Important does not mean equally important. No relative magnitudes establish that topography matches climate’s contribution."
+      }
+    },
+    "tempting": "B",
+    "strategy": {
+      "name": "Distinguish the explanation from its implication",
+      "steps": [
+        "Find the process the paragraph actually explains and the problem it answers.",
+        "Reject purpose choices that promote a closing implication into a demonstrated result, or add an unmeasured causal ranking."
+      ],
+      "transfer": "Underrepresented in a model does not by itself mean a particular prediction was shown wrong."
+    },
+    "trim": "Mass change mismatches climate → topography redirects ice between basins → nonclimatic mechanism; models may omit it",
+    "teacher": {
+      "method": "Build the labeled chain: Some mass changes do not match prevailing climate → Topography diverts ice from one glacier’s basin into another → Models often underrepresent this slow process. Then ask students to predict the required relationship before revealing choices.",
+      "misconception": "This is the strongest competing purpose. The text does not report a model generating an inaccurate prediction, and glacier-change models are not simply models of climate change. The detailed explanation concerns an omitted ice-flow mechanism.",
+      "prompt": "Which sentence explains the mechanism, and which merely identifies a consequence for modeling?",
+      "check": "Ask students to reject B by identifying its exact failed condition, then explain the deciding evidence for C."
+    },
+    "correctEvidence": "Models often underrepresent this slow process — A modeling limitation follows; no failed numerical prediction or equal causal weighting is demonstrated.",
+    "reviewStatus": "reviewed",
+    "sourceSnapshotHash": "a376c049006334c3d3cbf05147b446dd2ea5a69e23652088ca36dbec9ad8b36a"
   }
 }
