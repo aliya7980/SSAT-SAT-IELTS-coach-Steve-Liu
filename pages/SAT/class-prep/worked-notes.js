@@ -1089,6 +1089,14 @@ window.SAT_WORKED_NOTES = {
     "m2q27": [
       "C matches date, medium and display arrangement to the historical trend. A room-sized arrangement of sculpted plates on a table is an example of sculpture leaving the traditional pedestal, not an exception to the decade’s sculptural turn.",
       "1970s sculpture leaves pedestals → room-sized Dinner Party fits historical trend"
+    ],
+    "m1q5": [
+      "A assigns each result its proper evidentiary role. A 1650 date is compatible with acquisition from explorers because colonization had already begun. It cannot establish where the horse grew up. Lifetime central-Plains diet evidence then weakens the claim that this individual arrived from New Mexico. Local rearing does not prove that all ancestral horses lacked Spanish connections.",
+      "1650 after colonization → contact possible ≠ imported horse proved; lifetime Plains diet → local rearing"
+    ],
+    "m2q7": [
+      "D covers the whole paragraph at its stated certainty: mineral veins, an Earth analogy and possible reservoirs are consistent with past water. C is tempting because the ending mentions a source, but that source remains hypothetical. B additionally converts water flowing into cracks into water creating them.",
+      "Mineral veins + Earth evaporation analogy + possible reservoirs → past water plausible; source unproved"
     ]
   },
   "december2026-practice3": {

@@ -1592,5 +1592,171 @@
     "correctEvidence": "The work typifies that trend — Relates artwork and era rather than asserting its subject alone defines the decade.",
     "reviewStatus": "reviewed",
     "sourceSnapshotHash": "ffa6814fdec4507d645e08429ff0fc3156ca485b8e68fe0b463f10f25273ef75"
+  },
+  "m1q5": {
+    "title": "Compatible timing is not evidence of the horse’s origin",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "pattern": "Date permits a hypothesis; lifetime diet challenges it",
+    "task": "Predict background compatible with the initial hypothesis, followed by independent evidence that weakens it.",
+    "independentAnswer": "A",
+    "keyAtReview": "A",
+    "breakdown": [
+      {
+        "role": "Hypothesis",
+        "anchor": "The horse was individually acquired from New Mexico explorers",
+        "meaning": "An origin-and-transfer claim, not merely a contact date."
+      },
+      {
+        "role": "Underlined date",
+        "anchor": "Circa 1650, after sixty years of colonization",
+        "meaning": "Makes Spanish contact chronologically possible; it does not establish it."
+      },
+      {
+        "role": "Counterevidence",
+        "anchor": "Its entire diet came from central Plains plants",
+        "meaning": "Supports local rearing and weakens the proposed individual transfer from New Mexico."
+      }
+    ],
+    "prediction": "Predict background compatible with the initial hypothesis, followed by independent evidence that weakens it.",
+    "reason": "A assigns each result its proper evidentiary role. A 1650 date is compatible with acquisition from explorers because colonization had already begun. It cannot establish where the horse grew up. Lifetime central-Plains diet evidence then weakens the claim that this individual arrived from New Mexico. Local rearing does not prove that all ancestral horses lacked Spanish connections.",
+    "visual": {
+      "kind": "logic",
+      "caption": "Conceptual teaching map — summarizes the supplied reasoning; no source data are redrawn.",
+      "nodes": [
+        {
+          "label": "Hypothesis",
+          "text": "The horse was individually acquired from New Mexico explorers"
+        },
+        {
+          "label": "Underlined date",
+          "text": "Circa 1650, after sixty years of colonization"
+        },
+        {
+          "label": "Counterevidence",
+          "text": "Its entire diet came from central Plains plants"
+        }
+      ],
+      "contrast": "1650 after colonization → contact possible ≠ imported horse proved; lifetime Plains diet → local rearing"
+    },
+    "distractors": {
+      "B": {
+        "tag": "Both later sentences describe the same skeleton",
+        "appeal": "The diet finding complicates the historical interpretation.",
+        "error": "The last sentence never dismisses the dating result as unimportant; it supplies a different kind of evidence."
+      },
+      "C": {
+        "tag": "The date follows Spanish colonization",
+        "appeal": "That timing is consistent with contact.",
+        "error": "Compatibility is not affirmative proof of acquisition, and the date does not undermine the locally raised interpretation."
+      },
+      "D": {
+        "tag": "A date and a diet result need interpreting together",
+        "appeal": "Reconciliation sounds like a reasonable research task.",
+        "error": "The underlined date does not resolve a contradiction: a locally raised horse can live in 1650. The final result challenges the proposed origin, not the dating."
+      }
+    },
+    "tempting": "D",
+    "strategy": {
+      "name": "Separate permission from discrimination",
+      "steps": [
+        "Ask whether a fact fits both competing explanations; if so, it does not distinguish them.",
+        "Use the result that differs between the explanations to determine which is weakened."
+      ],
+      "transfer": "A compatible date can permit a story without proving its origin mechanism."
+    },
+    "trim": "1650 after colonization → contact possible ≠ imported horse proved; lifetime Plains diet → local rearing",
+    "teacher": {
+      "method": "Build the labeled chain: The horse was individually acquired from New Mexico explorers → Circa 1650, after sixty years of colonization → Its entire diet came from central Plains plants. Then ask students to predict the required relationship before revealing choices.",
+      "misconception": "Reconciliation sounds like a reasonable research task. The underlined date does not resolve a contradiction: a locally raised horse can live in 1650. The final result challenges the proposed origin, not the dating.",
+      "prompt": "Can the same 1650 date fit both an imported horse and a locally raised one?",
+      "check": "Ask students to reject D by identifying its exact failed condition, then explain the deciding evidence for A."
+    },
+    "correctEvidence": "Its entire diet came from central Plains plants — Supports local rearing and weakens the proposed individual transfer from New Mexico.",
+    "reviewStatus": "reviewed",
+    "sourceSnapshotHash": "8101128bca2365297e2576573618d59ce1c425da4a57dfd806f60de00f6be298"
+  },
+  "m2q7": {
+    "title": "Physical traces support past water, not a fully established source",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "pattern": "Minerals and possible reservoirs → bounded historical inference",
+    "task": "Predict description of features consistent with former water, preserving could and suggest.",
+    "independentAnswer": "D",
+    "keyAtReview": "D",
+    "breakdown": [
+      {
+        "role": "Observed traces",
+        "anchor": "Narrow sodium-carbonate and halite veins",
+        "meaning": "Present features requiring interpretation."
+      },
+      {
+        "role": "Analogy",
+        "anchor": "Such minerals form through substantial evaporation on Earth",
+        "meaning": "Makes former liquid brines plausible on Bennu."
+      },
+      {
+        "role": "Proposed setting",
+        "anchor": "Larger formations could have held brines feeding cracks",
+        "meaning": "A tentative mechanism; source location and crack formation are not established."
+      }
+    ],
+    "prediction": "Predict description of features consistent with former water, preserving could and suggest.",
+    "reason": "D covers the whole paragraph at its stated certainty: mineral veins, an Earth analogy and possible reservoirs are consistent with past water. C is tempting because the ending mentions a source, but that source remains hypothetical. B additionally converts water flowing into cracks into water creating them.",
+    "visual": {
+      "kind": "logic",
+      "caption": "Conceptual teaching map — summarizes the supplied reasoning; no source data are redrawn.",
+      "nodes": [
+        {
+          "label": "Observed traces",
+          "text": "Narrow sodium-carbonate and halite veins"
+        },
+        {
+          "label": "Analogy",
+          "text": "Such minerals form through substantial evaporation on Earth"
+        },
+        {
+          "label": "Proposed setting",
+          "text": "Larger formations could have held brines feeding cracks"
+        }
+      ],
+      "contrast": "Mineral veins + Earth evaporation analogy + possible reservoirs → past water plausible; source unproved"
+    },
+    "distractors": {
+      "A": {
+        "tag": "The passage links minerals to evaporation on Earth",
+        "appeal": "Evaporation is a relevant process.",
+        "error": "It does not fully establish evaporation’s role on Bennu; the cautious observations support a broader past-water interpretation."
+      },
+      "B": {
+        "tag": "Brines may have flowed into cracks",
+        "appeal": "Both brines and cracks appear together.",
+        "error": "Flow into existing cracks does not mean the brines caused those cracks. This changes the causal relationship."
+      },
+      "C": {
+        "tag": "Larger formations are possible brine reservoirs",
+        "appeal": "The paragraph offers a candidate source.",
+        "error": "Could have served does not establish the source of mineral-rich water. The full paragraph presents converging signs of past water, not a resolved source identification."
+      }
+    },
+    "tempting": "C",
+    "strategy": {
+      "name": "Match the answer’s certainty and scope",
+      "steps": [
+        "Separate observed features from analogies and proposals introduced by suggest or could.",
+        "Choose a purpose covering the full evidence without promoting a proposed mechanism into an established explanation."
+      ],
+      "transfer": "A paragraph may support that something happened while leaving where it came from unresolved."
+    },
+    "trim": "Mineral veins + Earth evaporation analogy + possible reservoirs → past water plausible; source unproved",
+    "teacher": {
+      "method": "Build the labeled chain: Narrow sodium-carbonate and halite veins → Such minerals form through substantial evaporation on Earth → Larger formations could have held brines feeding cracks. Then ask students to predict the required relationship before revealing choices.",
+      "misconception": "The paragraph offers a candidate source. Could have served does not establish the source of mineral-rich water. The full paragraph presents converging signs of past water, not a resolved source identification.",
+      "prompt": "Does the text identify a reservoir, or propose something that could have been a reservoir?",
+      "check": "Ask students to reject C by identifying its exact failed condition, then explain the deciding evidence for D."
+    },
+    "correctEvidence": "Larger formations could have held brines feeding cracks — A tentative mechanism; source location and crack formation are not established.",
+    "reviewStatus": "reviewed",
+    "sourceSnapshotHash": "7e0b8d2411f4bf22b1a34e661c3b6940b626964a7814c914ad91e259587c78f1"
   }
 }

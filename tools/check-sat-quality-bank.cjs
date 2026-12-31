@@ -63,7 +63,7 @@ if(process.argv.includes('--require-scope')){
  for(const [tid,ids] of Object.entries(scope.baselineQuestionIds))for(const qid of ids)assert(coverage.sets[tid].questionIds.includes(qid),'Completed work must be retained');
  assert.equal(selectedCount,33);assert.equal(coverage.reviewScope.selectedReviewed,selectedCount);assert(coverage.reviewScope.complete);
  assert.equal(coverage.reviewScope.retainedEarlierNotes,total-reviewed);
- assert.equal(reviewed,scope.baselineReviewed+selectedCount);
+ assert(reviewed>=scope.baselineReviewed+selectedCount,'The completed scope must be retained; later selective upgrades are allowed.');
  assert.equal(coverage.answerKeyConflicts.length,1);
  const conflict=coverage.answerKeyConflicts[0];assert.equal(conflict.testId,'november2026-practice1');assert.equal(conflict.questionId,'m2q12');assert.equal(conflict.independent,'C');assert.equal(conflict.supplied,'A');
  assert.equal(coverage.unresolvedSourceIssues.length,1);assert.equal(coverage.unresolvedSourceIssues[0].questionId,'m1q20');
